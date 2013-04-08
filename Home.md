@@ -1,1 +1,1 @@
-[URL de las redes disponibles](UrlRedes)
+[Redes disponibles](URLRedes)
