@@ -1,1 +1,1 @@
-Welcome to the main wiki!
+[URL de las redes disponibles](UrlRedes)
