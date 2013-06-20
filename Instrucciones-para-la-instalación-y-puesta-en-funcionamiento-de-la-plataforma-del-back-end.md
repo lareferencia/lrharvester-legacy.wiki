@@ -94,8 +94,7 @@ Con esto, se presentarán todos los snapshots de la red, en tiempo real en relac
     "rel" : "networkSnapshot.networkSnapshot.network",
     "href" : "http://localhost:8090/rest/networkSnapshot/1/network"
   } ]
-}
-`
+}`
 
 En el caso mostrado con anterioridad, mostrará los estados HARVESTING o, como en el presente caso, INDEXING_FINISHED_ERROR, dado que no ha sido posible encontrar el servicio para indexar los registros.
 
