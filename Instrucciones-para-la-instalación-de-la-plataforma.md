@@ -7,6 +7,10 @@ Pre-requisitos
 * MySQL 5.x (testeado con versión 5.0.51b-community-nt-log)
 * Apache Maven 2.2 o superior (testeado versión 2.2.1)
 
+Aclaración
+
+Se supone que maven se halla en el PATH de la instalación.
+
 Instalación
 
 * Descargar imágen zip de la carpeta back-end del repositorio de github
@@ -24,6 +28,12 @@ Modificar la sección
 		<property name="password" value="clave" />
 	</bean>
 `
+* Cargar manualmente (por ejemplo desde phpmyadmin) una red nacional, con los siguientes datos de ejemplo:
+
+
+
+* Cargar manualmente (por ejemplo desde phpmyadmin) un orígen OAI-PMH, con los siguientes datos de ejemplo:
+
 
 
 **Plataforma Linux**
