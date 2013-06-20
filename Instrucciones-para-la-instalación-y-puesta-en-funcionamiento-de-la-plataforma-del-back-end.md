@@ -101,6 +101,17 @@ Con esto, se presentarán todos los snapshots de la red, en tiempo real en relac
 
 En el caso mostrado con anterioridad, mostrará los estados HARVESTING o, como en el presente caso, INDEXING_FINISHED_ERROR, dado que no ha sido posible encontrar el servicio para indexar los registros.
 
+**Validación DRIVER de los registros cosechados**
 
+* La columna status de la base de datos indica aquellos registros que han superado el proceso de validación DRIVER. Para recuperar aquellos registros que han podido ser validados puede realizarse la siguiente instrucción SQL.
 
+```SELECT * FROM oairecord WHERE status=1```
+
+La cantidad de registros recuperados coincidirá (en este ejemplo, dado que hay un solo snapshot) con la cantidad de registros indicados en validSize, del servicio invocado.
+
+* Estos registros son únicamente los que han superado el proceso de validación DRIVER previsto por la plataforma.
+
+**Determinación de los errores que cada registro**
+
+* Es parte de los objetivos de la plataforma conocer los errores que se han producido en la cosecha, validación y transformación de los registros. Para esto, contamos con servicios apropiados.
 
