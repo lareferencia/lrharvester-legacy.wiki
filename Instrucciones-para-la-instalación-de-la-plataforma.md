@@ -30,9 +30,13 @@ Modificar la sección
 `
 * Cargar manualmente (por ejemplo desde phpmyadmin) una red nacional, con los siguientes datos de ejemplo:
 
-
+`INSERT INTO `nationalnetwork` (`id`, `countryISO`, `name`, `published`, `runIndexing`, `runTransformation`, `runValidation`, `schedule_id`) VALUES
+(1, 'PE', 'Perú', 1, 1, 1, 1, 1);`
 
 * Cargar manualmente (por ejemplo desde phpmyadmin) un orígen OAI-PMH, con los siguientes datos de ejemplo:
+
+`INSERT INTO `oaiorigin` (`id`, `metadataPrefix`, `name`, `uri`, `network_id`) VALUES
+(1, 'oai_dc', 'Tesis Universidad Católica del Perú', 'http://tesis.pucp.edu.pe/oai/request', 1);`
 
 
 
