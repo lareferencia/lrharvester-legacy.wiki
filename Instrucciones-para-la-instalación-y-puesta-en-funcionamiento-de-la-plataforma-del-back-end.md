@@ -103,7 +103,13 @@ En el caso mostrado con anterioridad, mostrará los estados HARVESTING o, como e
 
 **Validación DRIVER de los registros cosechados**
 
-* La columna status de la base de datos indica aquellos registros que han superado el proceso de validación DRIVER. Para recuperar aquellos registros que han podido ser validados puede realizarse la siguiente instrucción SQL.
+* La columna status de la base de datos indica aquellos registros que han superado el proceso de validación DRIVER. Los valores posibles son 
+
+0 - Inválido 
+1 - Válido 
+2 - No verificado
+
+* Para recuperar aquellos registros que han podido ser validados puede realizarse la siguiente instrucción SQL.
 
 ```
 SELECT * FROM oairecord WHERE status=1
@@ -113,7 +119,7 @@ La cantidad de registros recuperados coincidirá (en este ejemplo, dado que hay 
 
 * Estos registros son únicamente los que han superado el proceso de validación DRIVER previsto por la plataforma.
 
-**Determinación de los errores que cada registro**
+**Determinación de los errores que cada registro presenta**
 
 * Es parte de los objetivos de la plataforma conocer los errores en la aplicación de las directrices que cada uno de los registros presenta. A tal fin, es posible conocer la validación individual de cada registro, a través de la invocación de un webservice.
 
