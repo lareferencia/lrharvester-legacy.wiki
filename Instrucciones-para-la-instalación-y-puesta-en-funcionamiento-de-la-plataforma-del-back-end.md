@@ -115,8 +115,11 @@ La cantidad de registros recuperados coincidirá (en este ejemplo, dado que hay 
 
 * Es parte de los objetivos de la plataforma conocer los errores en la aplicación de las directrices que cada uno de los registros presenta. A tal fin, es posible conocer la validación individual de cada registro, a través de la invocación de un webservice.
 
-* Para la invocación del webservice de validación DRIVER, es preciso conocer el ID interno (otorgado por la plataforma) del mismo. Así, en nuestro ejemplo:
+* Para la invocación del webservice de validación DRIVER, es preciso conocer el ID interno (otorgado por la plataforma) del mismo. Así:
 
 ```http://localhost:8090/private/validateRecordByID/<ID del registro>```
+
+Y para nuestro ejemplo:
+
 ```http://localhost:8090/private/validateRecordByID/13```
 
