@@ -1,4 +1,4 @@
-### Instrucciones para la instalación del back-end
+### Back-end
 
 **Plataforma Win32**
 
