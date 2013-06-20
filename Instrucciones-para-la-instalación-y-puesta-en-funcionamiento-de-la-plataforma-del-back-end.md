@@ -22,13 +22,13 @@ Pre-requisitos
 Modificar la sección
 
 ```	
-        <bean id="dataSource"
+<bean id="dataSource"
 		class="org.springframework.jdbc.datasource.DriverManagerDataSource">
 		<property name="driverClassName" value="com.mysql.jdbc.Driver" />
 		<property name="url" value="jdbc:mysql://localhost/nombre de la base de datos" />
 		<property name="username" value="usuario" />
 		<property name="password" value="clave" />
-	</bean>
+</bean>
 ```
 * Cargar manualmente (por ejemplo desde phpmyadmin) una red nacional, con los siguientes datos de ejemplo:
 
@@ -79,7 +79,8 @@ Con esto, la plataforma enviará un mensaje en texto que indicará que se halla 
 
 Con esto, se presentarán todos los snapshots de la red, en tiempo real en relación a los procesos que se halla realizando
 
-`{
+```
+{
   "transformedSize" : 1637,
   "size" : 1637,
   "deleted" : false,
@@ -95,7 +96,8 @@ Con esto, se presentarán todos los snapshots de la red, en tiempo real en relac
     "rel" : "networkSnapshot.networkSnapshot.network",
     "href" : "http://localhost:8090/rest/networkSnapshot/1/network"
   } ]
-}`
+}
+```
 
 En el caso mostrado con anterioridad, mostrará los estados HARVESTING o, como en el presente caso, INDEXING_FINISHED_ERROR, dado que no ha sido posible encontrar el servicio para indexar los registros.
 
