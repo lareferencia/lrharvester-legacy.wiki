@@ -113,5 +113,16 @@ La cantidad de registros recuperados coincidirá (en este ejemplo, dado que hay 
 
 **Determinación de los errores que cada registro**
 
-* Es parte de los objetivos de la plataforma conocer los errores que se han producido en la cosecha, validación y transformación de los registros. Para esto, contamos con servicios apropiados.
+* Es parte de los objetivos de la plataforma conocer los errores en la aplicación de las directrices que cada uno de los registros presenta. A tal fin, es posible conocer la validación individual de cada registro, a través de la invocación de un webservice.
 
+* Para la invocación del webservice de validación DRIVER, es preciso conocer el ID interno (otorgado por la plataforma) del mismo. Así, en nuestro ejemplo:
+
+```http://localhost:8090/private/validateRecordByID/<ID del registro>```
+```http://localhost:8090/private/validateRecordByID/13```
+
+Nos devolverá el siguiente resultado en JSON
+
+```
+{"valid":false,"fieldResults":{"dc:rights":{"fieldName":"dc:rights","mandatory":false,"valid":false,"results":[]},"dc:type":{"fieldName":"dc:type","mandatory":true,"valid":false,"results":[{"valid":false,"ruleName":"type:driver","receivedValue":"Tesis"},{"valid":false,"ruleName":"type:status","receivedValue":"Tesis"}]},"dc:subject":{"fieldName":"dc:subject","mandatory":false,"valid":true,"results":[{"valid":true,"ruleName":"subject:not_empty","receivedValue":"34"},{"valid":true,"ruleName":"subject:not_empty","receivedValue":"42"},{"valid":true,"ruleName":"subject:not_empty","receivedValue":"47"},{"valid":true,"ruleName":"subject:not_empty","receivedValue":"32"}]},"dc:creator":{"fieldName":"dc:creator","mandatory":true,"valid":true,"results":[{"valid":true,"ruleName":"creator:not_empty","receivedValue":"22"},{"valid":true,"ruleName":"creator:not_empty","receivedValue":"21"},{"valid":true,"ruleName":"creator:not_empty","receivedValue":"24"},{"valid":true,"ruleName":"creator:not_empty","receivedValue":"25"}]},"dc:format":{"fieldName":"dc:format","mandatory":false,"valid":false,"results":[]},"dc:date":{"fieldName":"dc:date","mandatory":true,"valid":true,"results":[{"valid":true,"ruleName":"date:regex","receivedValue":"2013-01-07T22:26:52Z"},{"valid":true,"ruleName":"date:regex","receivedValue":"2013-01-07T22:26:52Z"},{"valid":true,"ruleName":"date:regex","receivedValue":"2005"},{"valid":true,"ruleName":"date:regex","receivedValue":"2013-01-07"}]},"dc:identifier":{"fieldName":"dc:identifier","mandatory":true,"valid":true,"results":[{"valid":true,"ruleName":"identifier:not_empty","receivedValue":"http://tesis.pucp.edu.pe/repositorio/handle/123456789/1677"}]},"dc:description":{"fieldName":"dc:description","mandatory":false,"valid":true,"results":[{"valid":true,"ruleName":"description:not_empty","receivedValue":"1796"}]},"dc:language":{"fieldName":"dc:language","mandatory":false,"valid":true,"results":[]},"dc:relation":{"fieldName":"dc:relation","mandatory":false,"valid":false,"results":[]},"dc:title":{"fieldName":"dc:title","mandatory":true,"valid":true,"results":[{"valid":true,"ruleName":"title:not_empty","receivedValue":"110"}]}},"validationContentDetails":"dc:type:Tesis;dc:type:Tesis;;;;;;;;;;;;;;;"}
+
+```
