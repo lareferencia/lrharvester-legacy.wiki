@@ -117,9 +117,13 @@ La cantidad de registros recuperados coincidirá (en este ejemplo, dado que hay 
 
 * Para la invocación del webservice de validación DRIVER, es preciso conocer el ID interno (otorgado por la plataforma) del mismo. Así:
 
-```http://localhost:8090/private/validateRecordByID/<ID del registro>```
+```
+http://localhost:8090/private/validateRecordByID/<ID del registro>
+```
 
 Y para nuestro ejemplo:
 
-```http://localhost:8090/private/validateRecordByID/13```
+```
+http://localhost:8090/private/validateRecordByID/13
+```
 
