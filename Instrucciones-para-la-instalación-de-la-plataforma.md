@@ -3,9 +3,28 @@
 **Plataforma Win32**
 
 Pre-requisitos
-JVM 1.6 o superior
-MySQL 5.x 
-Apache Maven 
+* JVM/JDK 1.60 o superior (testeado con versión JDK 1.6.06)
+* MySQL 5.x (testeado con versión 5.0.51b-community-nt-log)
+* Apache Maven 2.2 o superior (testeado versión 2.2.1)
+
+Instalación
+
+* Descargar imágen zip de la carpeta back-end del repositorio de github
+* Para ejecutarlo en forma autónoma desde el servlet container jetty, mover la carpeta src\main\resources\validator.datadir y el archivo backend\src\main\resources\indexer.xsl a la carpeta home del backend, es decir deberían colgar ambos de backend.
+* Crear en mysql una base de datos la cual contendrá el modelo de datos del agregador.
+* Configurar el acceso a esta base de datos en el archivo backend\src\main\resources\META-INF\spring\app-context.xml
+
+Modificar la sección
+
+`	<bean id="dataSource"
+		class="org.springframework.jdbc.datasource.DriverManagerDataSource">
+		<property name="driverClassName" value="com.mysql.jdbc.Driver" />
+		<property name="url" value="jdbc:mysql://localhost/nombre de la base de datos" />
+		<property name="username" value="usuario" />
+		<property name="password" value="clave" />
+	</bean>
+`
+
 
 **Plataforma Linux**
 
