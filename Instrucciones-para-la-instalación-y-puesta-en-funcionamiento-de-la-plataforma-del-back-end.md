@@ -105,7 +105,9 @@ En el caso mostrado con anterioridad, mostrará los estados HARVESTING o, como e
 
 * La columna status de la base de datos indica aquellos registros que han superado el proceso de validación DRIVER. Para recuperar aquellos registros que han podido ser validados puede realizarse la siguiente instrucción SQL.
 
-```SELECT * FROM oairecord WHERE status=1```
+```
+SELECT * FROM oairecord WHERE status=1
+```
 
 La cantidad de registros recuperados coincidirá (en este ejemplo, dado que hay un solo snapshot) con la cantidad de registros indicados en validSize, del servicio invocado.
 
