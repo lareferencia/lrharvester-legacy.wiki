@@ -21,7 +21,8 @@ Pre-requisitos
 
 Modificar la sección
 
-```	<bean id="dataSource"
+```	`
+       <bean id="dataSource"
 		class="org.springframework.jdbc.datasource.DriverManagerDataSource">
 		<property name="driverClassName" value="com.mysql.jdbc.Driver" />
 		<property name="url" value="jdbc:mysql://localhost/nombre de la base de datos" />
