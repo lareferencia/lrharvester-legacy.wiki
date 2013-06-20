@@ -45,9 +45,17 @@ Modificar la sección
 * Con estos datos mínimos cargados en la base de datos, estamos en condiciones de dar startup de los servicios y comenzar el proceso de cosecha sobre el orígen OAI-PMH. Esto se realizará compilando la aplicación e indicando que se instancie en un servlet container jetty, el cual por default atenderá en el puerto 8090.
 
 `mvn clean package jetty:run`
- 
+
 * El comando anterior descargará los plug-ins de maven especificados en el proyecto e instanciará la aplicación back-end. Al final del proceso, la misma estará lista para responder a los webservices REST.
 
+* Con esto, podremos ya verificar si es que la plataforma ha reconocido la red creada y posteriormente iniciar el proceso de cosecha para la misma.
+
+`http://localhost:8090/public/listNetworks`
+
+Con esto, la plataforma devolverá la información de la red creada y reconocida en formato JSON
+
+`[{"networkID":1,"country":"PE","name":"Perú","snapshotID":null,"datestamp":null,"size":0,"validSize":0}]`
 
 **Invocación del proceso de cosecha**
+
 
