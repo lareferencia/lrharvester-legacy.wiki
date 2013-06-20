@@ -21,14 +21,14 @@ Pre-requisitos
 
 Modificar la sección
 
-`	<bean id="dataSource"
+```	<bean id="dataSource"
 		class="org.springframework.jdbc.datasource.DriverManagerDataSource">
 		<property name="driverClassName" value="com.mysql.jdbc.Driver" />
 		<property name="url" value="jdbc:mysql://localhost/nombre de la base de datos" />
 		<property name="username" value="usuario" />
 		<property name="password" value="clave" />
 	</bean>
-`
+```
 * Cargar manualmente (por ejemplo desde phpmyadmin) una red nacional, con los siguientes datos de ejemplo:
 
 `INSERT INTO nationalnetwork (id, countryISO, name, published, runIndexing, runTransformation, runValidation, schedule_id) VALUES (1, 'PE', 'Perú', 1, 1, 1, 1, 1);`
