@@ -57,6 +57,9 @@ La plataforma entonces devolverá la información de la red creada y reconocida 
 
 `[{"networkID":1,"country":"PE","name":"Perú","snapshotID":null,"datestamp":null,"size":0,"validSize":0}]`
 
+
+***
+
 **Invocación del proceso de cosecha**
 
 * El proceso de cosecha de cada red se puede invocar manualmente, invocando un servicio REST, el pre-requisito es conocer el ID de la red, como se mostrado anteriormente sería el número que acompaña a networkID.
@@ -68,6 +71,9 @@ En el caso del ejemplo que llevamos, sería
 `http://localhost:8090/private/harvester/1`
 
 Con esto, la plataforma enviará un mensaje en texto que indicará que se halla cosechando la red identificada con el número 1 y generará los registros cosechados y transformados de acuerdo a las reglas de transformación en la tabla oairecord.
+
+
+***
 
 **Verificación en línea del estado de la cosecha**
 
@@ -101,6 +107,8 @@ Con esto, se presentarán todos los snapshots de la red, en tiempo real en relac
 
 En el caso mostrado con anterioridad, mostrará los estados HARVESTING o, como en el presente caso, INDEXING_FINISHED_ERROR, dado que no ha sido posible encontrar el servicio para indexar los registros.
 
+***
+
 **Validación DRIVER de los registros cosechados**
 
 * La columna status de la base de datos indica aquellos registros que han superado el proceso de validación DRIVER. Los valores posibles son 
@@ -118,6 +126,9 @@ SELECT * FROM oairecord WHERE status=1
 La cantidad de registros recuperados coincidirá (en este ejemplo, dado que hay un solo snapshot) con la cantidad de registros indicados en validSize, del servicio invocado.
 
 * Estos registros son únicamente los que han superado el proceso de validación DRIVER previsto por la plataforma.
+
+
+***
 
 **Determinación de los errores que cada registro presenta**
 
