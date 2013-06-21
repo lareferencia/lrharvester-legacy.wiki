@@ -50,5 +50,11 @@ http://localhost:8090/public/listProviderStats
 
 **Webservices de acceso restringido**
 
+```
+http://localhost:8090/rest/networkSnapshot/<id del snapshot>
+```
+* Requiere: <id del snapshot> 
+* Acción que desarrolla: Ninguna
+* Retorna: JSON con el estado actual del snapshot, los estados posibles pueden ser HARVESTING, RETRYING, INDEXED, VALID
 
 
