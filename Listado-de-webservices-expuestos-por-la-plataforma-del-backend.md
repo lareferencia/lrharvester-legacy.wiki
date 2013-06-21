@@ -32,14 +32,6 @@ http://localhost:8090/public/listNetworksHistory
 
 
 ```
-http://localhost:8090/private/harvester/<id de la red>
-```
-* Requiere: id de la red
-* Acción que desarrolla: Realiza la cosecha de la red indicada 
-* Retorna: Mensaje indicando el proceso de la cosecha 
-
-
-```
 http://localhost:8090/public/listProviderStats
 ```
 * Requiere: nada
@@ -71,6 +63,16 @@ http://localhost:8090/rest/networkSnapshot/<id del snapshot>
 * Requiere: id del snapshot
 * Acción que desarrolla: Ninguna
 * Retorna: JSON con el estado actual del snapshot, los estados posibles pueden ser HARVESTING, RETRYING, INDEXED, VALID
+
+
+```
+http://localhost:8090/private/harvester/<id de la red>
+```
+* Requiere: id de la red
+* Acción que desarrolla: Realiza la cosecha de la red indicada 
+* Retorna: Mensaje indicando el proceso de la cosecha 
+
+
 
 ```
 http://localhost:8090/private/validateRecordByID/<id del registro>
