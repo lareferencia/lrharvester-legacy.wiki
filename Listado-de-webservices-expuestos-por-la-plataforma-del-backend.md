@@ -7,6 +7,30 @@ http://localhost:8090/public/listNetworks
 
 
 ```
+http://localhost:8090/public/listSnapshotsByCountryISO/<ISO>
+http://localhost:8090/public/lastGoodKnowSnapshotByNetworkID/<id de la red>
+```
+* Requiere: ISO del país requerido o id de la red requerida
+* Acción que desarrolla: Ninguna
+* Retorna: El listado de todos los snapshots de cosecha, válidos e inválidos que la plataforma administra.
+
+```
+http://localhost:8090/public/lastGoodKnowSnapshotByCountryISO/<ISO>
+```
+* Requiere: ISO del país requerido
+* Acción que desarrolla: Ninguna
+* Retorna: La información del último snapshot de registros correctamente cosechado e indexado de un país.
+
+```
+http://localhost:8090/public/listNetworksHistory
+```
+* Requiere: Nada
+* Acción que desarrolla: Ninguna
+* Retorna: Retorna las redes y el listado de snapshots válidos que se administran
+
+
+
+```
 http://localhost:8090/private/harvester/<id de la red>
 ```
 * Requiere: <id de la red> 
