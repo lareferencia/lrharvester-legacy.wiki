@@ -148,7 +148,7 @@ Y la plataforma devolverá un listado como el siguiente:
 
 
 
-
+***
 
 **Determinación de los errores que cada registro presenta**
 
