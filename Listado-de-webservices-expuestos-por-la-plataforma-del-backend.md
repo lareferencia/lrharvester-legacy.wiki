@@ -34,7 +34,7 @@ http://localhost:8090/public/listNetworksHistory
 ```
 http://localhost:8090/private/harvester/<id de la red>
 ```
-* Requiere: <id de la red> 
+* Requiere: id de la red
 * Acción que desarrolla: Realiza la cosecha de la red indicada 
 * Retorna: Mensaje indicando el proceso de la cosecha 
 
@@ -42,9 +42,24 @@ http://localhost:8090/private/harvester/<id de la red>
 ```
 http://localhost:8090/public/listProviderStats
 ```
-* Requiere: <id de la red> 
+* Requiere: nada
 * Acción que desarrolla: Ninguna
 * Retorna: JSON con los IPs que han accedido a la pieza de OAI Data Provider ordenado de mayor acceso al menor.
+
+
+```
+http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/<id snapshot>
+```
+* Requiere: id del snapshot
+* Acción que desarrolla: Ninguna
+* Retorna: JSON con los IDs de los registros que no superaron el proceso de validación previsto
+
+
+```
+http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/<id snapshot>
+```
+
+
 
 ***
 
@@ -53,8 +68,15 @@ http://localhost:8090/public/listProviderStats
 ```
 http://localhost:8090/rest/networkSnapshot/<id del snapshot>
 ```
-* Requiere: <id del snapshot> 
+* Requiere: id del snapshot
 * Acción que desarrolla: Ninguna
 * Retorna: JSON con el estado actual del snapshot, los estados posibles pueden ser HARVESTING, RETRYING, INDEXED, VALID
+
+```
+http://localhost:8090/private/validateRecordByID/<id del registro>
+```
+* Requiere: id del registro a verificar
+* Acción que desarrolla: Ninguna
+* Retorna: JSON con el informe detallado de validación del registro con la aplicación de cada regla.
 
 
