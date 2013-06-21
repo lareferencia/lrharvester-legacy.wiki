@@ -146,7 +146,26 @@ http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/<ID snap>
 
 Y la plataforma devolverá un listado como el siguiente:
 
+```
 
+{"links":[{"rel":"next","href":"http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/1?page=1&size=100"},
+{"rel":"first","href":"http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/1?page=0&size=100"},{"rel":"last","href":"http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/1?page=16&size=100"},
+{"rel":"self","href":"http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/1?page=0&size=100"}]
+,"sort":null,"totalPages":17,
+"numberOfElements":100,
+"totalElements":1623,
+"firstPage":true,
+"lastPage":false,
+"size":100,
+"number":0,
+"content":[{"id":13,"identifier":"oai:tesis.pucp.edu.pe:123456789/1677","status":"INVALID","belongsToCollection":false,"belongsToCollectionDetails":"dc:type:Tesis;dc:type:info:eu-repo/semantics/publishedVersion"},
+
+{"id":14,"identifier":"oai:tesis.pucp.edu.pe:123456789/1674","status":"INVALID","belongsToCollection":false,"belongsToCollectionDetails":"dc:type:Tesis;dc:type:info:eu-repo/semantics/publishedVersion"},
+
+{"id":15,"identifier":"oai:tesis.pucp.edu.pe:123456789/1675","status":"INVALID","belongsToCollection":false,"belongsToCollectionDetails":"dc:type:Tesis;dc:type:info:eu-repo/semantics/publishedVersion"},
+....
+
+```
 
 ***
 
