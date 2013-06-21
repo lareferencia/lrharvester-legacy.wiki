@@ -169,7 +169,7 @@ Como puede verse, se indica que el status es inválido, no ha podido ser mapeado
 * Para la invocación del webservice de validación DRIVER, es preciso conocer el ID interno (otorgado por la plataforma) del mismo, y presente en el primer elemento de la devolución en el listado anterior
 
 ```
-{"id":15,
+{"id":13,
 ```
 
 ```
