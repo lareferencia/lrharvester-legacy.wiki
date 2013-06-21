@@ -33,15 +33,17 @@ Modificar la sección
 * Cargar manualmente (por ejemplo desde phpmyadmin) una red nacional, con los siguientes datos de ejemplo:
 
 ```
-INSERT INTO nationalnetwork (id, countryISO, name, published, runIndexing, runTransformation, runValidation, schedule_id) VALUES (1, 'PE', 'Perú', 1, 1, 1, 1, 1);
+INSERT INTO nationalnetwork (id, countryISO, name, published, runIndexing, runTransformation, runValidation, schedule_id) VALUES (1, '<ISO país>', '<nombre desarrollado país>', 1, 1, 1, 1, 1);
 ```
 
 * Cargar manualmente (por ejemplo desde phpmyadmin) un orígen OAI-PMH, con los siguientes datos de ejemplo:
 
 ```
 INSERT INTO oaiorigin (id, metadataPrefix, name, uri, network_id) VALUES
-(1, 'oai_dc', 'Tesis Universidad Católica del Perú', 'http://tesis.pucp.edu.pe/oai/request', 1);
+(1, 'oai_dc', 'Tesis Universidad Católica del <País>', '<url>/oai/request', 1);
 ```
+
+* Estas cargas manuales serán reemplazadas pronto por el desarrollo de la interfaz administrativa para el rol de administrador de la plataforma.
 
 * Cargar manualmente un scheduler de cosecha para las redes. Para el ejemplo siguiente dejaremos programada la cosecha para los días 31 de Diciembre
 
@@ -59,7 +61,7 @@ INSERT INTO oaiorigin (id, metadataPrefix, name, uri, network_id) VALUES
 
 La plataforma entonces devolverá la información de la red creada y reconocida en formato JSON
 
-`[{"networkID":1,"country":"PE","name":"Perú","snapshotID":null,"datestamp":null,"size":0,"validSize":0}]`
+`[{"networkID":1,"country":"<ISO pais>","name":"<Pais>","snapshotID":null,"datestamp":null,"size":0,"validSize":0}]`
 
 
 ***
@@ -139,11 +141,11 @@ Y la plataforma devolverá un listado como el siguiente:
 "lastPage":false,
 "size":100,
 "number":0,
-"content":[{"id":13,"identifier":"oai:tesis.pucp.edu.pe:123456789/1677","status":"INVALID","belongsToCollection":false,"belongsToCollectionDetails":"dc:type:Tesis;dc:type:info:eu-repo/semantics/publishedVersion"},
+"content":[{"id":13,"identifier":"oai:tesis.edu.al:123456789/1677","status":"INVALID","belongsToCollection":false,"belongsToCollectionDetails":"dc:type:Tesis;dc:type:info:eu-repo/semantics/publishedVersion"},
 
-{"id":14,"identifier":"oai:tesis.pucp.edu.pe:123456789/1674","status":"INVALID","belongsToCollection":false,"belongsToCollectionDetails":"dc:type:Tesis;dc:type:info:eu-repo/semantics/publishedVersion"},
+{"id":14,"identifier":"oai:tesis.edu.al:123456789/1674","status":"INVALID","belongsToCollection":false,"belongsToCollectionDetails":"dc:type:Tesis;dc:type:info:eu-repo/semantics/publishedVersion"},
 
-{"id":15,"identifier":"oai:tesis.pucp.edu.pe:123456789/1675","status":"INVALID","belongsToCollection":false,"belongsToCollectionDetails":"dc:type:Tesis;dc:type:info:eu-repo/semantics/publishedVersion"},
+{"id":15,"identifier":"oai:tesis.edu.al:123456789/1675","status":"INVALID","belongsToCollection":false,"belongsToCollectionDetails":"dc:type:Tesis;dc:type:info:eu-repo/semantics/publishedVersion"},
 ....
 
 ```
@@ -155,7 +157,7 @@ Como se puede observar, se devuelve como header los links para efectuar navegaci
 Lo anterior, permite a primera vista, discriminar si es que el registro ha sido rechazado por un tipo no válido para LA Referencia o no:
 
 ```
-{"id":15,"identifier":"oai:tesis.pucp.edu.pe:123456789/1675",
+{"id":15,"identifier":"oai:tesis.edu.al:123456789/1675",
 "status":"INVALID",
 "belongsToCollection":false,
 "belongsToCollectionDetails":"dc:type:Tesis;dc:type:info:eu-repo/semantics/publishedVersion"},
@@ -187,7 +189,7 @@ http://localhost:8090/private/validateRecordByID/13
 Lo cual retornará
 
 ```
-{"valid":false,"fieldResults":{"dc:rights":{"fieldName":"dc:rights","mandatory":false,"valid":false,"results":[]},"dc:type":{"fieldName":"dc:type","mandatory":true,"valid":false,"results":[{"valid":false,"ruleName":"type:driver","receivedValue":"Tesis"},{"valid":false,"ruleName":"type:status","receivedValue":"Tesis"}]},"dc:subject":{"fieldName":"dc:subject","mandatory":false,"valid":true,"results":[{"valid":true,"ruleName":"subject:not_empty","receivedValue":"34"},{"valid":true,"ruleName":"subject:not_empty","receivedValue":"42"},{"valid":true,"ruleName":"subject:not_empty","receivedValue":"47"},{"valid":true,"ruleName":"subject:not_empty","receivedValue":"32"}]},"dc:creator":{"fieldName":"dc:creator","mandatory":true,"valid":true,"results":[{"valid":true,"ruleName":"creator:not_empty","receivedValue":"22"},{"valid":true,"ruleName":"creator:not_empty","receivedValue":"21"},{"valid":true,"ruleName":"creator:not_empty","receivedValue":"24"},{"valid":true,"ruleName":"creator:not_empty","receivedValue":"25"}]},"dc:format":{"fieldName":"dc:format","mandatory":false,"valid":false,"results":[]},"dc:date":{"fieldName":"dc:date","mandatory":true,"valid":true,"results":[{"valid":true,"ruleName":"date:regex","receivedValue":"2013-01-07T22:26:52Z"},{"valid":true,"ruleName":"date:regex","receivedValue":"2013-01-07T22:26:52Z"},{"valid":true,"ruleName":"date:regex","receivedValue":"2005"},{"valid":true,"ruleName":"date:regex","receivedValue":"2013-01-07"}]},"dc:identifier":{"fieldName":"dc:identifier","mandatory":true,"valid":true,"results":[{"valid":true,"ruleName":"identifier:not_empty","receivedValue":"http://tesis.pucp.edu.pe/repositorio/handle/123456789/1677"}]},"dc:description":{"fieldName":"dc:description","mandatory":false,"valid":true,"results":[{"valid":true,"ruleName":"description:not_empty","receivedValue":"1796"}]},"dc:language":{"fieldName":"dc:language","mandatory":false,"valid":true,"results":[]},"dc:relation":{"fieldName":"dc:relation","mandatory":false,"valid":false,"results":[]},"dc:title":{"fieldName":"dc:title","mandatory":true,"valid":true,"results":[{"valid":true,"ruleName":"title:not_empty","receivedValue":"110"}]}},"validationContentDetails":"dc:type:Tesis;dc:type:Tesis;;;;;;;;;;;;;;;"}
+{"valid":false,"fieldResults":{"dc:rights":{"fieldName":"dc:rights","mandatory":false,"valid":false,"results":[]},"dc:type":{"fieldName":"dc:type","mandatory":true,"valid":false,"results":[{"valid":false,"ruleName":"type:driver","receivedValue":"Tesis"},{"valid":false,"ruleName":"type:status","receivedValue":"Tesis"}]},"dc:subject":{"fieldName":"dc:subject","mandatory":false,"valid":true,"results":[{"valid":true,"ruleName":"subject:not_empty","receivedValue":"34"},{"valid":true,"ruleName":"subject:not_empty","receivedValue":"42"},{"valid":true,"ruleName":"subject:not_empty","receivedValue":"47"},{"valid":true,"ruleName":"subject:not_empty","receivedValue":"32"}]},"dc:creator":{"fieldName":"dc:creator","mandatory":true,"valid":true,"results":[{"valid":true,"ruleName":"creator:not_empty","receivedValue":"22"},{"valid":true,"ruleName":"creator:not_empty","receivedValue":"21"},{"valid":true,"ruleName":"creator:not_empty","receivedValue":"24"},{"valid":true,"ruleName":"creator:not_empty","receivedValue":"25"}]},"dc:format":{"fieldName":"dc:format","mandatory":false,"valid":false,"results":[]},"dc:date":{"fieldName":"dc:date","mandatory":true,"valid":true,"results":[{"valid":true,"ruleName":"date:regex","receivedValue":"2013-01-07T22:26:52Z"},{"valid":true,"ruleName":"date:regex","receivedValue":"2013-01-07T22:26:52Z"},{"valid":true,"ruleName":"date:regex","receivedValue":"2005"},{"valid":true,"ruleName":"date:regex","receivedValue":"2013-01-07"}]},"dc:identifier":{"fieldName":"dc:identifier","mandatory":true,"valid":true,"results":[{"valid":true,"ruleName":"identifier:not_empty","receivedValue":"http://tesis.edu.al/repositorio/handle/123456789/1677"}]},"dc:description":{"fieldName":"dc:description","mandatory":false,"valid":true,"results":[{"valid":true,"ruleName":"description:not_empty","receivedValue":"1796"}]},"dc:language":{"fieldName":"dc:language","mandatory":false,"valid":true,"results":[]},"dc:relation":{"fieldName":"dc:relation","mandatory":false,"valid":false,"results":[]},"dc:title":{"fieldName":"dc:title","mandatory":true,"valid":true,"results":[{"valid":true,"ruleName":"title:not_empty","receivedValue":"110"}]}},"validationContentDetails":"dc:type:Tesis;dc:type:Tesis;;;;;;;;;;;;;;;"}
 ```
 
 Como puede observarse, se presenta el análisis de cada regla aplicada al registro, con lo que en el caso anterior, vemos que
