@@ -1,3 +1,5 @@
+**Webservices de acceso público**
+
 ```
 http://localhost:8090/public/listNetworks
 ```
@@ -29,9 +31,24 @@ http://localhost:8090/public/listNetworksHistory
 * Retorna: Retorna las redes y el listado de snapshots válidos que se administran
 
 
-
 ```
 http://localhost:8090/private/harvester/<id de la red>
 ```
 * Requiere: <id de la red> 
 * Acción que desarrolla: Realiza la cosecha de la red indicada 
+* Retorna: Mensaje indicando el proceso de la cosecha 
+
+
+```
+http://localhost:8090/public/listProviderStats
+```
+* Requiere: <id de la red> 
+* Acción que desarrolla: Ninguna
+* Retorna: JSON con los IPs que han accedido a la pieza de OAI Data Provider ordenado de mayor acceso al menor.
+
+***
+
+**Webservices de acceso restringido**
+
+
+
