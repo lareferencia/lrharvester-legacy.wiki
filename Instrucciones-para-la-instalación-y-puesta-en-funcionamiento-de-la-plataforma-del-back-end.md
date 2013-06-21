@@ -167,12 +167,31 @@ Y la plataforma devolverá un listado como el siguiente:
 
 ```
 
+Como se puede observar, se devuelve como header los links para efectuar navegación en el listado de registros inválidos y posteriormente, bajo la entrada de content, se devuelve el listado indicando el oai header id de cada registro que ha resultado inválido.
+
+**Por especificación de los requerimientos de la plataforma, en este listado aparecerá solo una aclaración relacionada con aquellos registros que han sido rechazados por el metadato dc:type**
+
+Lo anterior, permite a primera vista, discriminar si es que el registro ha sido rechazado por un tipo no válido para LA Referencia o no:
+
+```
+{"id":15,"identifier":"oai:tesis.pucp.edu.pe:123456789/1675",
+"status":"INVALID",
+"belongsToCollection":false,
+"belongsToCollectionDetails":"dc:type:Tesis;dc:type:info:eu-repo/semantics/publishedVersion"},
+```
+
+Como puede verse, se indica que el status es inválido, no ha podido ser mapeado en un tipo en particular y no ha validado el metadato dc:type para DRIVER, puede verse que el contenido de este metadato es Tesis y en otra ocurrencia: info:eu-repo/semantics/publishedVersion (valor el cual ha sido agregado por el proceso de transformación). Al no poder mapear con  un tipo válido de LA Referencia, el registro es rechazado.
+
 ***
 
-**Determinación de los errores que cada registro presenta**
+**Detalle del diagnóstico de validación de cada registro**
 
+* Contando con el informe de la sección anterior, es que podrán determinarse los registros cosechados inválidos, puede que con el detalle basado en el metadato dc:type resulte suficiente para la revisión o puede que se requiera un diagnóstico detallado de la validación del registro.
+* Para la invocación del webservice de validación DRIVER, es preciso conocer el ID interno (otorgado por la plataforma) del mismo, y presente en el primer elemento de la devolución en el listado anterior
 
-* Para la invocación del webservice de validación DRIVER, es preciso conocer el ID interno (otorgado por la plataforma) del mismo. Así:
+```
+{"id":15,
+```
 
 ```
 http://localhost:8090/private/validateRecordByID/<ID del registro>
