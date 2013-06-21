@@ -47,10 +47,6 @@ http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/<id snapshot>
 * Retorna: JSON con los IDs de los registros que no superaron el proceso de validación previsto
 
 
-```
-http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/<id snapshot>
-```
-
 
 
 ***
