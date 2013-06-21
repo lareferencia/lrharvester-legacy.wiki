@@ -5,7 +5,8 @@ http://localhost:8090/public/listNetworks
 ```
 * Requiere: Nada
 * Acción que desarrolla: Ninguna
-* Retorna: el listado de las redes registradas en la plataforma
+* Retorna: el listado de las redes registradas en la plataforma, el último snapshot válido y la información relacionada con los registros cosechados y validados en el último proceso de cosecha.
+* Consumido por: Front-End, sección países.
 
 
 ```
