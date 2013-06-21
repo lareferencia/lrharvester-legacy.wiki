@@ -85,7 +85,9 @@ Con esto, la plataforma enviará un mensaje en texto que indicará que se halla 
 
 * Para revisar todos los snapshots de una red en particular puede usarse la invocación al siguiente servicio
 
-`http://localhost:8090/rest/networkSnapshot/<ID de la red>`
+````
+http://localhost:8090/public/listSnapshotsByCountryISO/<ISO pais>
+```
 
 Con esto, se presentarán todos los snapshots de la red, en tiempo real en relación a los procesos que se halla realizando
 
