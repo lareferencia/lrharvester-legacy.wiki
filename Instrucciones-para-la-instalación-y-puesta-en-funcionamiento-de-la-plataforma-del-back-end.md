@@ -134,9 +134,24 @@ La cantidad de registros recuperados coincidirá (en este ejemplo, dado que hay 
 
 ***
 
+**Listado de registros que han presentado dificultades en el proceso de validación DRIVER**
+
+* Es parte de los objetivos de la plataforma conocer los errores en la aplicación de las directrices que cada uno de los registros presenta. A tal fin, es posible usar un webservice implementado por la plataforma del back-end, la cual presentará en forma paginada el listado de registros que no han superado los procesos de validación.
+
+* Para esto, es preciso conocer el ID del snapshot del cual se quiere extraer este listado
+
+```
+http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/<ID snap>
+```
+
+Y la plataforma devolverá un listado como el siguiente:
+
+
+
+
+
 **Determinación de los errores que cada registro presenta**
 
-* Es parte de los objetivos de la plataforma conocer los errores en la aplicación de las directrices que cada uno de los registros presenta. A tal fin, es posible conocer la validación individual de cada registro, a través de la invocación de un webservice.
 
 * Para la invocación del webservice de validación DRIVER, es preciso conocer el ID interno (otorgado por la plataforma) del mismo. Así:
 
@@ -163,4 +178,3 @@ Como puede observarse, se presenta el análisis de cada regla aplicada al regist
 ```
 
 El validador ha comprobado los valores adecuados para el metadato dc:type, encontrando en la regla específica relacionada con la ocurrencia del tipo, el valor Tesis, al no poder ser mapeada con ninguno de los valores de mapeo previstos, es que se conserva con este valor, el cual hace que se deseche el registro, dado que es una regla mandatoria.
-
