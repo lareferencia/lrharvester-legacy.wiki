@@ -14,7 +14,7 @@ Pre-requisitos
 
 **Instalación**
 
-* Descargar imágen zip de la carpeta back-end del repositorio de github
+* git-clone del repositorio. Opcionalmente para plataforma Win, si no se quiere descargar el cliente git, existe la posibilidad de descargar el repositorio como archivo zip (aunque deberá actualizarse manualmente).
 * Para ejecutarlo en forma autónoma desde el servlet container jetty, mover la carpeta src\main\resources\validator.datadir y el archivo backend\src\main\resources\indexer.xsl a la carpeta home del backend, es decir deberían colgar ambos de backend.
 * Crear en mysql una base de datos la cual contendrá el modelo de datos del agregador.
 * Configurar el acceso a esta base de datos en el archivo backend\src\main\resources\META-INF\spring\app-context.xml
