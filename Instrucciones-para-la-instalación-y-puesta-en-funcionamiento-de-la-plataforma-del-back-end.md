@@ -30,6 +30,13 @@ Modificar la sección
 		<property name="password" value="clave" />
 </bean>
 ```
+
+* Con la conexión configurada y la base de datos creada, estamos en condiciones de dar startup de los servicios y dar lugar a la creación de las tablas en el modelo de datos, cosa que la aplicación realizará en forma automática. Esto se realizará compilando la aplicación e indicando que se instancie en un servlet container jetty, el cual por default atenderá en el puerto 8090.
+
+`mvn clean package jetty:run`
+
+* Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty se halla levantado y escuchando
+
 * Cargar manualmente (por ejemplo desde phpmyadmin) una red nacional, con los siguientes datos de ejemplo:
 
 ```
@@ -49,9 +56,6 @@ INSERT INTO oaiorigin (id, metadataPrefix, name, uri, network_id) VALUES
 
 `INSERT INTO schedule (id, cronExpression) VALUES (1, '00 00 00 31 12 *');`
 
-* Con estos datos mínimos cargados en la base de datos, estamos en condiciones de dar startup de los servicios y comenzar el proceso de cosecha sobre el orígen OAI-PMH. Esto se realizará compilando la aplicación e indicando que se instancie en un servlet container jetty, el cual por default atenderá en el puerto 8090.
-
-`mvn clean package jetty:run`
 
 * El comando anterior descargará los plug-ins de maven especificados en el proyecto e instanciará la aplicación back-end. Al final del proceso, la misma estará lista para responder a los webservices REST.
 
