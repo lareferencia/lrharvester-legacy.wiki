@@ -46,13 +46,13 @@ Modificar la sección
 * Dado que las tablas del modelo de datos del backend ya se hallan generadas, podemos cargar manualmente (por ejemplo desde phpmyadmin) una red nacional, con los siguientes datos de ejemplo:
 
 ```
-INSERT INTO nationalnetwork (id, countryISO, name, published, runIndexing, runTransformation, runValidation, schedule_id) VALUES (1, '<ISO país>', '<nombre desarrollado país>', 1, 1, 1, 1, 1);
+INSERT INTO NationalNetwork (id, countryISO, name, published, runIndexing, runTransformation, runValidation, schedule_id) VALUES (1, '<ISO país>', '<nombre desarrollado país>', 1, 1, 1, 1, 1);
 ```
 
 * Cargar manualmente (por ejemplo desde phpmyadmin) un orígen OAI-PMH, con los siguientes datos de ejemplo:
 
 ```
-INSERT INTO oaiorigin (id, metadataPrefix, name, uri, network_id) VALUES
+INSERT INTO OAIOrigin (id, metadataPrefix, name, uri, network_id) VALUES
 (1, 'oai_dc', 'Tesis Universidad Católica del <País>', '<url>/oai/request', 1);
 ```
 
