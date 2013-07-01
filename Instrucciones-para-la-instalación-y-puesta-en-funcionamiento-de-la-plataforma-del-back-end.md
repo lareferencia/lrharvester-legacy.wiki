@@ -35,9 +35,15 @@ Modificar la sección
 
 `mvn clean package jetty:run`
 
-* Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty se halla levantado y escuchando
+* Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty se halla levantado y escuchando en el puerto anteriormente indicado
 
-* Cargar manualmente (por ejemplo desde phpmyadmin) una red nacional, con los siguientes datos de ejemplo:
+```
+2013-07-01 11:40:37,732  INFO gframework.web.servlet.DispatcherServlet: 472 - FrameworkServlet 'appServlet': initialization completed in 390 ms
+2013-07-01 11:40:37.775:INFO:oejs.AbstractConnector:Started SelectChannelConnector@0.0.0.0:8090
+[INFO] Started Jetty Server
+```
+
+* Dado que las tablas del modelo de datos del backend ya se hallan generadas, podemos cargar manualmente (por ejemplo desde phpmyadmin) una red nacional, con los siguientes datos de ejemplo:
 
 ```
 INSERT INTO nationalnetwork (id, countryISO, name, published, runIndexing, runTransformation, runValidation, schedule_id) VALUES (1, '<ISO país>', '<nombre desarrollado país>', 1, 1, 1, 1, 1);
