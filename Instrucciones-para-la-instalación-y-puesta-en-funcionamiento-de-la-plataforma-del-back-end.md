@@ -60,7 +60,7 @@ INSERT INTO OAIOrigin (id, metadataPrefix, name, uri, network_id) VALUES
 
 * Cargar manualmente un scheduler de cosecha para las redes. Para el ejemplo siguiente dejaremos programada la cosecha para los días 31 de Diciembre
 
-`INSERT INTO schedule (id, cronExpression) VALUES (1, '00 00 00 31 12 *');`
+`INSERT INTO Schedule (id, cronExpression) VALUES (1, '00 00 00 31 12 *');`
 
 
 * El comando anterior descargará los plug-ins de maven especificados en el proyecto e instanciará la aplicación back-end. Al final del proceso, la misma estará lista para responder a los webservices REST.
