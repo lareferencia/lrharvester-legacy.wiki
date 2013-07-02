@@ -1,6 +1,6 @@
 ### Back-end
 
-**Plataforma Win32**
+**Testeado sobre: Plataforma Win32 / Plataforma Ubuntu Linux 64**
 
 Pre-requisitos
 * JVM/JDK 1.60 o superior (testeado con versión JDK 1.6.06)
