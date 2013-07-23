@@ -41,6 +41,22 @@ http://localhost:8090/public/listProviderStats
 
 
 ```
+http://localhost:8090/public/metadataOccurrenceCountBySnapshotId/<id snapshot>
+```
+* Requiere: id del snapshot
+* Acción que desarrolla: Ninguna
+* Retorna: JSON con los conteos de ocurrencias de metadatos de los registros válidos
+
+
+```
+http://localhost:8090/public/rejectedFieldCountBySnapshotId/<id snapshot>
+```
+* Requiere: id del snapshot
+* Acción que desarrolla: Ninguna
+* Retorna: JSON con los conteos de registros inválidos según metadato 
+
+
+```
 http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/<id snapshot>
 ```
 * Requiere: id del snapshot
@@ -48,7 +64,12 @@ http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/<id snapshot>
 * Retorna: JSON con los IDs de los registros que no superaron el proceso de validación previsto
 
 
-
+```
+http://localhost:8090//public/listTransformedRecordsInfoBySnapshotID/<id snapshot>
+```
+* Requiere: id del snapshot
+* Acción que desarrolla: Ninguna
+* Retorna: JSON con los IDs de los registros transformados
 
 ***
 
@@ -78,4 +99,10 @@ http://localhost:8090/private/validateRecordByID/<id del registro>
 * Acción que desarrolla: Ninguna
 * Retorna: JSON con el informe detallado de validación del registro con la aplicación de cada regla.
 
+```
+http://localhost:8090/private/transformRecordByID/<id del registro>
+```
+* Requiere: id del registro a verificar
+* Acción que desarrolla: Ninguna
+* Retorna: JSON con el informe detallado de la transformación de un registro.
 
