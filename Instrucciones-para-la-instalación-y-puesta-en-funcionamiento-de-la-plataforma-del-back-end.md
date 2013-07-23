@@ -3,7 +3,7 @@
 **Testeado sobre: Plataforma Win32 / Plataforma Ubuntu Linux 64**
 
 Pre-requisitos
-* JVM/JDK 1.60 o superior (testeado con versión JDK 1.6.06)
+* Sun JDK 1.70 o superior (testeado con versión JDK 1.7.25)
 * MySQL 5.x (testeado con versión 5.0.51b-community-nt-log)
 * Apache Maven 2.2 o superior (testeado versión 2.2.1)
 
@@ -15,33 +15,77 @@ Pre-requisitos
 **Instalación**
 
 * git-clone del repositorio. Opcionalmente para plataforma Win, si no se quiere descargar el cliente git, existe la posibilidad de descargar el repositorio como archivo zip (aunque deberá actualizarse manualmente).
-* Para ejecutarlo en forma autónoma desde el servlet container jetty, mover la carpeta src\main\resources\validator.datadir y el archivo backend\src\main\resources\indexer.xsl a la carpeta home del backend, es decir deberían colgar ambos de backend.
 * Crear en mysql una base de datos la cual contendrá el modelo de datos del agregador.
-* Configurar el acceso a esta base de datos en el archivo backend\src\main\resources\META-INF\spring\app-context.xml
+* Mover los contenidos de la carpeta etc.lareferencia desde le raíz del directorio a: /etc/lareferencia/
+* En /etc/lareferencia/backend.properties deben configurarse las siguientes variables de acuerdo a la configuración del servidor:
 
-Modificar la sección
+    dbhost=localhost
+    dbname=backend
+    dbuser=backend
+    dbpasswd=l84884383210279
 
-```	
-<bean id="dataSource"
-		class="org.springframework.jdbc.datasource.DriverManagerDataSource">
-		<property name="driverClassName" value="com.mysql.jdbc.Driver" />
-		<property name="url" value="jdbc:mysql://localhost/nombre de la base de datos" />
-		<property name="username" value="usuario" />
-		<property name="password" value="clave" />
-</bean>
-```
+    solrxslpath=/etc/lareferencia/indexer.xsl
+    solrurl=http://localhost:8080/solr/biblio
 
-* Con la conexión configurada y la base de datos creada, estamos en condiciones de dar startup de los servicios y dar lugar a la creación de las tablas en el modelo de datos, cosa que la aplicación realizará en forma automática. Esto se realizará compilando la aplicación e indicando que se instancie en un servlet container jetty, el cual por default atenderá en el puerto 8090.
+    validator.datadir=/etc/lareferencia/validator.datadir/
 
-`mvn clean package jetty:run`
+* Con la conexión configurada y la base de datos creada puede procederse con el deploy de las aplicaciones web. 
 
-* Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty se halla levantado y escuchando en el puerto anteriormente indicado
 
-```
-2013-07-01 11:40:37,732  INFO gframework.web.servlet.DispatcherServlet: 472 - FrameworkServlet 'appServlet': initialization completed in 390 ms
-2013-07-01 11:40:37.775:INFO:oejs.AbstractConnector:Started SelectChannelConnector@0.0.0.0:8090
-[INFO] Started Jetty Server
-```
+
+*** Opción I - Deploy de test (rápido) Jetty ***
+
+** WebApp Servicios Backend **
+
+Invocando maven desde la carpeta /backend se compila la aplicación indicando que se instancie en un servlet container jetty, el cual por default atenderá en el puerto 8090.
+
+`cd backend`
+`mvn clean package install jetty:run`
+
+clean: limpia compilaciones anteriores
+package: crea jars de la aplicación 
+install: instala los jars en el repositorio maven local para uso posterior en la compilación del oai provider.
+jetty:run: inicia la instancia jetty en el puerto 8090 (puede cambiarse configurando el pom.xml)
+
+* Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty está activo y escuchando.
+
+** Web App OAI Provider **
+Invocando maven desde la carpeta /provider se compila la aplicación indicando que se instancie en un servlet container jetty, el cual por default atenderá en el puerto 8091 (se puede modificar en provider/pom.xml).
+
+`cd provider`
+`mvn clean jetty:run`
+
+* Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty está activo y escuchando por pedidos OAI-PMH.
+
+
+*** Opción II - Deploy de producción - WAR - Tomcat, JBOSS, otros  ***
+
+** WebApp Servicios Backend **
+
+Invocando maven desde la carpeta /backend se compila la aplicación indicando que se cree un paquete war para ser deplegado en un servidor de aplicaciones compatible.
+
+`cd backend`
+`mvn clean package install war:war`
+
+clean: limpia compilaciones anteriores
+package: crea jars de la aplicación 
+install: instala los jars en el repositorio maven local para uso posterior en la compilación del oai provider.
+war:war: crea un archivo WAR en backend/target
+
+
+* Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, en backend/target estará dispobible el archivo WAR para su despliegue en el servidor. 
+
+** Web App OAI Provider **
+Invocando maven desde la carpeta /provider se compila la aplicación indicando que se cree un paquete war para ser deplegado en un servidor de aplicaciones compatible.
+
+`cd provider`
+`mvn clean package war:war`
+
+* Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, en provider/target estará dispobible el archivo WAR para su despliegue en el servidor. 
+
+* Importante: Al desplegar los dos paquetes WAR tener la precaución de cambiarles del nombre para que las urls generadas una vez desplegados sean fáciles de referir, se sugiere backend.war y oai.war para los servicios de backend y el oai provider respectivamente. 
+
+*** Carga de datos básicos ***
 
 * Dado que las tablas del modelo de datos del backend ya se hallan generadas, podemos cargar manualmente (por ejemplo desde phpmyadmin) una red nacional, con los siguientes datos de ejemplo:
 
