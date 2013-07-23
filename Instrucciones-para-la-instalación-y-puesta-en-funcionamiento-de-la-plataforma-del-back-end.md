@@ -32,8 +32,7 @@ Pre-requisitos
 * Con la conexión configurada y la base de datos creada puede procederse con el deploy de las aplicaciones web. 
 
 
-
-*** Opción I - Deploy de test (rápido) Jetty ***
+## Opción I - Deploy de test (rápido) Jetty
 
 ** WebApp Servicios Backend **
 
