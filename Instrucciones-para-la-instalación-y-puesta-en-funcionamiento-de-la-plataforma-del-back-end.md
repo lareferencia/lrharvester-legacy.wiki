@@ -19,12 +19,17 @@ Pre-requisitos
 * Mover los contenidos de la carpeta etc.lareferencia desde le raíz del directorio a: /etc/lareferencia/
 * En /etc/lareferencia/backend.properties deben configurarse las siguientes variables de acuerdo a la configuración del servidor:
 
+    
     dbhost=localhost
+    
     dbname=backend
+    
     dbuser=backend
+    
     dbpasswd=l84884383210279
 
     solrxslpath=/etc/lareferencia/indexer.xsl
+    
     solrurl=http://localhost:8080/solr/biblio
 
     validator.datadir=/etc/lareferencia/validator.datadir/
@@ -32,59 +37,65 @@ Pre-requisitos
 * Con la conexión configurada y la base de datos creada puede procederse con el deploy de las aplicaciones web. 
 
 
-***  Opción I - Deploy de test (rápido) Jetty ***
+***Opción I - Deploy de test (rápido) Jetty***
 
-** WebApp Servicios Backend **
+**WebApp Servicios Backend**
 
 Invocando maven desde la carpeta /backend se compila la aplicación indicando que se instancie en un servlet container jetty, el cual por default atenderá en el puerto 8090.
 
-`cd backend`
-`mvn clean package install jetty:run`
+* `cd backend`
+* `mvn clean package install jetty:run`
 
 clean: limpia compilaciones anteriores
+
 package: crea jars de la aplicación 
+
 install: instala los jars en el repositorio maven local para uso posterior en la compilación del oai provider.
+
 jetty:run: inicia la instancia jetty en el puerto 8090 (puede cambiarse configurando el pom.xml)
 
 * Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty está activo y escuchando.
 
-** Web App OAI Provider **
+**Web App OAI Provider**
 Invocando maven desde la carpeta /provider se compila la aplicación indicando que se instancie en un servlet container jetty, el cual por default atenderá en el puerto 8091 (se puede modificar en provider/pom.xml).
 
-`cd provider`
-`mvn clean jetty:run`
+* `cd provider`
+* `mvn clean jetty:run`
 
 * Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty está activo y escuchando por pedidos OAI-PMH.
 
 
-*** Opción II - Deploy de producción - WAR - Tomcat, JBOSS, otros  ***
+***Opción II - Deploy de producción - WAR - Tomcat, JBOSS, otros***
 
-** WebApp Servicios Backend **
+**WebApp Servicios Backend**
 
 Invocando maven desde la carpeta /backend se compila la aplicación indicando que se cree un paquete war para ser deplegado en un servidor de aplicaciones compatible.
 
-`cd backend`
-`mvn clean package install war:war`
+* `cd backend`
+* `mvn clean package install war:war`
 
 clean: limpia compilaciones anteriores
+
 package: crea jars de la aplicación 
+
 install: instala los jars en el repositorio maven local para uso posterior en la compilación del oai provider.
+
 war:war: crea un archivo WAR en backend/target
 
 
 * Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, en backend/target estará dispobible el archivo WAR para su despliegue en el servidor. 
 
-** Web App OAI Provider **
+**Web App OAI Provider**
 Invocando maven desde la carpeta /provider se compila la aplicación indicando que se cree un paquete war para ser deplegado en un servidor de aplicaciones compatible.
 
-`cd provider`
-`mvn clean package war:war`
+* `cd provider`
+* `mvn clean package war:war`
 
 * Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, en provider/target estará dispobible el archivo WAR para su despliegue en el servidor. 
 
 * Importante: Al desplegar los dos paquetes WAR tener la precaución de cambiarles del nombre para que las urls generadas una vez desplegados sean fáciles de referir, se sugiere backend.war y oai.war para los servicios de backend y el oai provider respectivamente. 
 
-*** Carga de datos básicos ***
+***Carga de datos básicos***
 
 * Dado que las tablas del modelo de datos del backend ya se hallan generadas, podemos cargar manualmente (por ejemplo desde phpmyadmin) una red nacional, con los siguientes datos de ejemplo:
 
