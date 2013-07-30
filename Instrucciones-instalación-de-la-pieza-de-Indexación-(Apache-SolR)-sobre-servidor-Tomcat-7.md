@@ -77,3 +77,4 @@ http://<URL>:8080/solr
 
 A la siguiente pantalla:
 
+![](https://raw.github.com/lareferencia/main/master/imgwiki/solr.png)
