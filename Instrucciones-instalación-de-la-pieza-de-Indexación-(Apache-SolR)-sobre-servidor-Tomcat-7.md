@@ -2,7 +2,7 @@
 
 La componente usada de SolR se corresponde con una distribución normal de Apache SolR, solo que contempla una componente (.jar) que se adiciona a las librerías que deben ser reconocidas por SolR.
 
-** Se presupone Apache Tomcat 7 instalado y backend en funcionamiento de acuerdo a instructivo anterior **
+**Se presupone Apache Tomcat 7 instalado y backend en funcionamiento de acuerdo a instructivo anterior**
 
 ### Pasos de instalación
 
@@ -61,17 +61,23 @@ Recordar que /etc/init.d/tomcat7 invoca para las variables por defecto a /etc/de
 
 La parte del script donde se invoca a /etc/default/tomcat7 es 
 
+```
 if [ -f "$DEFAULT" ]; then
 	. "$DEFAULT"
 fi
-
+```
 
 ###Instalación exitosa###
 
-Si la instalación ha sido exitosa, se podrá acceder a la siguiente pantalla al invocar desde el navegador
+Si la instalación ha sido exitosa, se podrá acceder al invocar desde el navegador
 
+```
 http://<URL>:8080/solr
+```
 
+A la siguiente pantalla:
+
+[[/imgwiki/solr.png]]
 
 
 
