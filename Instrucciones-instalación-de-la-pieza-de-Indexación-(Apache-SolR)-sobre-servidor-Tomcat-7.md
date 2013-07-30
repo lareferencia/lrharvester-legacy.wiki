@@ -77,7 +77,7 @@ http://<URL>:8080/solr
 
 A la siguiente pantalla:
 
-[[/imgwiki/solr.png]]
+
 
 
 
