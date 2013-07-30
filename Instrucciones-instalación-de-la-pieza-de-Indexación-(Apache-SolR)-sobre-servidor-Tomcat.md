@@ -1,0 +1,52 @@
+## Instalación del SolR con la configuración adecuada de vuFind (Ubuntu 12.04 LTS)##
+
+La componente usada de SolR se corresponde con una distribución normal de Apache SolR, solo que contempla una componente (.jar) que se adiciona a las librerías que deben ser reconocidas por SolR.
+
+## Pasos de instalación ## 
+
+* Detener Tomcat
+* Instalar en /var/lib/tomcat7/webapps la aplicación SolR (SolR folder o solr.war)
+* Crear en /var/lib/tomcat7/conf/Catalina/localhost/ un archivo llamado solr.xml con el siguiente contenido:
+
+```
+<Context crossContext="true" path="/solr" docbase="/var/lib/tomcat7/webapps/solr" debug="0" reloadable="true" cachingAllowed="false" allowLinking="true">
+<Environment name="solr/home" override="true" value="/usr/local/solr" type="java.lang.String">
+</Environment>
+</Context>
+```
+* Con esto se definirá el path donde se debe ubicar los archivos de los cores e índices de Apache SolR. Sobre los mismos, debe tener derechos de escritura el usuario de tomcat 7.
+* El desarrollo de la componente 3, contempla 3 cores: biblio (para la información bibliográfica), stats (para las estadísticas de uso de los objetos digitales) y authorities (heredado de vuFind en su versión original pero no usado).
+* Cada uno de los cores, en su carpeta de configuración debe contemplar, a diferencia de la configuración original de vuFind
+
+```
+ <!-- Used to specify an alternate directory to hold all index data
+       other than the default ./data under the Solr home.
+       If replication is in use, this should match the replication configuration.
+  <dataDir>${solr.solr.home:./solr}/biblio</dataDir> -->
+
+```
+
+El área específica de definición del data dir, comentado, de modo tal que use la configuración estándar de creación de cores.
+
+* Al reiniciar la aplicación Apache SolR es posible que en el log, se presente el siguiente error:
+
+```
+SEVERE: java.lang.NullPointerException
+	at java.io.File.<init>(File.java:251)
+	at au.gov.nla.solr.handler.BrowseRequestHandler.asAbsFile(BrowseRequestHandler.java:656)
+	at au.gov.nla.solr.handler.BrowseRequestHandler.init(BrowseRequestHandler.java:670)
+	at org.apache.solr.core.RequestHandlers.initHandlersFromConfig(RequestHandlers.java:183)
+	at org.apache.solr.core.SolrCore.<init>(SolrCore.java:565)
+	at org.apache.solr.core.CoreContainer.create(CoreContainer.java:463)
+	at org.apache.solr.core.CoreContainer.load(CoreContainer.java:316)
+	at org.apache.solr.core.CoreContainer.load(CoreContainer.java:207)
+```
+
+Este problema está indicando que la aplicación SolR, no está encontrando el jar específico creado por los desarrolladores de vuFind, en concreto browse-handler.jar, que debería estar en la carpeta lib de /usr/local/solr, de acuerdo al ejemplo aquí desarrollado.
+
+* Para solucionar el problema anterior, puede incorporarse entre las opciones a configurar el Apache Tomcat al iniciar, la ubicación de Apache SolR. Esta acción se realizará agregando en /etc/init/d/tomcat7
+
+
+
+
+
