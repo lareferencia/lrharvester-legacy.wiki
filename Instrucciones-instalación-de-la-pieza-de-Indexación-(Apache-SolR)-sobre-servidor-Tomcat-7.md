@@ -78,3 +78,18 @@ http://<URL>:8080/solr
 A la siguiente pantalla:
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/solr.png)
+
+###Indexación de las redes del back-end###
+
+Dado que ya contamos con SolR instalado, verificaremos la correcta interconexión entre el módulo de back-end y la pieza de indexación generando otra cosecha, la cual en vez de terminar con un mensaje de INDEXING_ERROR deberá terminar el snapshot como VALID, así la invocación de
+
+```
+<URL backend>/public/listSnapshotsByCountryISO/<ISO pais>
+```
+
+Podrá devolver el siguiente listado de snapshots
+
+```
+[{"id":1,"status":"INDEXING_FINISHED_ERROR","startTime":"2013-07-29 08:25:11","endTime":"2013-07-29 08:27:52","size":1889,"validSize":1293,"transformedSize":737,"resumptionToken":"","deleted":false},{"id":2,"status":"VALID","startTime":"2013-07-30 02:46:43","endTime":"2013-07-30 02:49:21","size":1889,"validSize":1293,"transformedSize":737,"resumptionToken":"","deleted":false}]
+```
+El cual refleja que el último ha sido correctamente indexado
