@@ -61,7 +61,6 @@ Recordar que /etc/init.d/tomcat7 invoca para las variables por defecto a /etc/de
 
 La parte del script donde se invoca a /etc/default/tomcat7 es 
 
-# overwrite settings from default file
 if [ -f "$DEFAULT" ]; then
 	. "$DEFAULT"
 fi
