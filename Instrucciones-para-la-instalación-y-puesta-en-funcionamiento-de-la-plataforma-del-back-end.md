@@ -15,6 +15,9 @@ Pre-requisitos
 **Instalación**
 
 * git-clone del repositorio. Opcionalmente para plataforma Win, si no se quiere descargar el cliente git, existe la posibilidad de descargar el repositorio como archivo zip (aunque deberá actualizarse manualmente).
+
+`git clone  git://github.com/lareferencia/main`
+
 * Crear en mysql una base de datos la cual contendrá el modelo de datos del agregador.
 * Mover los contenidos de la carpeta etc.lareferencia desde le raíz del directorio a: /etc/lareferencia/
 * En /etc/lareferencia/backend.properties deben configurarse las siguientes variables de acuerdo a la configuración del servidor:
