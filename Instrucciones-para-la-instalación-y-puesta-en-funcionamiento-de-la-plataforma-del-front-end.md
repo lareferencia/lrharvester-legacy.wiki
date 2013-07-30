@@ -15,4 +15,4 @@ a2enmod rewrite
 service apache2 restart
 ```
 
-* En tercer lugar, verificaremos 
+* En tercer lugar, verificaremos la versión de PHP instalada, la cual no puede ser menor que la versión 5.2 para garantizar el buen funcionamiento de vuFind. Verificaremos asimismo los módulos de PHP que han sido instalados en función de verificar su correcta instalación.
