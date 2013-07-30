@@ -79,7 +79,7 @@ A la siguiente pantalla:
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/solr.png)
 
-###Indexación de las redes del back-end###
+###Indexación de las redes registradas en el back-end###
 
 Dado que ya contamos con SolR instalado, verificaremos la correcta interconexión entre el módulo de back-end y la pieza de indexación generando otra cosecha, la cual en vez de terminar con un mensaje de INDEXING_ERROR deberá terminar el snapshot como VALID, así la invocación de
 
