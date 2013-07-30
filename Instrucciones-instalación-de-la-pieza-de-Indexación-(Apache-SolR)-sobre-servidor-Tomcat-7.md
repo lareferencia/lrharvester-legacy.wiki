@@ -1,4 +1,4 @@
-### Ambito: Ubuntu 12.04 LTS ###
+### Ámbito: Ubuntu 12.04 LTS ###
 
 La componente usada de SolR se corresponde con una distribución normal de Apache SolR, solo que contempla una componente (.jar) que se adiciona a las librerías que deben ser reconocidas por SolR.
 
@@ -71,6 +71,8 @@ fi
 Si la instalación ha sido exitosa, se podrá acceder a la siguiente pantalla al invocar desde el navegador
 
 http://<URL>:8080/solr
+
+
 
 
 
