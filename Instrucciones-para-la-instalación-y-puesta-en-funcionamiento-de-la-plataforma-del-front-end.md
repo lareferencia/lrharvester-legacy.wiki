@@ -16,3 +16,8 @@ service apache2 restart
 ```
 
 * En tercer lugar, verificaremos la versión de PHP instalada, la cual no puede ser menor que la versión 5.2 para garantizar el buen funcionamiento de vuFind. Verificaremos asimismo los módulos de PHP que han sido instalados en función de verificar su correcta instalación.
+
+![](https://raw.github.com/lareferencia/main/master/imgwiki/php1.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/php2.png)
+
+
