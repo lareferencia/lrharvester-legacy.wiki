@@ -106,7 +106,7 @@ Invocando maven desde la carpeta /provider se compila la aplicación indicando q
 * Dado que las tablas del modelo de datos del backend ya se hallan generadas, podemos cargar manualmente (por ejemplo desde phpmyadmin) una red nacional, con los siguientes datos de ejemplo:
 
 ```
-INSERT INTO NationalNetwork (id, countryISO, name, published, runIndexing, runTransformation, runValidation, schedule_id) VALUES (1, '<ISO país>', '<nombre desarrollado país>', 1, 1, 1, 1, 1);
+INSERT INTO NationalNetwork (id, countryISO, name, published, runIndexing, runTransformation, runValidation, scheduleCronExpression) VALUES (1, '<ISO país>', '<nombre desarrollado país>', 1, 1, 1, 1, '00 00 00 31 12 *');
 ```
 
 * Cargar manualmente (por ejemplo desde phpmyadmin) un orígen OAI-PMH, con los siguientes datos de ejemplo:
@@ -118,14 +118,7 @@ INSERT INTO OAIOrigin (id, metadataPrefix, name, uri, network_id) VALUES
 
 * Estas cargas manuales serán reemplazadas pronto por el desarrollo de la interfaz administrativa para el rol de administrador de la plataforma.
 
-* Cargar manualmente un scheduler de cosecha para las redes. Para el ejemplo siguiente dejaremos programada la cosecha para los días 31 de Diciembre
-
-`INSERT INTO Schedule (id, cronExpression) VALUES (1, '00 00 00 31 12 *');`
-
-
-* El comando anterior descargará los plug-ins de maven especificados en el proyecto e instanciará la aplicación back-end. Al final del proceso, la misma estará lista para responder a los webservices REST.
-
-* Con esto, podremos ya verificar si es que la plataforma ha reconocido la red creada y posteriormente iniciar el proceso de cosecha para la misma.
+* Con los pasos anteriores, podremos ya verificar si es que la plataforma ha reconocido la red creada y posteriormente iniciar el proceso de cosecha para la misma.
 
 `http://localhost:8090/public/listNetworks`
 
