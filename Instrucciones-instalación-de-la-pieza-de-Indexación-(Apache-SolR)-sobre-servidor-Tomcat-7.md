@@ -1,8 +1,10 @@
-## Instalación del SolR con la configuración adecuada de vuFind (Ubuntu 12.04 LTS)##
+### Ambito: Ubuntu 12.04 LTS ###
 
 La componente usada de SolR se corresponde con una distribución normal de Apache SolR, solo que contempla una componente (.jar) que se adiciona a las librerías que deben ser reconocidas por SolR.
 
-## Pasos de instalación ## 
+** Se presupone Apache Tomcat 7 instalado y backend en funcionamiento de acuerdo a instructivo anterior **
+
+### Pasos de instalación ### 
 
 * Detener Tomcat
 * Instalar en /var/lib/tomcat7/webapps la aplicación SolR (SolR folder o solr.war)
@@ -45,6 +47,31 @@ SEVERE: java.lang.NullPointerException
 Este problema está indicando que la aplicación SolR, no está encontrando el jar específico creado por los desarrolladores de vuFind, en concreto browse-handler.jar, que debería estar en la carpeta lib de /usr/local/solr, de acuerdo al ejemplo aquí desarrollado.
 
 * Para solucionar el problema anterior, puede incorporarse entre las opciones a configurar el Apache Tomcat al iniciar, la ubicación de Apache SolR. Esta acción se realizará agregando en /etc/init/d/tomcat7
+
+```
+export JAVA_HOME=/usr/lib/jvm/java-7-oracle
+export JAVA_OPTS="-Xms128M -Xmx256M -XX:MaxPermSize=128M -XX:+UseParNewGC -XX:+CMSClassUnloadingEnabled -XX:+CMSPermGenSweepingEnabled -Dsolr.solr.home=/usr/local/solr"
+```
+
+Esta será la configuración de memoria recomendada para el Apache Tomcat, de modo de contemplar las configuraciones de backend al igual que la pieza de software de indexación (Apache SolR).
+
+###Importante###
+
+Recordar que /etc/init.d/tomcat7 invoca para las variables por defecto a /etc/default/tomcat7, con lo que estas variables podrían quedar superpuestas y nunca tomar efecto real. Para ello se recomienda o modificar /etc/default/tomcat7 o volcar estas modificaciones directamente sobre este archivo.
+
+La parte del script donde se invoca a /etc/default/tomcat7 es 
+
+# overwrite settings from default file
+if [ -f "$DEFAULT" ]; then
+	. "$DEFAULT"
+fi
+
+
+###Instalación exitosa###
+
+Si la instalación ha sido exitosa, se podrá acceder a la siguiente pantalla al invocar desde el navegador
+
+http://<URL>:8080/solr
 
 
 
