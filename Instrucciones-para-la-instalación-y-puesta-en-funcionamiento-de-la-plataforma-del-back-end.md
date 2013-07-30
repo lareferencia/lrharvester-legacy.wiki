@@ -122,6 +122,11 @@ INSERT INTO OAIOrigin (id, metadataPrefix, name, uri, network_id) VALUES
 
 `http://localhost:8090/public/listNetworks`
 
+o en el caso de resultar instanciado en un Tomcat
+
+`http://<IP>:8080/lareferencia.backend-1.0/public/listNetworks`
+
+
 La plataforma entonces devolverá la información de la red creada y reconocida en formato JSON
 
 `[{"networkID":1,"country":"<ISO pais>","name":"<Pais>","snapshotID":null,"datestamp":null,"size":0,"validSize":0}]`
