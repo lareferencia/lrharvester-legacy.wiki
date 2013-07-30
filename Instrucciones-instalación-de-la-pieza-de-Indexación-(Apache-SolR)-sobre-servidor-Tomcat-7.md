@@ -81,7 +81,7 @@ A la siguiente pantalla:
 
 ###Indexación de las redes registradas en el back-end###
 
-Dado que ya contamos con SolR instalado, verificaremos la correcta interconexión entre el módulo de back-end y la pieza de indexación generando otra cosecha, la cual en vez de terminar con un mensaje de INDEXING_ERROR deberá terminar el snapshot como VALID, así la invocación de
+Dado que ya contamos con SolR instalado, verificaremos la correcta interconexión entre el módulo de back-end y la pieza de indexación generando otra cosecha, la cual en vez de terminar con un mensaje de INDEXING_FINISHED_ERROR deberá terminar el snapshot como VALID, así la invocación de
 
 ```
 <URL backend>/public/listSnapshotsByCountryISO/<ISO pais>
