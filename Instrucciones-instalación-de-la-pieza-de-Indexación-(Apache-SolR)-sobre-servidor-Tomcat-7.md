@@ -1,10 +1,10 @@
-### Ámbito: Ubuntu 12.04 LTS ###
+### Ámbito: Ubuntu 12.04 LTS 
 
 La componente usada de SolR se corresponde con una distribución normal de Apache SolR, solo que contempla una componente (.jar) que se adiciona a las librerías que deben ser reconocidas por SolR.
 
 ** Se presupone Apache Tomcat 7 instalado y backend en funcionamiento de acuerdo a instructivo anterior **
 
-### Pasos de instalación ### 
+### Pasos de instalación
 
 * Detener Tomcat
 * Instalar en /var/lib/tomcat7/webapps la aplicación SolR (SolR folder o solr.war)
