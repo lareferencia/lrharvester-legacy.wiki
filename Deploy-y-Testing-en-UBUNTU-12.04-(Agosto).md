@@ -16,9 +16,19 @@ Máquina Virtual
 
 Instalación en este orden
 * Sun JDK
-**̣̣`sudo apt-get update`
-**`sudo apt-get install oracle-java7-installer`
-**`sudo update-java-alternatives -s java-7-oracle`
+
+`sudo apt-get update`
+
+`sudo apt-get install oracle-java7-installer`
+
+`sudo update-java-alternatives -s java-7-oracle`
+
+verificando con:
+
+`java -version`
+
+`javac -version`
+
 * MySQL 
 * Apache Maven
 * git
