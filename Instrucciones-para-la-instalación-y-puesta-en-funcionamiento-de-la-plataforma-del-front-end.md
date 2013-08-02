@@ -58,4 +58,5 @@ service apache2 restart
 http://localhost/vufind
 
 * Podemos realizar varias consultas y verificar estadísticas de la colección:
-
+![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf434.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf435.png)
