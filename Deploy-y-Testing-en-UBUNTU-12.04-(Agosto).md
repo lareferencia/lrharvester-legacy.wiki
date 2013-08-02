@@ -1,3 +1,22 @@
+**Proceso realizado para verificar la primera versión liberada de la plataforma**
+Equipo
+* Mac OS X versión 10.7.4
+* 2GHz Intel Core i7
+* 4GB DDR3
+Software
+* VirtualBox (Oracle VM) versión 4.2.8 r83876
+* ubuntu-12.04.2-desktop-amd64.iso
+Maquina Virtual
+* 15 GB
+* 2 GB RAM
+* Ubuntu
+
+Instalación en este órden
+* Sun JDK
+* MySQL 
+* Apache Maven
+* git
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf401.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf402.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf403.png)
