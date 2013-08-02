@@ -47,3 +47,15 @@ service apache2 restart
 `sudo /etc/init.d/apache2 reload`
 
 * Alternativamente se puede verificar la base de datos con la creación de la base de datos, ingresando con el usuario y contraseña asignados, se localizarán las siguientes tablas
+![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf453.png)
+
+* Antes de verificar la ejecución del proyecto se deberá de asegurarse que Apache tenga permisos para escribir en los siguientes directorios:
+`sudo chown www-data:www-data /var/www/vufind/interface/compile`
+`sudo chown www-data:www-data /var/www/vufind/interface/cache`
+`sudo chown www-data:www-data /var/www/vufind/images/covers/*`
+
+* Verificamos el acceso al servicio desde un navegador (este servicio consulta el Solr previamente indexado por el backend):
+http://localhost/vufind
+
+* Podemos realizar varias consultas y verificar estadísticas de la colección:
+
