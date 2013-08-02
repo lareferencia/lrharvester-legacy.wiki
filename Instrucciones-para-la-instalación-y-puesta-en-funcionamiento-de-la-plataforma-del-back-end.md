@@ -6,6 +6,7 @@ Pre-requisitos
 * Sun JDK 1.70 o superior (testeado con versión JDK 1.7.25)
 * MySQL 5.x (testeado con versión 5.0.51b-community-nt-log)
 * Apache Maven 2.2 o superior (testeado versión 2.2.1)
+* git 1.7.9.5 o superior (testeado versión 1.7.9.5)
 
 **Aclaración**
 
