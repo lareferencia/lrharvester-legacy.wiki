@@ -50,3 +50,4 @@
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf450.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf451.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf452.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf453.png)
