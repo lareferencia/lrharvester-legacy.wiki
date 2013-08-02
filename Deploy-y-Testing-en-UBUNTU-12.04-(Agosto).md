@@ -93,7 +93,7 @@ Reiniciar apache y verificar :
 
 `sudo service apache2 restart`
 
-http://localhost/apache2
+http://localhost/phpmyadmin
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf402.png)
 
@@ -105,6 +105,8 @@ http://localhost/apache2
 `sudo apt-get update`
 
 `sudo apt-get install libcurl4-gnutls-dev libexpat1-dev gettext libz-dev libssl-dev build-essential`
+
+**Instalación del Backend, OAI Provider y Frontend**
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf403.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf404.png)
