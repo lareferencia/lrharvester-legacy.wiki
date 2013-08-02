@@ -20,14 +20,17 @@ service apache2 restart
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/php1.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/php2.png)
 
-* Todos las operaciones siguientes deberán realizarse como administrador.
+**Importante**: Todos las operaciones siguientes deberán realizarse como administrador.
 
 * Previo git-clone del repositorio copiar en la dirección pública la versión vufind-ubuntu/vufind
+
 `sudo mv vufind-ubuntu/vufind /var/www`
 
 * Dar permisos de ejecución al script "install"
+
 `sudo mv vufind-ubuntu/vufind /var/www`
 
 * Vincular Apache a Vufind y reiniciar el servidor
+
 `sudo mv vufind-ubuntu/vufind/httpd-vufind.conf /etc/apache2/conf`
 `sudo /etc/init.d/apache2 reload`
