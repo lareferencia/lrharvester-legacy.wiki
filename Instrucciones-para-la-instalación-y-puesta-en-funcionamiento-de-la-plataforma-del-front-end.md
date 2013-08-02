@@ -28,9 +28,22 @@ service apache2 restart
 
 * Dar permisos de ejecución al script "install"
 
-`sudo mv vufind-ubuntu/vufind /var/www`
+`sudo cd /var/www/vufind`
 
-* Vincular Apache a Vufind y reiniciar el servidor
+`sudo chmod 755 install`
+
+* Ejecutar el script de instalación
+
+`sudo /var/www/vufind/install`
+
+* Asignar base de datos [vufind], usuario de base de datos[vufind] y contraseña[vufind] junto con la contraseña del root de MySQL. Se creará la base de datos, el usuario y se cargarán todos los datos necesarios a la base de datos.
+
+* Se actualizará PEAR y se instalarán plantillas SMARTY en el sistema
+
+* Al terminar la instalación se deberá vincular Apache a Vufind y reiniciar el servidor
 
 `sudo mv vufind-ubuntu/vufind/httpd-vufind.conf /etc/apache2/conf`
+
 `sudo /etc/init.d/apache2 reload`
+
+* Alternativamente se puede verificar la base de datos con la creación de la base de datos, ingresando con el usuario y contraseña asignados, se localizarán las siguientes tablas
