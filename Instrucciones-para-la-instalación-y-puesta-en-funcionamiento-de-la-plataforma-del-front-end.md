@@ -22,7 +22,7 @@ service apache2 restart
 
 **Importante**: Todos las operaciones siguientes deberán realizarse como administrador.
 
-* Previo git-clone del repositorio copiar en la dirección pública la versión vufind-ubuntu/vufind
+* Con posterioridad al git-clone del repositorio, ingresar en la carpeta frontend descargada, y copiar en la dirección pública la versión vufind-ubuntu/vufind
 
 `sudo mv vufind-ubuntu/vufind /var/www`
 
