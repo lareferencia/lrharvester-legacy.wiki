@@ -14,7 +14,7 @@ Máquina Virtual
 * 2 GB RAM
 * Ubuntu
 
-Instalación en este órden
+Instalación en este orden
 * Sun JDK
 * MySQL 
 * Apache Maven
