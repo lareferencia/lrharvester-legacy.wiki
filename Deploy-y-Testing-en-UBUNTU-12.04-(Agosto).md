@@ -57,6 +57,8 @@ verificando con
 
 `mysql -u root -p`
 
+![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf401.png)
+
 * PHP 5
  
 `sudo apt-get -y install php5 php5-dev php-pear php5-ldap php5-mysql php5-xsl php5-pspell php5-gd`
@@ -79,14 +81,31 @@ verificar  con
 
 `mvn -version `
 
-* PHPMyAdmin
+* PHPMyAdmin (asignando el servidor Apache y agregando usuario y contraseña de administración)
 
 `sudo apt-get install phpmyadmin`
 
+Editar /etc/apache2/apache2.conf y agregar :
+
+Include /etc/phpmyadmin/apache.conf
+
+Reiniciar apache y verificar :
+
+`sudo service apache2 restart`
+
+http://localhost/apache2
+
+![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf402.png)
+
+
 * git
 
-![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf401.png)
-![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf402.png)
+`sudo apt-get install git-core`
+
+`sudo apt-get update`
+
+`sudo apt-get install libcurl4-gnutls-dev libexpat1-dev gettext libz-dev libssl-dev build-essential`
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf403.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf404.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf405.png)
