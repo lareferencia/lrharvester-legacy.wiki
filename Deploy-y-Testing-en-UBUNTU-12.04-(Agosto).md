@@ -69,15 +69,15 @@ verificando con
 
 Descargar del sitio de Maven apache-maven-3.1.0-bin.tar.gz
 
-`tar -xvf apache-maven-3.1.0-bin.tar.gz
+`tar -xvf apache-maven-3.1.0-bin.tar.gz `
 
-`sudo cp -R apache-maven-3.1.0 /usr/local
+`sudo cp -R apache-maven-3.1.0 /usr/local `
 
-`sudo ln -s /usr/local/apache-maven-3.1.0/bin/mvn /usr/bin/mvn
+`sudo ln -s /usr/local/apache-maven-3.1.0/bin/mvn /usr/bin/mvn `
 
 verificar  con
 
-`mvn -version
+`mvn -version `
 
 * PHPMyAdmin
 
