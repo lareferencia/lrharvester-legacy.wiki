@@ -50,9 +50,13 @@ service apache2 restart
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf453.png)
 
 * Antes de verificar la ejecución del proyecto se deberá de asegurarse que Apache tenga permisos para escribir en los siguientes directorios:
+
 `sudo chown www-data:www-data /var/www/vufind/interface/compile`
+
 `sudo chown www-data:www-data /var/www/vufind/interface/cache`
+
 `sudo chown www-data:www-data /var/www/vufind/images/covers/*`
+
 
 * Verificamos el acceso al servicio desde un navegador (este servicio consulta el Solr previamente indexado por el backend):
 http://localhost/vufind
