@@ -15,7 +15,15 @@ Máquina Virtual
 * Ubuntu
 
 Instalación en este orden
-* Sun JDK
+* Actualización del sistema
+
+`sudo apt-get dist-upgrade`
+
+`sudo shutdown -r now`
+
+* Instalación del JDK 7 de Oracle
+
+`sudo add-apt-repository ppa:webupd8team/java`
 
 `sudo apt-get update`
 
@@ -23,14 +31,58 @@ Instalación en este orden
 
 `sudo update-java-alternatives -s java-7-oracle`
 
-verificando con:
+verificado con:
 
 `java -version`
 
 `javac -version`
 
-* MySQL 
+* Apache 
+
+`sudo apt-get -y install apache2`
+
+`sudo a2enmod rewrite`
+
+`sudo /etc/init.d/apache2 force-reload`
+
+verificando con 
+
+http://localhost
+
+* MySQL (asignando password de root)
+
+`sudo apt-get -y install mysql-server`
+
+verificando con
+
+`mysql -u root -p`
+
+* PHP 5
+ 
+`sudo apt-get -y install php5 php5-dev php-pear php5-ldap php5-mysql php5-xsl php5-pspell php5-gd`
+
+verificando con 
+
+`php -version `
+
 * Apache Maven
+
+Descargar del sitio de Maven apache-maven-3.1.0-bin.tar.gz
+
+`tar -xvf apache-maven-3.1.0-bin.tar.gz
+
+`sudo cp -R apache-maven-3.1.0 /usr/local
+
+`sudo ln -s /usr/local/apache-maven-3.1.0/bin/mvn /usr/bin/mvn
+
+verificar  con
+
+`mvn -version
+
+* PHPMyAdmin
+
+`sudo apt-get install phpmyadmin`
+
 * git
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf401.png)
