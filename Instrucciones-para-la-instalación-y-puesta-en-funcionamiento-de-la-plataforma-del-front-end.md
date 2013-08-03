@@ -38,7 +38,11 @@ service apache2 restart
 
 * Asignar base de datos [vufind], usuario de base de datos[vufind] y contraseña[vufind] junto con la contraseña del root de MySQL. Se creará la base de datos, el usuario y se cargarán todos los datos necesarios a la base de datos.
 
+![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf427.png)
+
 * Se actualizará PEAR y se instalarán plantillas SMARTY en el sistema
+
+![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf428.png)
 
 * Al terminar la instalación se deberá vincular Apache a Vufind y reiniciar el servidor
 
@@ -55,7 +59,6 @@ service apache2 restart
 
 `sudo chown www-data:www-data /var/www/vufind/interface/cache`
 
-`sudo chown www-data:www-data /var/www/vufind/images/covers/*`
 
 
 * Verificamos el acceso al servicio desde un navegador (este servicio consulta el Solr previamente indexado por el backend):
