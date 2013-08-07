@@ -84,7 +84,7 @@ http://localhost:8090/rest/networkSnapshot/<id del snapshot>
 
 
 ```
-http://localhost:8090/private/harvester/<id de la red>
+http://localhost:8090/private/StartHarvester/<id de la red>
 ```
 * Requiere: id de la red
 * Acción que desarrolla: Realiza la cosecha de la red indicada 
