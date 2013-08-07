@@ -65,18 +65,40 @@ http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/<id snapshot>
 
 
 ```
-http://localhost:8090//public/listTransformedRecordsInfoBySnapshotID/<id snapshot>
+http://localhost:8090/public/validateOriginalRecordByID/<id del registro>
+```
+* Requiere: id del registro a verificar, se valida el xml original
+* Acción que desarrolla: Ninguna
+* Retorna: JSON con el informe detallado de validación del registro con la aplicación de cada regla.
+
+```
+http://localhost:8090/public/validateTransformedRecordByID/<id del registro>
+```
+* Requiere: id del registro a verificar, se valida el xml original
+* Acción que desarrolla: Ninguna
+* Retorna: JSON con el informe detallado de validación del registro con la aplicación de cada regla.
+
+```
+http://localhost:8090/public/listTransformedRecordsInfoBySnapshotID/<id snapshot>
 ```
 * Requiere: id del snapshot
 * Acción que desarrolla: Ninguna
 * Retorna: JSON con los IDs de los registros transformados
+
+```
+http://localhost:8090/public/transformRecordByID/<id del registro>
+```
+* Requiere: id del registro a verificar
+* Acción que desarrolla: Ninguna
+* Retorna: JSON con el informe detallado de la transformación de un registro.
+
 
 ***
 
 **Webservices de acceso restringido**
 
 ```
-http://localhost:8090/rest/networkSnapshot/<id del snapshot>
+http://localhost:8090/rest/snapshot/<id del snapshot>
 ```
 * Requiere: id del snapshot
 * Acción que desarrolla: Ninguna
@@ -84,25 +106,18 @@ http://localhost:8090/rest/networkSnapshot/<id del snapshot>
 
 
 ```
-http://localhost:8090/private/StartHarvester/<id de la red>
+http://localhost:8090/private/startHarvestingByNetworkID/<id de la red>
 ```
 * Requiere: id de la red
 * Acción que desarrolla: Realiza la cosecha de la red indicada 
 * Retorna: Mensaje indicando el proceso de la cosecha 
 
+```
+http://localhost:8090/private/stopHarvestingBySnapshotID/<id del snapshot>
+```
+* Requiere: id del snapshot
+* Acción que desarrolla: Detiene la cosecha indicada 
+* Retorna: Mensaje indicando el éxito del proceso
 
 
-```
-http://localhost:8090/private/validateRecordByID/<id del registro>
-```
-* Requiere: id del registro a verificar
-* Acción que desarrolla: Ninguna
-* Retorna: JSON con el informe detallado de validación del registro con la aplicación de cada regla.
-
-```
-http://localhost:8090/private/transformRecordByID/<id del registro>
-```
-* Requiere: id del registro a verificar
-* Acción que desarrolla: Ninguna
-* Retorna: JSON con el informe detallado de la transformación de un registro.
 
