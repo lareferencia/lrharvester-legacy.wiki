@@ -32,7 +32,7 @@ Y efectuar el reinicio del servicio a traves de
 
 Resulta deseable realizar tempranamente la configuración de memoria y del protocolo JMX, el cual permitirá informar y seguir desde el backend la evolución de variables tales como espacio de heap y número de cosechas simultáneas que se están realizando. Esto se realizará con la componente Jolokia, la cual antes de iniciar ya podemos realizar el deploy a la carpeta /var/lib/tomcat7/webapps. Por ejemplo, luego de su descarga
 
-` cp jolokia-war-1.1.3.war /var/lib/tomcat7/webapps/`
+` cp jolokia-war-1.1.3.war /var/lib/tomcat7/webapps/jolokia.war`
 
 ***
 
