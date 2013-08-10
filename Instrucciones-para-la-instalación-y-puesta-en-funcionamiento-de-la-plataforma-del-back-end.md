@@ -47,27 +47,23 @@ Resulta deseable realizar tempranamente la configuración de memoria y del proto
 
 ```
 cd main/backend
-mv etc.lareferencia/ /etc/lareferencia`
+mv etc.lareferencia/ /etc/lareferencia
 
 ```
 
 * En /etc/lareferencia/backend.properties deben configurarse las siguientes variables de acuerdo a la configuración del servidor:
 
+```
     
     dbhost=localhost
-    
     dbname=backend
-    
     dbuser=backend
-    
     dbpasswd=l84884383210279
-
     solrxslpath=/etc/lareferencia/indexer.xsl
-    
     solrurl=http://localhost:8080/solr/biblio
-
     validator.datadir=/etc/lareferencia/validator.datadir/
 
+```
 * Con la conexión configurada y la base de datos creada puede procederse con el deploy de las aplicaciones web. 
 
 
