@@ -9,12 +9,17 @@ Pre-requisitos
 * Variable JAVA_HOME seteada en función del arranque de Tomcat 7. [http://www.vitalproxy.com/vitalproxy/index.php?q=uggc%3A%2F%2Fyrncfjvgpu.pbz%2Foybt%2Fgrpuavpny-fbyhgvbaf%2Fubj-gb-vafgnyy-gbzpng7-benpyr-wnin-ncnpur-iveghnyubfgf-hohagh-12-04-ygf%2F](http://www.vitalproxy.com/vitalproxy/index.php?q=uggc%3A%2F%2Fyrncfjvgpu.pbz%2Foybt%2Fgrpuavpny-fbyhgvbaf%2Fubj-gb-vafgnyy-gbzpng7-benpyr-wnin-ncnpur-iveghnyubfgf-hohagh-12-04-ygf%2F)
 * MySQL 5.x (testeado con versión 5.5.31). Instrucciones [http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/](http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/)
 * Apache Maven 2.2 o superior (testeado versión 2.2.1). Instrucciones en http://shameerarathnayaka.blogspot.com.ar/2012/01/how-to-install-maven2maven3-in-ubuntu.html
-* git 1.7.9.5 o superior (testeado versión 1.7.9.5)
+* git 1.7.9.5 o superior (testeado versión 1.7.9.5). Instrucciones de instalación en: [http://docs.oseems.com/general/operatingsystem/ubuntu/install-git-client](http://docs.oseems.com/general/operatingsystem/ubuntu/install-git-client)
 
 **Aclaración**
 
-* Se supone que maven se halla en el PATH de la instalación.
 * No se está incluyendo en el proceso la configuración de Apache SolR, el cual podrá ser configurado para que con posterioridad a la invocación del proceso de cosecha, transformación y validación de metadatos, pueda indexarse en el mismo, de acuerdo a las transformaciones previstas en archivo indexer.xsl.
+
+** Trabajos de configuración previos en relación a MySQL **
+
+Debido a la administración transaccional que el módulo de back-end realiza en los procesos de cosecha y transformación de los registros, es que se ha aplicado en motor de base de datos InnoDB. El mismo genera un storage binario de las transacciones, adicionalmente a los logs de cada una de ellas. Es deseable, entonces realizar, previo a la puesta en producción de la plataforma del back-end la adaptación recomendada en el siguiente link:
+
+[http://dev.mysql.com/doc/refman/5.0/en/innodb-multiple-tablespaces.html](http://dev.mysql.com/doc/refman/5.0/en/innodb-multiple-tablespaces.html)
 
 **Instalación**
 
