@@ -45,7 +45,11 @@ Resulta deseable realizar tempranamente la configuración de memoria y del proto
 * Crear en mysql una base de datos la cual contendrá el modelo de datos del agregador.
 * Mover los contenidos de la carpeta etc.lareferencia desde le raíz del directorio a: /etc/lareferencia/
 
-`mv etc.lareferencia/ /etc/lareferencia`
+```
+cd main/backend
+mv etc.lareferencia/ /etc/lareferencia`
+
+```
 
 * En /etc/lareferencia/backend.properties deben configurarse las siguientes variables de acuerdo a la configuración del servidor:
 
