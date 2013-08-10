@@ -62,8 +62,13 @@ mv etc.lareferencia/ /etc/lareferencia
     solrxslpath=/etc/lareferencia/indexer.xsl
     solrurl=http://localhost:8080/solr/biblio
     validator.datadir=/etc/lareferencia/validator.datadir/
+    backend_admin_user=admin
+    backend_admin_pass=<clave>
+
 
 ```
+Resulta importante también alterar la clave del back-end dado que la misma será la que solicite la instalación una vez instalada y en funcionamiento para la generación de las operaciones.
+
 * Con la conexión configurada y la base de datos creada puede procederse con el deploy de las aplicaciones web. 
 
 
