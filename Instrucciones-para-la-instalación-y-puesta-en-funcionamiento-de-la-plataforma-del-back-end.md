@@ -15,7 +15,7 @@ Pre-requisitos
 
 * No se está incluyendo en el proceso la configuración de Apache SolR, el cual podrá ser configurado para que con posterioridad a la invocación del proceso de cosecha, transformación y validación de metadatos, pueda indexarse en el mismo, de acuerdo a las transformaciones previstas en archivo indexer.xsl.
 
-** Trabajos de configuración previos en relación a MySQL **
+**Trabajos de configuración previos en relación a MySQL**
 
 Debido a la administración transaccional que el módulo de back-end realiza en los procesos de cosecha y transformación de los registros, es que se ha aplicado en motor de base de datos InnoDB. El mismo genera un storage binario de las transacciones, adicionalmente a los logs de cada una de ellas. Es deseable, entonces realizar, previo a la puesta en producción de la plataforma del back-end la adaptación recomendada en el siguiente link:
 
