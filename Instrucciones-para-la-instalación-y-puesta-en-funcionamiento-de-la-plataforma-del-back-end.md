@@ -7,7 +7,7 @@ Pre-requisitos
 * Apache 2.2 web server (Para preparar la instalación del front-end). 
 * Apache Tomcat 7 instalado. Instrucciones de instalación [https://www.digitalocean.com/community/articles/how-to-install-apache-tomcat-on-ubuntu-12-04](https://www.digitalocean.com/community/articles/how-to-install-apache-tomcat-on-ubuntu-12-04)
 * Variable JAVA_HOME seteada en función del arranque de Tomcat 7. [http://www.vitalproxy.com/vitalproxy/index.php?q=uggc%3A%2F%2Fyrncfjvgpu.pbz%2Foybt%2Fgrpuavpny-fbyhgvbaf%2Fubj-gb-vafgnyy-gbzpng7-benpyr-wnin-ncnpur-iveghnyubfgf-hohagh-12-04-ygf%2F](http://www.vitalproxy.com/vitalproxy/index.php?q=uggc%3A%2F%2Fyrncfjvgpu.pbz%2Foybt%2Fgrpuavpny-fbyhgvbaf%2Fubj-gb-vafgnyy-gbzpng7-benpyr-wnin-ncnpur-iveghnyubfgf-hohagh-12-04-ygf%2F)
-* MySQL 5.x (testeado con versión 5.0.51b-community-nt-log). Instrucciones [http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/](http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/)
+* MySQL 5.x (testeado con versión 5.5.31). Instrucciones [http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/](http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/)
 * Apache Maven 2.2 o superior (testeado versión 2.2.1). Instrucciones en http://shameerarathnayaka.blogspot.com.ar/2012/01/how-to-install-maven2maven3-in-ubuntu.html
 * git 1.7.9.5 o superior (testeado versión 1.7.9.5)
 
