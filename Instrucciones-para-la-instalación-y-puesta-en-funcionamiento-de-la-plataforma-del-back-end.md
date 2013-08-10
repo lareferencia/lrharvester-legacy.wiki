@@ -6,6 +6,7 @@ Pre-requisitos
 * Sun JDK 1.70 o superior (testeado con versión JDK 1.7.25). Instrucciones de instalación en [http://storm.malditainternet.com/wp/2013/04/instalar-oracle-java-jdk-7-en-ubuntu-12-04-mint-14/](http://storm.malditainternet.com/wp/2013/04/instalar-oracle-java-jdk-7-en-ubuntu-12-04-mint-14/)
 * Apache 2.2 web server (Para preparar la instalación del front-end). 
 * Apache Tomcat 7 instalado. Instrucciones de instalación [https://www.digitalocean.com/community/articles/how-to-install-apache-tomcat-on-ubuntu-12-04](https://www.digitalocean.com/community/articles/how-to-install-apache-tomcat-on-ubuntu-12-04)
+* Variable JAVA_HOME seteada en función del arranque de Tomcat 7. [http://www.vitalproxy.com/vitalproxy/index.php?q=uggc%3A%2F%2Fyrncfjvgpu.pbz%2Foybt%2Fgrpuavpny-fbyhgvbaf%2Fubj-gb-vafgnyy-gbzpng7-benpyr-wnin-ncnpur-iveghnyubfgf-hohagh-12-04-ygf%2F](http://www.vitalproxy.com/vitalproxy/index.php?q=uggc%3A%2F%2Fyrncfjvgpu.pbz%2Foybt%2Fgrpuavpny-fbyhgvbaf%2Fubj-gb-vafgnyy-gbzpng7-benpyr-wnin-ncnpur-iveghnyubfgf-hohagh-12-04-ygf%2F)
 * MySQL 5.x (testeado con versión 5.0.51b-community-nt-log)
 * Apache Maven 2.2 o superior (testeado versión 2.2.1)
 * git 1.7.9.5 o superior (testeado versión 1.7.9.5)
