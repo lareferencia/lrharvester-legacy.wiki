@@ -10,6 +10,7 @@ Pre-requisitos
 * MySQL 5.x (testeado con versión 5.5.31). Instrucciones [http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/](http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/)
 * Apache Maven 2.2 o superior (testeado versión 2.2.1). Instrucciones en http://shameerarathnayaka.blogspot.com.ar/2012/01/how-to-install-maven2maven3-in-ubuntu.html
 * git 1.7.9.5 o superior (testeado versión 1.7.9.5). Instrucciones de instalación en: [http://docs.oseems.com/general/operatingsystem/ubuntu/install-git-client](http://docs.oseems.com/general/operatingsystem/ubuntu/install-git-client)
+* Componente Jolokia 1.1.3. Esta componente habilita el monitoreo de JMX usado por el back-end. Descargar el WAR Agent. [http://www.jolokia.org/download.html](http://www.jolokia.org/download.html)
 
 **Aclaración**
 
@@ -27,18 +28,17 @@ Y efectuar el reinicio del servicio a traves de
 `service mysql start`
 
 
-**Monitor de la JVM para ser incluído en la pieza de administración del backend**
+**Monitor de la JVM para ser incluído en la pieza de administración del backend. Componente Jolokia**
 
-Resulta deseable realizar tempranamente la configuración de memoria y del protocolo JMX, el cual permitirá informar y seguir desde el backend la evolución de variables tales como espacio de heap y número de cosechas simultáneas que se están realizando. Estas configuraciones las haremos desde el archivo /etc/default/tomcat7 en la instalación recién iniciada de Tomcat. Si se desea, también aquí será necesario modificar al momento de instalar el front-end la componente de Apache SolR. Verificar en la instalación del front-end.
+Resulta deseable realizar tempranamente la configuración de memoria y del protocolo JMX, el cual permitirá informar y seguir desde el backend la evolución de variables tales como espacio de heap y número de cosechas simultáneas que se están realizando. Esto se realizará con la componente Jolokia, la cual antes de iniciar ya podemos realizar el deploy a la carpeta /var/lib/tomcat7/webapps. Por ejemplo, luego de su descarga
 
-
+` cp jolokia-war-1.1.3.war /var/lib/tomcat7/webapps/`
 
 ***
 
+**Instalación del backend y descarga del paquete de Github**
 
-**Instalación**
-
-* git-clone del repositorio. Opcionalmente para plataforma Win, si no se quiere descargar el cliente git, existe la posibilidad de descargar el repositorio como archivo zip (aunque deberá actualizarse manualmente).
+* git-clone del repositorio. Opcionalmente para plataforma Win, si no se quiere descargar el cliente git, existe la posibilidad de descargar el repositorio como archivo zip (aunque deberá actualizarse manualmente). Este comando se invocará en una carpeta intermedia, digamos /home/<usuario>.
 
 `git clone  git://github.com/lareferencia/main`
 
