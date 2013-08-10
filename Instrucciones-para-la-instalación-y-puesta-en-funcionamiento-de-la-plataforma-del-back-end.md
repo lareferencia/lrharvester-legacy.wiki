@@ -26,6 +26,16 @@ Y efectuar el reinicio del servicio a traves de
 `service mysql stop`
 `service mysql start`
 
+
+**Monitor de la JVM para ser incluído en la pieza de administración del backend**
+
+Resulta deseable realizar tempranamente la configuración de memoria y del protocolo JMX, el cual permitirá informar y seguir desde el backend la evolución de variables tales como espacio de heap y número de cosechas simultáneas que se están realizando. Estas configuraciones las haremos desde el archivo /etc/default/tomcat7 en la instalación recién iniciada de Tomcat. Si se desea, también aquí será necesario modificar al momento de instalar el front-end la componente de Apache SolR. Verificar en la instalación del front-end.
+
+
+
+***
+
+
 **Instalación**
 
 * git-clone del repositorio. Opcionalmente para plataforma Win, si no se quiere descargar el cliente git, existe la posibilidad de descargar el repositorio como archivo zip (aunque deberá actualizarse manualmente).
