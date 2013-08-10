@@ -4,7 +4,7 @@
 
 Pre-requisitos
 * Sun JDK 1.70 o superior (testeado con versión JDK 1.7.25). Instrucciones de instalación en [http://storm.malditainternet.com/wp/2013/04/instalar-oracle-java-jdk-7-en-ubuntu-12-04-mint-14/](http://storm.malditainternet.com/wp/2013/04/instalar-oracle-java-jdk-7-en-ubuntu-12-04-mint-14/)
-* Apache 2.2 web server (Para preparar la instalación del front-end). 
+* Apache 2.2 web server (Para preparar la instalación del front-end y opcionalmente para el uso de phpMyAdmin). 
 * Apache Tomcat 7 instalado. Instrucciones de instalación [https://www.digitalocean.com/community/articles/how-to-install-apache-tomcat-on-ubuntu-12-04](https://www.digitalocean.com/community/articles/how-to-install-apache-tomcat-on-ubuntu-12-04)
 * Variable JAVA_HOME seteada en función del arranque de Tomcat 7. [http://www.vitalproxy.com/vitalproxy/index.php?q=uggc%3A%2F%2Fyrncfjvgpu.pbz%2Foybt%2Fgrpuavpny-fbyhgvbaf%2Fubj-gb-vafgnyy-gbzpng7-benpyr-wnin-ncnpur-iveghnyubfgf-hohagh-12-04-ygf%2F](http://www.vitalproxy.com/vitalproxy/index.php?q=uggc%3A%2F%2Fyrncfjvgpu.pbz%2Foybt%2Fgrpuavpny-fbyhgvbaf%2Fubj-gb-vafgnyy-gbzpng7-benpyr-wnin-ncnpur-iveghnyubfgf-hohagh-12-04-ygf%2F)
 * MySQL 5.x (testeado con versión 5.5.31). Instrucciones [http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/](http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/)
@@ -20,6 +20,11 @@ Pre-requisitos
 Debido a la administración transaccional que el módulo de back-end realiza en los procesos de cosecha y transformación de los registros, es que se ha aplicado en motor de base de datos InnoDB. El mismo genera un storage binario de las transacciones, adicionalmente a los logs de cada una de ellas. Es deseable, entonces realizar, previo a la puesta en producción de la plataforma del back-end la adaptación recomendada en el siguiente link:
 
 [http://dev.mysql.com/doc/refman/5.0/en/innodb-multiple-tablespaces.html](http://dev.mysql.com/doc/refman/5.0/en/innodb-multiple-tablespaces.html)
+
+Y efectuar el reinicio del servicio a traves de
+
+`service mysql stop`
+`service mysql start`
 
 **Instalación**
 
