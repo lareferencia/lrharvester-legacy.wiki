@@ -13,4 +13,4 @@
 ### Documentación para desarrolladores
 * [[Listado y descripción webservices expuestos por el front-end|Listado-de-webservices-expuestos-por-la-plataforma-del-backend]]
 * Modelo de datos plataforma back-end
-*[[Modelo de datos plataforma front-end|Modelo-de-datos-Front-end]]
+* [[Modelo de datos plataforma front-end|Modelo-de-datos-Front-end]]
