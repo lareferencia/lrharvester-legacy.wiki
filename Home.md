@@ -2,8 +2,7 @@
 
 ### Manuales
 * Manual de usuario de la interfaz web pública
-* Manual de usuario administrador de las redes nacionales
+* [Manual de administración de la plataforma del back-end](3.-Manual-de-administración-de-la--plataforma-backend)
 
 ### Documentación técnica
 ### Documentación para mantenimiento del desarrollo 
-
