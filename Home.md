@@ -1,4 +1,4 @@
-### Documentación dispuesta por el equipo de desarrollo de LA Referencia
+### Documentación dispuesta por el equipo de desarrollo de la Componente III - LA Referencia
 
 ### Manuales
 * Manual de usuario de la interfaz web pública
