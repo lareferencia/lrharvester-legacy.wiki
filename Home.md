@@ -8,4 +8,5 @@
 * [[Instalación de la plataforma del back-end|Instrucciones-para-la-instalación-y-puesta-en-funcionamiento-de-la-plataforma-del-back-end]]
 * [[Instalación del software de indexación|Instrucciones-instalación-de-la-pieza-de-Indexación-(Apache-SolR)]]
 * [[Instalación del front-end (vuFind modificado)|Instrucciones-para-la-instalación-y-puesta-en-funcionamiento-de-la-plataforma-del-front-end]] 
+
 ### Documentación para mantenimiento del desarrollo 
