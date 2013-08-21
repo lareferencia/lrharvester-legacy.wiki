@@ -2,7 +2,7 @@
 
 ### Manuales
 * Manual de usuario de la interfaz web pública
-* [Manual de administración de la plataforma del back-end](Manual-de-administración-de-la-plataforma-backend)
+* [[Manual de administración de la plataforma del back-end|Manual-de-administración-de-la-plataforma-backend]]
 
 ### Documentación técnica
 ### Documentación para mantenimiento del desarrollo 
