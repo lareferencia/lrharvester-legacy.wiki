@@ -1,1 +1,17 @@
+Para la operación de VuFind se utiliza la base de datos vufind en MySQL para el registro de usuarios, búsquedas, comentarios, listas de favoritos, etiquetas y sesiones. En este caso se adecuó la tabla de usuarios (user) para considerar el país, la institución y registrar el usuario administrador (país). Otras tablas que se incorporaron a la base de datos MySQL para la operación y requerimientos fueron captcha_codes, geoip, geoip6, países y record.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/base_datos_vufind.png)
+
+En la tabla record se registran las estadísticas de impacto por país, por red y por tipo de material para cada enlace a los repositorios realizado en la interfaz web de LA-Referencia.  permite generar el mapa topográfico estadístico y las gráficas de consulta. 
+
+Las tablas geoip y geoip6 contienen catálogos de rangos de IP para identificar el país y la tabla países incluye los nombres de los países en español. Las tablas geoip y geoip6 fueron creadas por MaxMind y se distribuyen con licencia Creative Commons Attribution-ShareAlike 3.0 Unported License como hacen constar en la siguiente dirección: 
+
+http://dev.maxmind.com/geoip/legacy/geolite/#License
+
+La tabla de países es un derivado del archivo creado por OpenGeoCode.Org y liberado como dominio público en octubre del 2011 como se indica en el archivo: 
+
+http://opengeocode.org/download/countrynames.txt
+ 
+La tabla captcha_code almacena los códigos generados por el proceso de validación de registro de usuario de manera temporal. La aplicación que se utiliza para la generación de códigos captcha es Securimage que se distribuye bajo licencia BSD como hace constar en su sitio 
+
+http://www.phpcaptcha.org/
