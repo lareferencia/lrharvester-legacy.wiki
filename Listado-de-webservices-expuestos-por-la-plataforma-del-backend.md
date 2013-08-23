@@ -57,6 +57,15 @@ http://localhost:8090/public/rejectedFieldCountBySnapshotId/<id snapshot>
 
 
 ```
+http://localhost:8090/public/listInvalidRecordsInfoByFieldAndSnapshotID/<dc field>/<id snapshot>
+```
+* Requiere: id del snapshot, dc field (dc:creator,dc:type,dc:date, algunos de los campos mandatorios)
+* Acción que desarrolla: Ninguna
+* Retorna: JSON con los conteos de registros inválidos según el metadato solicitado. Permite revisar específicamente cuales registros son los que no superaron la validación de un metadato en particular. 
+
+
+
+```
 http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/<id snapshot>
 ```
 * Requiere: id del snapshot
@@ -268,5 +277,4 @@ Como puede observarse, se presenta el análisis de cada regla aplicada al regist
 ```
 
 El validador ha comprobado los valores adecuados para el metadato dc:type, encontrando en la regla específica relacionada con la ocurrencia del tipo, el valor Tesis, al no poder ser mapeada con ninguno de los valores de mapeo previstos, es que se conserva con este valor, el cual hace que se deseche el registro, dado que es una regla mandatoria.
-
 
