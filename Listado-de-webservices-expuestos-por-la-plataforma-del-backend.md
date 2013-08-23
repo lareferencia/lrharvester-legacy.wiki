@@ -57,20 +57,20 @@ http://localhost:8090/public/rejectedFieldCountBySnapshotId/<id snapshot>
 
 
 ```
+http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/<id snapshot>
+```
+* Requiere: id del snapshot
+* Acción que desarrolla: Ninguna
+* Retorna: JSON con los IDs de los registros que no superaron el proceso de validación previsto
+
+
+```
 http://localhost:8090/public/listInvalidRecordsInfoByFieldAndSnapshotID/<dc field>/<id snapshot>
 ```
 * Requiere: id del snapshot, dc field (dc:creator,dc:type,dc:date, algunos de los campos mandatorios)
 * Acción que desarrolla: Ninguna
 * Retorna: JSON con los conteos de registros inválidos según el metadato solicitado. Permite revisar específicamente cuales registros son los que no superaron la validación de un metadato en particular. 
 
-
-
-```
-http://localhost:8090/public/listInvalidRecordsInfoBySnapshotID/<id snapshot>
-```
-* Requiere: id del snapshot
-* Acción que desarrolla: Ninguna
-* Retorna: JSON con los IDs de los registros que no superaron el proceso de validación previsto
 
 
 ```
