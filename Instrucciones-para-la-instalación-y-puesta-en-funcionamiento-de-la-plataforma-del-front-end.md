@@ -51,7 +51,7 @@ service apache2 restart
 `service apache2 restart`
 
 * Alternativamente se puede verificar la base de datos con la creación de la base de datos, ingresando con el usuario y contraseña asignados, se localizarán las siguientes tablas
-![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/base_datos_vufind.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/instalacion_ubuntu/lrf453.png)
 
 * Antes de verificar la ejecución del proyecto se deberá de asegurarse que Apache tenga permisos para escribir en los siguientes directorios:
 
