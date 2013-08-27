@@ -7,8 +7,8 @@ Pre-requisitos
 * Opcionalmente Apache 2.2 web server (Para preparar la instalación del front-end y opcionalmente para el uso de phpMyAdmin). Paquetes descargables simplemente con apt-get. 
 * Apache Tomcat 7 instalado. Instrucciones de instalación [https://www.digitalocean.com/community/articles/how-to-install-apache-tomcat-on-ubuntu-12-04](https://www.digitalocean.com/community/articles/how-to-install-apache-tomcat-on-ubuntu-12-04)
 * Variable JAVA_HOME seteada en función del arranque de Tomcat 7. [http://www.vitalproxy.com/vitalproxy/index.php?q=uggc%3A%2F%2Fyrncfjvgpu.pbz%2Foybt%2Fgrpuavpny-fbyhgvbaf%2Fubj-gb-vafgnyy-gbzpng7-benpyr-wnin-ncnpur-iveghnyubfgf-hohagh-12-04-ygf%2F](http://www.vitalproxy.com/vitalproxy/index.php?q=uggc%3A%2F%2Fyrncfjvgpu.pbz%2Foybt%2Fgrpuavpny-fbyhgvbaf%2Fubj-gb-vafgnyy-gbzpng7-benpyr-wnin-ncnpur-iveghnyubfgf-hohagh-12-04-ygf%2F)
-* MySQL 5.x (testeado con versión 5.5.31). Instrucciones [http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/](http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/)
-* Apache Maven 2.2 o superior (testeado versión 2.2.1). Instrucciones en http://shameerarathnayaka.blogspot.com.ar/2012/01/how-to-install-maven2maven3-in-ubuntu.html
+* MySQL 5.x (testeado con versión 5.5.31). Instrucciones [http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/](http://www.cyberciti.biz/faq/install-mysql-server-5-on-ubuntu-linux/). Observar las instrucciones en este mismo wiki, relacionadas con la administración óptima del espacio en MySQL, considerando que el modelo del backend usa transacciones y motor InnoDB para sus tablas.
+* Apache Maven 2.2 o superior (testeado versión 2.2.1). Instrucciones en http://shameerarathnayaka.blogspot.com.ar/2012/01/how-to-install-maven2maven3-in-ubuntu.html. 
 * git 1.7.9.5 o superior (testeado versión 1.7.9.5). Instrucciones de instalación en: [http://docs.oseems.com/general/operatingsystem/ubuntu/install-git-client](http://docs.oseems.com/general/operatingsystem/ubuntu/install-git-client)
 * Componente Jolokia 1.1.3. Esta componente habilita el monitoreo de JMX usado por el back-end. Descargar el WAR Agent. [http://www.jolokia.org/download.html](http://www.jolokia.org/download.html)
 
@@ -131,4 +131,3 @@ Invocando maven desde la carpeta /provider se compila la aplicación indicando q
 * Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, en provider/target estará dispobible el archivo WAR para su despliegue en el servidor. 
 
 * Importante: Al desplegar los dos paquetes WAR tener la precaución de cambiarles del nombre para que las urls generadas una vez desplegados sean fáciles de referir, se sugiere backend.war y oai.war para los servicios de backend y el oai provider respectivamente. 
-
