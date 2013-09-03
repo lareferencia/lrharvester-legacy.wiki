@@ -11,7 +11,7 @@
 * [[Instalación del front-end (vuFind modificado)|Instrucciones-para-la-instalación-y-puesta-en-funcionamiento-de-la-plataforma-del-front-end]] 
 
 ### Documentación para desarrolladores
-* [[Listado y descripción webservices expuestos por el front-end|Listado-de-webservices-expuestos-por-la-plataforma-del-backend]]
+* [[Listado y descripción webservices expuestos por el Back-end|Listado-de-webservices-expuestos-por-la-plataforma-del-backend]]
 * [[Modelo de datos plataforma back-end]]
 * [[Optimización y administración del espacio en Modelo de datos back-end|Espacio-backend]]
 * [[Modelo de datos plataforma front-end|Modelo-de-datos-Front-end]]
