@@ -131,3 +131,5 @@ Invocando maven desde la carpeta /provider se compila la aplicación indicando q
 * Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, en provider/target estará dispobible el archivo WAR para su despliegue en el servidor. 
 
 * Importante: Al desplegar los dos paquetes WAR tener la precaución de cambiarles del nombre para que las urls generadas una vez desplegados sean fáciles de referir, se sugiere backend.war y oai.war para los servicios de backend y el oai provider respectivamente. 
+
+**Una vez desplegado el provider, el servicio estará disponible bajo la webapp en la ruta /<nombre_webapp>/provider, en el caso de utilizar el nombre recomendado "oai" la ruta será: http://<HOST_TOMCAT>/oai/provider**
