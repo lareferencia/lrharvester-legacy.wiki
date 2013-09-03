@@ -15,7 +15,9 @@ Se describen a continuación las principales clases de persistencia de datos uti
 * OAIProviderStat
 
 
-![](https://raw.github.com/lareferencia/main/master/backend/diagramas/domain_obj.png)
+![](https://raw.github.com/lareferencia/main/master/backend/diagramas/domain_obj_a.png)
+![](https://raw.github.com/lareferencia/main/master/backend/diagramas/domain_obj_b.png)
+
 
 ### Diagrama Entidad-Relación
 
