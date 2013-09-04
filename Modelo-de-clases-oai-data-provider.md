@@ -10,4 +10,5 @@ A diferencia de otra implementaciones, en este caso se decidió no mantener info
 
 A continuación se incluye el diagrama de las clases descriptas anteriormente y sus relaciones:
 
+![](https://raw.github.com/lareferencia/main/master/backend/diagramas/provider.png)
 
