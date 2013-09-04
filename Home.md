@@ -14,7 +14,7 @@
 * [[Listado y descripción webservices expuestos por el Back-end|Listado-de-webservices-expuestos-por-la-plataforma-del-backend]]
 * [[Modelo de datos plataforma back-end]]
 * [[Modelo de clases OAI Data Provider]]
-* [[Optimización y administración del espacio en Modelo de datos back-end|Espacio-backend]]
+* [[Optimización de la configuración de mysql para modelo de datos back-end]]
 * [[Modelo de datos plataforma front-end|Modelo-de-datos-Front-end]]
 * [[Diagrama de clases del front-end|Diagrama-de-clases-Front-end]]
 * [[Archivos de configuración del front-end|Archivos-de-configuración-Front-end]]
