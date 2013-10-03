@@ -33,20 +33,23 @@ Solr (conf)
 
 `/var/lib/tomcat7/webapps/solr/WEB-INF/web.xml`
 
-`<env-entry>
+```
+<env-entry>
 
        <env-entry-name>solr/home</env-entry-name>
 
        <env-entry-value>/usr/local/solr/</env-entry-value>
 
        <env-entry-type>java.lang.String</env-entry-type>
-</env-entry>`
+</env-entry>
+```
 
 La última configuración de VuFind en el servidor quedó definida en el archivo de correspondiente, nombre del servicio, url, dirección local, el correo del administrador, el título del proyecto, el tema de la interfaz, el idioma por default, la descripción por registro y la barra lateral del lado izquierdo:
 
 `/usr/local/vufind/web/conf/config.ini`
 
-`[Site]
+```
+[Site]
 path            = /vufind
 url             = http://www.lareferencia.info/vufind
 local           = /usr/local/vufind/web
@@ -61,7 +64,8 @@ tab will show by default when a record is viewed:
 defaultRecordTab= Description
 ...
 ; Show sidebar on the left side instead of right
-sidebarOnLeft = true`
+sidebarOnLeft = true
+```
 
 Se definieron las siguientes variables para la configuración dinámica del proyecto incluyendo, ruta y puerto de los servicios del backend, ocurrencias de términos para la nube de términos, código de autorización para el registro de administradores, url del servidor local, ubicación de la aplicación de captcha, ruta y puerto del Solr para estadísticas de uso, servicio de búsqueda, ruta, usuario, contraseña y base de datos e idiomas a inglés para su traducción al idioma original:
 
