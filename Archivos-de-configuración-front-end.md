@@ -46,7 +46,6 @@ La última configuración de VuFind en el servidor quedó definida en el archivo
 
 `/usr/local/vufind/web/conf/config.ini`
 
-
 `[Site]
 path            = /vufind
 url             = http://www.lareferencia.info/vufind
@@ -68,8 +67,8 @@ Se definieron las siguientes variables para la configuración dinámica del proy
 
 `/usr/local/vufind/web/conf/config.ini`
 
-
-`; LA-Referencia WEB SERVICES lareferencia
+```
+; LA-Referencia WEB SERVICES lareferencia
 [WebServices]
 enabled         	= true
 ws            	= http://www.lareferencia.info:8080/backend
@@ -123,14 +122,17 @@ ja = "Japanese"
 nl = "Dutch"
 pt = "Portuguese"
 zh-cn = "Simplified Chinese"
-zh = "Chinese"`
+zh = "Chinese"
+```
+
 Para facilitar la internacionalización y la accesibilidad del proyecto se tradujeron los términos del menú de la aplicación al inglés y los idiomas a su correspondiente expresión en su idioma, por este motivo se actualizó el archivo de configuración en español para mostrar estos términos:
 
 `/usr/local/vufind/web/lang/es.ini`
 
-`TRADUCCIÓN DE TÉRMINOS AL ESPAÑOL
+```
+;TRADUCCIÓN DE TÉRMINOS AL ESPAÑOL
 
-MENU LA-REFERENCIA
+;MENU LA-REFERENCIA
 Countries = "Paises"
 Material = "Material"
 Impact = "Impacto"
@@ -156,7 +158,7 @@ Material Distribution by date ="Distribución del material cosechado por año"
 Licence Distribution by country ="Distribución de licencias por País"
 Cloud Tag ="Nube de Términos"
 
-IDIOMAS
+;IDIOMAS
 Spanish=Español
 German = Deutsch
 French = Français
@@ -166,6 +168,7 @@ Simplified Chinese = "中文(简体)"
 Chinese = "中文（繁體）"
 Italian = Italiano
 Dutch = Nederlands`
+```
 
 Para la traducción de la interfaz con las plantillas Smarty se utiliza la instrucción translate que permiten definir términos y conceptos en varios idiomas: 
 
@@ -182,20 +185,23 @@ Que será traducido por el concepto “Home” asignado en el archivo de traducc
 Para incorporar el país en el facetado de resultado de búsquedas, además del idioma, formato, materia, autor, licencias y fecha se actualizó el archivo de configuración nuevamente a los términos en inglés y se tradujeron en el archivo correspondiente de idioma:
 
 `/usr/local/vufind/web/conf/facet.ini`
-`[Results]
+```
+[Results]
 language 	= Language
 country  	= Country
 format   	= Format
 topic_browse = Subject
 authorStr	= Author
 rights	   	= Rights
-publishDate 	= Date`
+publishDate 	= Date
+```
 
 Se determinó que todas las consultas y opciones del menú fueran dependientes de los países y redes incorporadas por el backend para en caso de integrar un nuevo país esto se viera reflejado en la interfaz sin cambios al código. Por esta razón se definió un arreglo global para indicar que países con su código ISO, nombre y número de registros a partir del web service listNetworks que devuelve la información en el formato JSON:
 
 `/usr/local/vufind/web/index.php`
 
-`// LA-Referencia listado de redes y paises $url=$configArray['WebServices']['ws']."/public/listNetworks";
+```
+// LA-Referencia listado de redes y paises $url=$configArray['WebServices']['ws']."/public/listNetworks";
 $json = file_get_contents($url);
 $data = json_decode($json, TRUE);
 
@@ -226,13 +232,13 @@ foreach($data as $red)
 		
 	}
 }
-`
+```
 
 Este arreglo se incorporó en todos los servicios correspondientes, así como en la conformación del menú. Para recorrer el arreglo usando la sintaxis de las plantillas Smarty se utiliza el siguiente código:
 
 `/usr/local/vufind/web/interface/themes/lareferencia/header.tpl`
 
-`<li>
+```<li>
    <a href="{$url}/Laref/Cosechas">Estad&iacute;stica de Cosechas</a>
 		<ul>
 		{foreach from=$networks key=key item=term}
@@ -243,13 +249,14 @@ Este arreglo se incorporó en todos los servicios correspondientes, así como en
 		 {/foreach}
 		{/foreach}
 		</ul>	
-</li>`
-
+</li>
+```
 Para recuperar la información con PHP se utiliza el siguiente código:
 
 `/usr/local/vufind/web/services/laref/Cosechaad.php`
 
-`$ws=$configArray['WebServices']['ws'];
+```
+$ws=$configArray['WebServices']['ws'];
 $lnetworks=$networks;
 $ncountry=$_GET["iso"];
 $nname=$lnetworks[$ncountry]['name'];
@@ -264,13 +271,15 @@ $nvalidSize=$lnetworks[$ncountry]['validSize'];
 		{
 			$lastid=$value;
 		}
-	}`
+	}
+```
 
 La conexión a la base de datos también está determinada por el archivo de configuración y para realizar la conexión con PHP se utiliza el siguiente código:
 
 `/usr/local/vufind/web/services/laref/Pormaterialp.php`
 
-`$lnetworks=$networks;
+```
+$lnetworks=$networks;
 $ncountry="";
 $nname="";
 $nvalidSize=0;
@@ -297,4 +306,5 @@ $nname=$lnetworks[$ncountry]['name'];
 		$cont++;
 	}	
 	$list.="";
-	$table.=  "";`
+	$table.=  "";
+```
