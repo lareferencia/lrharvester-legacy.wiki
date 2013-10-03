@@ -35,9 +35,13 @@ Solr (conf)
 
 `
 <env-entry>
+
        <env-entry-name>solr/home</env-entry-name>
+
        <env-entry-value>/usr/local/solr/</env-entry-value>
+
        <env-entry-type>java.lang.String</env-entry-type>
+
 </env-entry>
 `
 
@@ -66,9 +70,9 @@ sidebarOnLeft = true
 
 Se definieron las siguientes variables para la configuración dinámica del proyecto incluyendo, ruta y puerto de los servicios del backend, ocurrencias de términos para la nube de términos, código de autorización para el registro de administradores, url del servidor local, ubicación de la aplicación de captcha, ruta y puerto del Solr para estadísticas de uso, servicio de búsqueda, ruta, usuario, contraseña y base de datos e idiomas a inglés para su traducción al idioma original:
 
-/usr/local/vufind/web/conf/config.ini
+`/usr/local/vufind/web/conf/config.ini`
 
-...
+`...
 ; LA-Referencia WEB SERVICES lareferencia
 [WebServices]
 enabled         	= true
@@ -124,11 +128,12 @@ nl = "Dutch"
 pt = "Portuguese"
 zh-cn = "Simplified Chinese"
 zh = "Chinese"
-
+`
 Para facilitar la internacionalización y la accesibilidad del proyecto se tradujeron los términos del menú de la aplicación al inglés y los idiomas a su correspondiente expresión en su idioma, por este motivo se actualizó el archivo de configuración en español para mostrar estos términos:
 
-/usr/local/vufind/web/lang/es.ini
+`/usr/local/vufind/web/lang/es.ini`
 
+`
 ; TRADUCCIÓN DE TÉRMINOS AL ESPAÑOL
 
 ; MENU LA-REFERENCIA
@@ -167,23 +172,24 @@ Simplified Chinese = "中文(简体)"
 Chinese = "中文（繁體）"
 Italian = Italiano
 Dutch = Nederlands
+`
 
 Para la traducción de la interfaz con las plantillas Smarty se utiliza la instrucción translate que permiten definir términos y conceptos en varios idiomas: 
 
-/usr/local/vufind/web/interface/themes/lareferencia/header.tpl
+`/usr/local/vufind/web/interface/themes/lareferencia/header.tpl`
 
-<li><a href="{$url}">{translate text='Home'}</a></li>
+`<li><a href="{$url}">{translate text='Home'}</a></li>`
 
 Que será traducido por el concepto “Home” asignado en el archivo de traducción:
 
-/usr/local/vufind/web/lang/es.ini
+`/usr/local/vufind/web/lang/es.ini`
 
-Home = Inicio
+`Home = Inicio`
 
 Para incorporar el país en el facetado de resultado de búsquedas, además del idioma, formato, materia, autor, licencias y fecha se actualizó el archivo de configuración nuevamente a los términos en inglés y se tradujeron en el archivo correspondiente de idioma:
 
-/usr/local/vufind/web/conf/facet.ini
-
+`/usr/local/vufind/web/conf/facet.ini`
+`
 [Results]
 language 	= Language
 country  	= Country
@@ -192,11 +198,13 @@ topic_browse = Subject
 authorStr	= Author
 rights	   	= Rights
 publishDate 	= Date
+`
 
 Se determinó que todas las consultas y opciones del menú fueran dependientes de los países y redes incorporadas por el backend para en caso de integrar un nuevo país esto se viera reflejado en la interfaz sin cambios al código. Por esta razón se definió un arreglo global para indicar que países con su código ISO, nombre y número de registros a partir del web service listNetworks que devuelve la información en el formato JSON:
 
-/usr/local/vufind/web/index.php
+`/usr/local/vufind/web/index.php`
 
+`
 // LA-Referencia listado de redes y paises $url=$configArray['WebServices']['ws']."/public/listNetworks";
 $json = file_get_contents($url);
 $data = json_decode($json, TRUE);
@@ -228,12 +236,14 @@ $networks[$ncountry]=array("name"=>$nname,"validSize"=>$nvalidSize);
 		
 	}
 }
+`
 
 Este arreglo se incorporó en todos los servicios correspondientes, así como en la conformación del menú. Para recorrer el arreglo usando la sintaxis de las plantillas Smarty se utiliza el siguiente código:
 
-/usr/local/vufind/web/interface/themes/lareferencia/header.tpl
+`/usr/local/vufind/web/interface/themes/lareferencia/header.tpl`
 
-      <li>
+`
+<li>
    <a href="{$url}/Laref/Cosechas">Estad&iacute;stica de Cosechas</a>
 		<ul>
 		{foreach from=$networks key=key item=term}
@@ -245,12 +255,12 @@ Este arreglo se incorporó en todos los servicios correspondientes, así como en
 		{/foreach}
 		</ul>	
 </li>
-
+`
 Para recuperar la información con PHP se utiliza el siguiente código:
 
-/usr/local/vufind/web/services/laref/Cosechaad.php
+`/usr/local/vufind/web/services/laref/Cosechaad.php`
 
-$ws=$configArray['WebServices']['ws'];
+`$ws=$configArray['WebServices']['ws'];
 $lnetworks=$networks;
 $ncountry=$_GET["iso"];
 $nname=$lnetworks[$ncountry]['name'];
@@ -265,13 +275,13 @@ foreach($data as $key => $value)
 		{
 			$lastid=$value;
 	}
-}
+}`
 
 La conexión a la base de datos también está determinada por el archivo de configuración y para realizar la conexión con PHP se utiliza el siguiente código:
 
-/usr/local/vufind/web/services/laref/Pormaterialp.php
+`/usr/local/vufind/web/services/laref/Pormaterialp.php`
 
-	$lnetworks=$networks;
+`$lnetworks=$networks;
 $ncountry="";
 $nname="";
 $nvalidSize=0;
@@ -283,14 +293,10 @@ $nname=$lnetworks[$ncountry]['name'];
 	$connection=array();
 	$connection=parse_url($ConnectionString);
 	
-	mysql_connect($connection['host'], $connection['user'], 
- $connection['pass']) or die(mysql_error());
-	mysql_select_db(str_replace("/","",$connection['path']))or 
-die(mysql_error());
+	mysql_connect($connection['host'], $connection['user'], $connection['pass']) or die(mysql_error());
+	mysql_select_db(str_replace("/","",$connection['path']))or die(mysql_error());
 
-	$result = mysql_query("SELECT count(*) as total,red,type from record 
-    WHERE red='".$ncountry."' group by red,type order by type") 
-		    or die(mysql_error());  
+	$result = mysql_query("SELECT count(*) as total,red,type from record  WHERE red='".$ncountry."' group by red,type order by type") or die(mysql_error());  
 	$table="";
 	$list="";
 	$cont=0;
@@ -303,3 +309,4 @@ die(mysql_error());
 	}	
 	$list.="";
 $table.=  "";	
+`
