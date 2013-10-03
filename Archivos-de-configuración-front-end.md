@@ -1,17 +1,17 @@
 La última versión de la plataforma VuFind instalada en el servidor asignado quedó configurada de la siguiente manera el folder raíz del proyecto se encuentra en:
 
 VuFind
-/usr/local/vufind
+`/usr/local/vufind`
 
 Para el captcha y la última versión de la aplicación se habilitó el folder en:
 
 Securimage
-/var/www/securimage2
+`/var/www/securimage2`
 
 Se determinó junto con el equipo de trabajo de la consultoría migrar la instalación de la colección y servicio de búsqueda Solr  a la ruta del servidor de aplicaciones Tomcat donde se ejecuta el desarrollo del backend  del proyecto en la siguiente dirección con el objetivo de contar con un mejor desempeño y optimización de la aplicación:
 
 Solr (webapp)
-/var/lib/tomcat7/webapps/solr
+`/var/lib/tomcat7/webapps/solr`
 
 Se actualizó la ruta del Solr al directorio indicado en el archivo de configuración:
 
