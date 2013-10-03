@@ -33,17 +33,14 @@ Solr (conf)
 
 `/var/lib/tomcat7/webapps/solr/WEB-INF/web.xml`
 
-`
-<env-entry>
+`<env-entry>
 
        <env-entry-name>solr/home</env-entry-name>
 
        <env-entry-value>/usr/local/solr/</env-entry-value>
 
        <env-entry-type>java.lang.String</env-entry-type>
-
-</env-entry>
-`
+</env-entry>`
 
 La última configuración de VuFind en el servidor quedó definida en el archivo de correspondiente, nombre del servicio, url, dirección local, el correo del administrador, el título del proyecto, el tema de la interfaz, el idioma por default, la descripción por registro y la barra lateral del lado izquierdo:
 
@@ -65,15 +62,14 @@ tab will show by default when a record is viewed:
 defaultRecordTab= Description
 ...
 ; Show sidebar on the left side instead of right
-sidebarOnLeft = true
-`
+sidebarOnLeft = true`
 
 Se definieron las siguientes variables para la configuración dinámica del proyecto incluyendo, ruta y puerto de los servicios del backend, ocurrencias de términos para la nube de términos, código de autorización para el registro de administradores, url del servidor local, ubicación de la aplicación de captcha, ruta y puerto del Solr para estadísticas de uso, servicio de búsqueda, ruta, usuario, contraseña y base de datos e idiomas a inglés para su traducción al idioma original:
 
 `/usr/local/vufind/web/conf/config.ini`
 
-`...
-; LA-Referencia WEB SERVICES lareferencia
+
+`; LA-Referencia WEB SERVICES lareferencia
 [WebServices]
 enabled         	= true
 ws            	= http://www.lareferencia.info:8080/backend
@@ -127,16 +123,14 @@ ja = "Japanese"
 nl = "Dutch"
 pt = "Portuguese"
 zh-cn = "Simplified Chinese"
-zh = "Chinese"
-`
+zh = "Chinese"`
 Para facilitar la internacionalización y la accesibilidad del proyecto se tradujeron los términos del menú de la aplicación al inglés y los idiomas a su correspondiente expresión en su idioma, por este motivo se actualizó el archivo de configuración en español para mostrar estos términos:
 
 `/usr/local/vufind/web/lang/es.ini`
 
-`
-; TRADUCCIÓN DE TÉRMINOS AL ESPAÑOL
+`TRADUCCIÓN DE TÉRMINOS AL ESPAÑOL
 
-; MENU LA-REFERENCIA
+MENU LA-REFERENCIA
 Countries = "Paises"
 Material = "Material"
 Impact = "Impacto"
@@ -162,7 +156,7 @@ Material Distribution by date ="Distribución del material cosechado por año"
 Licence Distribution by country ="Distribución de licencias por País"
 Cloud Tag ="Nube de Términos"
 
-; IDIOMAS
+IDIOMAS
 Spanish=Español
 German = Deutsch
 French = Français
@@ -171,8 +165,7 @@ Japanese = 日本語
 Simplified Chinese = "中文(简体)"
 Chinese = "中文（繁體）"
 Italian = Italiano
-Dutch = Nederlands
-`
+Dutch = Nederlands`
 
 Para la traducción de la interfaz con las plantillas Smarty se utiliza la instrucción translate que permiten definir términos y conceptos en varios idiomas: 
 
@@ -189,23 +182,20 @@ Que será traducido por el concepto “Home” asignado en el archivo de traducc
 Para incorporar el país en el facetado de resultado de búsquedas, además del idioma, formato, materia, autor, licencias y fecha se actualizó el archivo de configuración nuevamente a los términos en inglés y se tradujeron en el archivo correspondiente de idioma:
 
 `/usr/local/vufind/web/conf/facet.ini`
-`
-[Results]
+`[Results]
 language 	= Language
 country  	= Country
 format   	= Format
 topic_browse = Subject
 authorStr	= Author
 rights	   	= Rights
-publishDate 	= Date
-`
+publishDate 	= Date`
 
 Se determinó que todas las consultas y opciones del menú fueran dependientes de los países y redes incorporadas por el backend para en caso de integrar un nuevo país esto se viera reflejado en la interfaz sin cambios al código. Por esta razón se definió un arreglo global para indicar que países con su código ISO, nombre y número de registros a partir del web service listNetworks que devuelve la información en el formato JSON:
 
 `/usr/local/vufind/web/index.php`
 
-`
-// LA-Referencia listado de redes y paises $url=$configArray['WebServices']['ws']."/public/listNetworks";
+`// LA-Referencia listado de redes y paises $url=$configArray['WebServices']['ws']."/public/listNetworks";
 $json = file_get_contents($url);
 $data = json_decode($json, TRUE);
 
@@ -231,7 +221,7 @@ foreach($data as $red)
 	 if ($key==="validSize")
 	  {
 		$nvalidSize=$value;
-$networks[$ncountry]=array("name"=>$nname,"validSize"=>$nvalidSize);
+		$$networks[$ncountry]=array("name"=>$nname,"validSize"=>$nvalidSize);
   	   }
 		
 	}
@@ -242,8 +232,7 @@ Este arreglo se incorporó en todos los servicios correspondientes, así como en
 
 `/usr/local/vufind/web/interface/themes/lareferencia/header.tpl`
 
-`
-<li>
+`<li>
    <a href="{$url}/Laref/Cosechas">Estad&iacute;stica de Cosechas</a>
 		<ul>
 		{foreach from=$networks key=key item=term}
@@ -254,8 +243,8 @@ Este arreglo se incorporó en todos los servicios correspondientes, así como en
 		 {/foreach}
 		{/foreach}
 		</ul>	
-</li>
-`
+</li>`
+
 Para recuperar la información con PHP se utiliza el siguiente código:
 
 `/usr/local/vufind/web/services/laref/Cosechaad.php`
@@ -268,14 +257,14 @@ $nvalidSize=$lnetworks[$ncountry]['validSize'];
 
 	$url=$ws."/public/lastGoodKnowSnapshotByCountryISO/$ncountry";
 	$json = file_get_contents($url);
-$data = json_decode($json, TRUE);
-foreach($data as $key => $value)
-{
+	$data = json_decode($json, TRUE);
+	foreach($data as $key => $value)
+	{
 		if ($key==="id")
 		{
 			$lastid=$value;
-	}
-}`
+		}
+	}`
 
 La conexión a la base de datos también está determinada por el archivo de configuración y para realizar la conexión con PHP se utiliza el siguiente código:
 
@@ -308,5 +297,4 @@ $nname=$lnetworks[$ncountry]['name'];
 		$cont++;
 	}	
 	$list.="";
-$table.=  "";	
-`
+	$table.=  "";`
