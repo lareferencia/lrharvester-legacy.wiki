@@ -1,3 +1,4 @@
+Para tener acceso a los servicios y reportes como administrador nacional es necesario registrarse como usuario administrador. Esta es la guía de registro y uso de la interfaz de administrador.
 ### Registro y acceso como administrador de una red nacional ###
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admin_01.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admin_02.png)
