@@ -57,7 +57,7 @@ theme           = lareferencia
 
 language        = es
 ...
-tab will show by default when a record is viewed:
+;tab will show by default when a record is viewed:
 defaultRecordTab= Description
 ...
 ; Show sidebar on the left side instead of right
@@ -71,7 +71,7 @@ Se definieron las siguientes variables para la configuración dinámica del proy
 ```
 ; LA-Referencia WEB SERVICES lareferencia
 [WebServices]
-enabled         	= true
+enabled         = true
 ws            	= http://www.lareferencia.info:8080/backend
 
 ; LA-Referencia mínimo ocurrencias de términos para la nube de términos
@@ -82,12 +82,12 @@ terminos_detalle= 300
 
 ; LA-Referencia código de autorización para el registro de administrador
 [Admin]
-enabled         	= true
-code 		     	= adminl4r3f
+enabled         = true
+code 		= adminl4r3f
 
 ; LA-Referencia localhost lareferencia
 [LocalHost]
-enabled         	= true
+enabled         = true
 lht            	= http://www.lareferencia.info/
 
 ; LA-Referencia captcha lareferencia
@@ -98,15 +98,15 @@ cap            	= securimage2
 ; This section will allow you to control whether vufind should record usage
 ; statistics.
 [Statistics]
-enabled         	= true
-solr            	= http://www.lareferencia.info:8080/solr
+enabled         = true
+solr            = http://www.lareferencia.info:8080/solr
 
 ; This section requires no changes for most installations
 [Index]
 engine         	 = Solr
 url            	 = http://www.lareferencia.info:8080/solr
-local        	 	 = /usr/local/solr
-default_core    	 = biblio
+local        	 = /usr/local/solr
+default_core     = biblio
 ...
 [Database]
 database          = "mysql://vufind:vufind@localhost/vufind"
@@ -191,7 +191,7 @@ Para incorporar el país en el facetado de resultado de búsquedas, además del 
 language 	= Language
 country  	= Country
 format   	= Format
-topic_browse = Subject
+topic_browse    = Subject
 authorStr	= Author
 rights	   	= Rights
 publishDate 	= Date
@@ -215,23 +215,23 @@ $nvalidSize=0;
 
 foreach($data as $red)
 {
-	foreach($red as $key => $value){
-	if ($key==="country")
-	  {
-		$countries[$value] = true;
-		$ncountry=$value;
-	  }
-	 if ($key==="name")
-	  {
-		$nname=$value;
+ 
+ foreach($red as $key => $value){
+ if ($key==="country")
+ {
+  	$countries[$value] = true;
+	$ncountry=$value;
+  }
+ if ($key==="name")
+ {
+	 $nname=$value;
 	  }
 	 if ($key==="validSize")
 	  {
 		$nvalidSize=$value;
-		$$networks[$ncountry]=array("name"=>$nname,"validSize"=>$nvalidSize);
+	 	$$networks[$ncountry]=array("name"=>$nname,"validSize"=>$nvalidSize);
   	   }
-		
-	}
+   }
 }
 ```
 
@@ -239,17 +239,18 @@ Este arreglo se incorporó en todos los servicios correspondientes, así como en
 
 `/usr/local/vufind/web/interface/themes/lareferencia/header.tpl`
 
-```<li>
-   <a href="{$url}/Laref/Cosechas">Estad&iacute;stica de Cosechas</a>
-		<ul>
-		{foreach from=$networks key=key item=term}
-		 {foreach from=$term key=key2 item=i} 
-		  {if $key2 == 'name' }
-		   <li><a href="{$url}/Laref/Cosecha?iso={$key}">{$i}</a></li>
-		  {/if}	
-		 {/foreach}
-		{/foreach}
-		</ul>	
+```
+<li>
+ <a href="{$url}/Laref/Cosechas">{translate text='Harvesting Statistics'}</a>
+  <ul>
+   {foreach from=$networks key=key item=term}
+    {foreach from=$term key=key2 item=i} 
+     {if $key2 == 'name' }
+      <li ><a href="{$url}/Laref/Cosecha?iso={$key}">{translate text=$i}</a></li>
+     {/if}	
+    {/foreach}
+   {/foreach}
+ </ul>	
 </li>
 ```
 Para recuperar la información con PHP se utiliza el siguiente código:
@@ -285,7 +286,7 @@ $ncountry="";
 $nname="";
 $nvalidSize=0;
    	$ncountry=$_GET["iso"];
-$nname=$lnetworks[$ncountry]['name'];
+        $nname=$lnetworks[$ncountry]['name'];
 		 	
 	// MySQL Connection
 	$ConnectionString=$configArray['Database']['database'];	
@@ -295,13 +296,13 @@ $nname=$lnetworks[$ncountry]['name'];
 	mysql_connect($connection['host'], $connection['user'], $connection['pass']) or die(mysql_error());
 	mysql_select_db(str_replace("/","",$connection['path']))or die(mysql_error());
 
-	$result = mysql_query("SELECT count(*) as total,red,type from record  WHERE red='".$ncountry."' group by red,type order by type") or die(mysql_error());  
+	$result = mysql_query("SELECT count(*) as total,red,type from record  WHERE red='".$ncountry."'  
+                               group by red,type order by type") or die(mysql_error());  
 	$table="";
 	$list="";
 	$cont=0;
 
 	while($row = mysql_fetch_array( $result )) {
-
 		$table.=  "{data:d".$cont.",label:'".$row['type']."'},";
 		$list.="d".$cont."=[[0,".$row['total']."]],";
 		$cont++;
