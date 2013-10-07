@@ -1,3 +1,8 @@
+Arquitectura de componentes de VuFind LA-Referencia
+
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_diagrama.png)
+
+
 La última versión de la plataforma VuFind instalada en el servidor asignado quedó configurada de la siguiente manera el folder raíz del proyecto se encuentra en:
 
 VuFind
