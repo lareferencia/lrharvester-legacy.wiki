@@ -16,5 +16,5 @@
 * [[Modelo de clases OAI Data Provider]]
 * [[Optimización de la configuración de mysql para modelo de datos back-end]]
 * [[Modelo de datos plataforma front-end|Modelo-de-datos-Front-end]]
-* [[Diagrama de clases del front-end|Diagrama-de-clases-Front-end]]
+* [[Modelo de clases del front-end|Modelo-de-clases-del-front-end]]
 * [[Archivos de configuración del front-end|Archivos-de-configuración-Front-end]]
