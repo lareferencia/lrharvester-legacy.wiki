@@ -17,4 +17,4 @@ La tabla captcha_code almacena los códigos generados por el proceso de validaci
 http://www.phpcaptcha.org/
 
 En el caso de la instalación de la distribución la creación de tablas y el registro de la información de las tablas se realiza con el script localizado en :
-'''main/frontend/vufind-ubuntu/vufind/mysql.sql'''
+main/frontend/vufind-ubuntu/vufind/mysql.sql
