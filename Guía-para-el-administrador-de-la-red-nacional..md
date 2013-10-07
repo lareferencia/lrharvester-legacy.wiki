@@ -18,15 +18,28 @@ Al identificarse en el sitio como administrador, la página principal se mostrar
 * Listado de Registras Inválidos en la Última Cosecha
 * Material por Fecha de Recolección
 * Estadística de Cosechas (histórica)
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admin_03.png)
+
 ### Análisis detallado del último snapshot válido ###
+
+Por cada registro es posible consultar el registro original y el regsitro transformado. También es posible descargar el listado completo de todos los registros inválidos para conocer el detalle del proceso. En el caso de reportes por metadatos recibidos y rechazados acumulados, es posible consultar el listado de los registros por metadatorechazado como se muestra en las siguientes imágenes:
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admin_05.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admin_07.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admin_06b.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admin_06c.png)
+
 ### Recuperación de contraseña ###
+
+En caso de olvidar el usuario o contraseña es posible recuperar vía correo electrónico registrado y proporcionando el código captcha. (menú Usuarios-Recuperación de contraseña) 
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admin_09.png)
+
 ### Errores al registrarse ###
+
+Durante el proceso de registro como adminstrador puede ser que el usuario o correo electrónico ya se encuentre en uso por lo que tendrá que cambiarlo, también puede haber error en el código de autorización o el código de seguridad proporcionado.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admine_01.png)
-![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admine_02.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admine_03.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admine_02.png)
