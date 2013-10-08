@@ -5,7 +5,7 @@ El caso puntual que se intenta documentar se corresponde con el agregado de nuev
 
 La idea será la de incorporar nuevos mapeos a los existentes:
 
-`
+```
 article	info:eu-repo/semantics/article
 artículo de revista	info:eu-repo/semantics/article
 Artículo Internacional	info:eu-repo/semantics/article
@@ -32,12 +32,12 @@ Informe Final	info:eu-repo/semantics/report
 Informe Final Proyecto Fondecyt Regular	info:eu-repo/semantics/report
 Informe Final Proyecto Fondecyt Postdoctorado	info:eu-repo/semantics/report
 Informe Final Proyecto Iniciación a la Investigación	info:eu-repo/semantics/report
-`
+```
 La vía entonces, será la de incorporar el término a resultar encontrado en el metadato que da nombre al presente archivo (en este caso type) en dos columnas separadas por Tab. La segunda columna será el valor al cual el metadato es transformado.
 
 Cabe destacar que la incorporación de estos mapeos puede ser revisada desde el log de Tomcat (catalina.out) el cual indicará si es que en alguna línea del archivo de configuración ha hallado un problema.
 
-`
+```
 cargado: article	info:eu-repo/semantics/article
 cargado: artículo de revista	info:eu-repo/semantics/article
 cargado: Artículo Internacional	info:eu-repo/semantics/article
@@ -84,7 +84,7 @@ cargado: fre	fra
 cargado: it	ita
 cargado: pt	por
 cargado: Spanish	spa
-`
+```
 
 Es decir que aparecerá una entrada en el log por cada mapeo que vaya a realizar en el proceso de transformación de los metadatos de cada archivo incorporado y con la extensión translation.
 
