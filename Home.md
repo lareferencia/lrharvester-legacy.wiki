@@ -18,3 +18,4 @@
 * [[Modelo de datos plataforma front-end|Modelo-de-datos-Front-end]]
 * [[Modelo de clases del front-end|Modelo-de-clases-del-front-end]]
 * [[Archivos de configuración del front-end|Archivos-de-configuración-Front-end]]
+* [[Parametrización de los valores de transformación de metadatos|Mapeos]]
