@@ -88,6 +88,8 @@ cargado: Spanish	spa
 
 Es decir que aparecerá una entrada en el log por cada mapeo que vaya a realizar en el proceso de transformación de los metadatos de cada archivo incorporado y con la extensión translation.
 
+**Es necesario el reinicio de Apache Tomcat para que los cambios realizados en los mapeos surtan efecto**
+
 
 
 
