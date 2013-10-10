@@ -7,27 +7,27 @@ Documentación de las tablas
 
 Tabla que almacena los comentarios realizados por el usuario con respecto a cada recurso
 * comments
-* * id - numero secuencial autoincremental
-* * user_id - identificador de usuario 
-* * resource_id - identificador del recurso
-* * comment - comentario realizado
-* * created - fecha de registro del comentario
+ * id - numero secuencial autoincremental
+ * user_id - identificador de usuario 
+ * resource_id - identificador del recurso
+ * comment - comentario realizado
+ * created - fecha de registro del comentario
 
 Tabla que almacena los recursos almacenados por el usuario y registrados en su lista
 * resource
-* * id - numero secuencial autoincremental (resource_id en otras tablas)
-* * record_id - identificador único del recurso
-* * title - título del recurso
-* * source - fuente del recurso (por default vuFind)
+ * id - numero secuencial autoincremental (resource_id en otras tablas)
+ * record_id - identificador único del recurso
+ * title - título del recurso
+ * source - fuente del recurso (por default vuFind)
 
 Tabla que almacena los identificadores de las etiquetas asociadas a un recurso
 * resource_tags
-* * id - numero secuencial autoincremental
-* * resource_id - identificador único del recurso
-* * tag_id - identificador único de la etiqueta
-* * list_id - identificador único de la lista
-* * user_id - identificador único del usuario
-* * posted - fecha de registro de la etiqueta
+ * id - numero secuencial autoincremental
+ * resource_id - identificador único del recurso
+ * tag_id - identificador único de la etiqueta
+ * list_id - identificador único de la lista
+ * user_id - identificador único del usuario
+ * posted - fecha de registro de la etiqueta
 
 En la tabla record se registran las estadísticas de impacto por país, por red y por tipo de material para cada enlace a los repositorios realizado en la interfaz web de LA-Referencia.  permite generar el mapa topográfico estadístico y las gráficas de consulta. 
 
