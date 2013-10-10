@@ -6,24 +6,22 @@ Documentación de las tablas
 
 
 Tabla que almacena los comentarios realizados por el usuario con respecto a cada recurso
-*comments
+* comments
 ** id - numero secuencial autoincremental
 ** user_id - identificador de usuario 
 ** resource_id - identificador del recurso
 ** comment - comentario realizado
 ** created - fecha de registro del comentario
 
-
 Tabla que almacena los recursos almacenados por el usuario y registrados en su lista
-*resource
+* resource
 ** id - numero secuencial autoincremental (resource_id en otras tablas)
 ** record_id - identificador único del recurso
 ** title - título del recurso
 ** source - fuente del recurso (por default vuFind)
 
-
 Tabla que almacena los identificadores de las etiquetas asociadas a un recurso
-*resource_tags
+* resource_tags
 ** id - numero secuencial autoincremental
 ** resource_id - identificador único del recurso
 ** tag_id - identificador único de la etiqueta
