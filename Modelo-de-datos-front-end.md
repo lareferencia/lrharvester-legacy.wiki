@@ -4,24 +4,20 @@ Para la operación de VuFind se utiliza la base de datos vufind en MySQL para el
 
 Documentación de las tablas
 
-
-Tabla que almacena los comentarios realizados por el usuario con respecto a cada recurso
-* comments
+* comments - tabla que almacena los comentarios realizados por el usuario con respecto a cada recurso
  * id - numero secuencial autoincremental
  * user_id - identificador de usuario 
  * resource_id - identificador del recurso
  * comment - comentario realizado
  * created - fecha de registro del comentario
 
-Tabla que almacena los recursos almacenados por el usuario y registrados en su lista
-* resource
+* resource - tabla que almacena los recursos almacenados por el usuario y registrados en su lista
  * id - numero secuencial autoincremental (resource_id en otras tablas)
  * record_id - identificador único del recurso
  * title - título del recurso
  * source - fuente del recurso (por default vuFind)
 
-Tabla que almacena los identificadores de las etiquetas asociadas a un recurso
-* resource_tags
+* resource_tags - tabla que almacena los identificadores de las etiquetas asociadas a un recurso
  * id - numero secuencial autoincremental
  * resource_id - identificador único del recurso
  * tag_id - identificador único de la etiqueta
@@ -29,13 +25,11 @@ Tabla que almacena los identificadores de las etiquetas asociadas a un recurso
  * user_id - identificador único del usuario
  * posted - fecha de registro de la etiqueta
 
-Tabla que almacena las identificar las etiquetas registradas
-* tags
+* tags - tabla que almacena las identificar las etiquetas registradas
  * id - numero secuencial autoincremental
  * tag - etiqueta
 
-Tabla que almacena las listas por usuario
-* tags
+* user_list - tabla que almacena las listas por usuario
  * id - numero secuencial autoincremental
  * user_id - identificador de usuario
  * title - nombre de la lista
@@ -43,8 +37,7 @@ Tabla que almacena las listas por usuario
  * created - fecha de creación de la lista
  * public - indicador de lista pública o privada
 
-Tabla que almacena los enlaces a repositorios (tabla añadida al modelo original)
-* record
+* record - tabla que almacena los enlaces a repositorios (tabla añadida al modelo original)
  * id - numero secuencial autoincremental
  * ipaddress - dirección IP del usuario
  * pagina - página de dónde se realiza el enlace
