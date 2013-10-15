@@ -37,6 +37,14 @@ Documentación de las tablas
  * created - fecha de creación de la lista
  * public - indicador de lista pública o privada
 
+* user_resource - tabla que almacena los recursos por usuario
+ * id - numero secuencial autoincremental
+ * user_id - identificador de usuario
+ * resource_id - identificador del recurso
+ * list_id - identificador de lista
+ * notes - comentario
+ * saved - fecha de creación del recurso
+
 * record - tabla que almacena los enlaces a repositorios (tabla añadida al modelo original)
  * id - numero secuencial autoincremental
  * ipaddress - dirección IP del usuario
@@ -44,7 +52,7 @@ Documentación de las tablas
  * url - dirección a dónde se realiza el enlace
  * oid - identificador único de registro
  * tipo - tipo de material (para estadísticas)
- * ccode - código del pais de origen de la consulta
+ * ccode - código ISO del pais de origen de la consulta
  * red - red a la que pertenece el recurso
  * títle - título del recurso
  * social - enlace a redes sociales
@@ -55,6 +63,22 @@ Documentación de las tablas
  * code - código en minúsculas
  * code_display - código desplegado
  * created - fecha de creación
+
+* geoip - tabla de localización de ip 
+ * startip - ip inicial
+ * endip - ip final
+ * startipi - ip inicial numérico
+ * endipi - ip final numérico
+ * ccode - código ISO de país
+ * country - nombre de país (inglés)
+
+* geoip6 - tabla de localización de ip 
+ * startip - ipv6 inicial
+ * endip - ipv6 final
+ * startipi - ipv6 inicial numérico
+ * endipi - ipv6 final numérico
+ * ccode - código ISO de país
+ * country - nombre de país (inglés)
 
 En la tabla record se registran las estadísticas de impacto por país, por red y por tipo de material para cada enlace a los repositorios realizado en la interfaz web de LA-Referencia.  Esto permite generar el mapa topográfico estadístico y las gráficas de consulta. 
 
