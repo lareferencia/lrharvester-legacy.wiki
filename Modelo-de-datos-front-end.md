@@ -49,6 +49,13 @@ Documentación de las tablas
  * títle - título del recurso
  * social - enlace a redes sociales
 
+* captcha_codes - tabla que utiliza la aplicación Securimage 
+ * id - clave secuencial
+ * namespace - default
+ * code - código en minúsculas
+ * code_display - código desplegado
+ * created - fecha de creación
+
 En la tabla record se registran las estadísticas de impacto por país, por red y por tipo de material para cada enlace a los repositorios realizado en la interfaz web de LA-Referencia.  Esto permite generar el mapa topográfico estadístico y las gráficas de consulta. 
 
 Las tablas geoip y geoip6 contienen catálogos de rangos de IP para identificar el país y la tabla países incluye los nombres de los países en español. Las tablas geoip y geoip6 fueron creadas por MaxMind y se distribuyen con licencia Creative Commons Attribution-ShareAlike 3.0 Unported License como hacen constar en la siguiente dirección: 
