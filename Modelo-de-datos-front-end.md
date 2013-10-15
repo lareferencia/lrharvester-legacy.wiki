@@ -29,7 +29,34 @@ Tabla que almacena los identificadores de las etiquetas asociadas a un recurso
  * user_id - identificador único del usuario
  * posted - fecha de registro de la etiqueta
 
-En la tabla record se registran las estadísticas de impacto por país, por red y por tipo de material para cada enlace a los repositorios realizado en la interfaz web de LA-Referencia.  permite generar el mapa topográfico estadístico y las gráficas de consulta. 
+Tabla que almacena las identificar las etiquetas registradas
+* tags
+ * id - numero secuencial autoincremental
+ * tag - etiqueta
+
+Tabla que almacena las listas por usuario
+* tags
+ * id - numero secuencial autoincremental
+ * user_id - identificador de usuario
+ * title - nombre de la lista
+ * description - descripción de la lista
+ * created - fecha de creación de la lista
+ * public - indicador de lista pública o privada
+
+Tabla que almacena los enlaces a repositorios (cuenta añadida al modelo original)
+* tags
+ * id - numero secuencial autoincremental
+ * ipaddress - dirección IP del usuario
+ * pagina - página de dónde se realiza el enlace
+ * url - dirección a dónde se realiza el enlace
+ * oid - identificador único de registro
+ * tipo - tipo de material (para estadísticas)
+ * ccode - código del pais de origen de la consulta
+ * red - red a la que pertenece el recurso
+ * títle - título del recurso
+ * social - enlace a redes sociales
+
+En la tabla record se registran las estadísticas de impacto por país, por red y por tipo de material para cada enlace a los repositorios realizado en la interfaz web de LA-Referencia.  Esto permite generar el mapa topográfico estadístico y las gráficas de consulta. 
 
 Las tablas geoip y geoip6 contienen catálogos de rangos de IP para identificar el país y la tabla países incluye los nombres de los países en español. Las tablas geoip y geoip6 fueron creadas por MaxMind y se distribuyen con licencia Creative Commons Attribution-ShareAlike 3.0 Unported License como hacen constar en la siguiente dirección: 
 
