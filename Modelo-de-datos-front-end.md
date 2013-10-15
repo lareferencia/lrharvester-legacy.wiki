@@ -43,8 +43,8 @@ Tabla que almacena las listas por usuario
  * created - fecha de creación de la lista
  * public - indicador de lista pública o privada
 
-Tabla que almacena los enlaces a repositorios (cuenta añadida al modelo original)
-* tags
+Tabla que almacena los enlaces a repositorios (tabla añadida al modelo original)
+* record
  * id - numero secuencial autoincremental
  * ipaddress - dirección IP del usuario
  * pagina - página de dónde se realiza el enlace
