@@ -80,13 +80,6 @@ Documentación de las tablas
  * ccode - código ISO de país
  * country - nombre de país (inglés)
 
-* paises - tabla de paises en español (tabla no utilizada en este momento)
- * id - número consecutivo
- * code - código ISO 2 caracteres
- * code3 - código de 3 caracteres
- * num - codigo numérico
- * country - nombre de pais
-
 * user - tabla de registro de usuarios y administradores (tabla modificada)
  * id - numero secuencial autoincremental
  * username - identificador del usuario
@@ -103,6 +96,19 @@ Documentación de las tablas
  * laref_country - codigo ISO del país del usuario
  * laref_institution - institución del administrador
  * admin_country - país del administrador
+
+* change_tracker - tabla de registro de servidor oai  (tabla no utilizada en este momento)
+ * id - número consecutivo autoincremental
+ * core - colección
+ * first_indexed - fecha de primer registro
+ * last_indexed - fecha de último registro
+ * last_record_change - fecha de actualización
+ * deleted - fecha de eliminación
+
+* oai_resumption - tabla de consultas de oai  (tabla no utilizada en este momento)
+ * id - número consecutivo autoincremental
+ * params - parámetro de consulta
+ * expires - fecha de caducidad 
 
 En la tabla record se registran las estadísticas de impacto por país, por red y por tipo de material para cada enlace a los repositorios realizado en la interfaz web de LA-Referencia.  Esto permite generar el mapa topográfico estadístico y las gráficas de consulta. 
 
