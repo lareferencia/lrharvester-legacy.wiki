@@ -45,7 +45,7 @@ Documentación de las tablas
  * notes - comentario
  * saved - fecha de creación del recurso
 
-* record - tabla que almacena los enlaces a repositorios (tabla añadida al modelo original)
+* record - tabla que almacena los enlaces a repositorios (tabla añadida al proyecto)
  * id - numero secuencial autoincremental
  * ipaddress - dirección IP del usuario
  * pagina - página de dónde se realiza el enlace
@@ -57,14 +57,14 @@ Documentación de las tablas
  * títle - título del recurso
  * social - enlace a redes sociales
 
-* captcha_codes - tabla que utiliza la aplicación Securimage 
+* captcha_codes - tabla que utiliza la aplicación Securimage (tabla añadida al proyecto)
  * id - clave secuencial
  * namespace - default
  * code - código en minúsculas
  * code_display - código desplegado
  * created - fecha de creación
 
-* geoip - tabla de localización de ip 
+* geoip - tabla de localización de ip (tabla añadida al proyecto)
  * startip - ip inicial
  * endip - ip final
  * startipi - ip inicial numérico
@@ -72,13 +72,37 @@ Documentación de las tablas
  * ccode - código ISO de país
  * country - nombre de país (inglés)
 
-* geoip6 - tabla de localización de ip 
+* geoip6 - tabla de localización de ip (tabla añadida al proyecto)
  * startip - ipv6 inicial
  * endip - ipv6 final
  * startipi - ipv6 inicial numérico
  * endipi - ipv6 final numérico
  * ccode - código ISO de país
  * country - nombre de país (inglés)
+
+* paises - tabla de paises en español (tabla no utilizada en este momento)
+ * id - número consecutivo
+ * code - código ISO 2 caracteres
+ * code3 - código de 3 caracteres
+ * num - codigo numérico
+ * country - nombre de pais
+
+* user - tabla de registro de usuarios y administradores (tabla modificada)
+ * id - numero secuencial autoincremental
+ * username - identificador del usuario
+ * password - constraseña del usuario (en texto)
+ * firstname - nombre del usuario
+ * lastname - apellido del usuario
+ * email - correo electrónico
+ * cat_username - usuario del catálogo (no utilizado)
+ * cat_password - contraseña del catálogo (no utilizado)
+ * college - institución (no utilizado)
+ * major - carrera (no utilizado)
+ * home_library - biblioteca (no utilizado)
+ * created - fecha de creación
+ * laref_country - codigo ISO del país del usuario
+ * laref_institution - institución del administrador
+ * admin_country - país del administrador
 
 En la tabla record se registran las estadísticas de impacto por país, por red y por tipo de material para cada enlace a los repositorios realizado en la interfaz web de LA-Referencia.  Esto permite generar el mapa topográfico estadístico y las gráficas de consulta. 
 
