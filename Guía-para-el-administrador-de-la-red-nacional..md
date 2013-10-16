@@ -26,11 +26,17 @@ Al identificarse en el sitio como administrador, la página principal se mostrar
 Por cada registro es posible consultar el registro original y el regsitro transformado. 
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admin_05.png)
+
 También es posible descargar el listado completo de todos los registros inválidos para analizar el detalle del proceso.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admin_07.png)
+
 En el caso de reportes por metadatos recibidos y rechazados acumulados, es posible consultar el listado de los registros por metadato rechazado como se muestra en las siguientes imágenes:
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admin_06b.png)
+
 En el caso de metadato rechazado se puede consultar el listado de todos los registros por cada metadato:
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/admin_06c.png)
 
 ### Recuperación de contraseña ###
