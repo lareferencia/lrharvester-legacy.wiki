@@ -75,11 +75,11 @@ sudo chown www-data:www-data /var/www/vufind/interface/cache
 
 `http://<url>/securimage/example_form.php`
 
-* Opcionalmente podemos asignar al usuario de apache el control del folder
+* Si existe algún problema con el funcionamiento del captcha podemos asignar al usuario de apache el control del folder
 
-`sudo chown -R www-data:www-data /var/www/vufind/securimage`
+`sudo chown -R www-data:www-data /var/www/securimage`
 
-* También debe de revisarse que las opciones del archivo "/var/www/conf/config.ini" de las rutas de instalación se encuentren correctas de acuerdo a la instalación local:
+* Es muy importante verificar las rutas a los folders y servicios en archivo "/var/www/conf/config.ini" de que deben de estar de acuerdo a la instalación local:
 ```
 [Site]
 path            = /vufind
