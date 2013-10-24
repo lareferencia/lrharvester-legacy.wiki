@@ -126,22 +126,22 @@
     </tr>
     <tr>
       <td width="40%"><p><span lang=ES style='font-size:10.0pt;font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;
-  color:black'>getTitle.php</span></p></td>
-      <td width="32%">&nbsp;</td>
+  color:black'></span></p></td>
+      <td width="32%">getTitle.php</td>
       <td width="27%"><p><span lang=ES style='font-size:10.0pt;font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;
   color:black'>Recupera el título de un registro por oid</span></p></td>
     </tr>
     <tr>
       <td width="40%"><p><span lang=ES style='font-size:10.0pt;font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;
-  color:black'>getType.php</span></p></td>
-      <td width="32%">&nbsp;</td>
+  color:black'></span></p></td>
+      <td width="32%">getType.php</td>
       <td width="27%"><p><span lang=ES style='font-size:10.0pt;font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;
   color:black'>Recupera el tipo de un registro por oid</span></p></td>
     </tr>
     <tr>
       <td width="40%"><p><span lang=ES style='font-size:10.0pt;font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;
-  color:black'>record_outbound.php</span></p></td>
-      <td width="32%">&nbsp;</td>
+  color:black'></span></p></td>
+      <td width="32%">record_outbound.php</td>
       <td width="27%"><p><span lang=ES style='font-size:10.0pt;font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;
   color:black'>Registro de click con conexión a base de datos, utiliza,
           getTitle.php y getType.php, geolocaliza el IP del click.</span></p></td>
@@ -154,8 +154,8 @@
     </tr>
     <tr>
       <td width="40%"><p><span lang=ES style='font-size:10.0pt;font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;
-  color:black'>securimage.php</span></p></td>
-      <td width="32%">&nbsp;</td>
+  color:black'></span></p></td>
+      <td width="32%">securimage.php</td>
       <td width="27%"><p><span lang=ES style='font-size:10.0pt;font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;
   color:black'>Implementación de captcha, requerido para generar códigos,
           utilizado en el registro de usuario y administrador</span></p></td>
