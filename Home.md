@@ -14,6 +14,7 @@
 * [[Parametrización de los valores de transformación de metadatos|Mapeos]]
 
 ### Documentación para desarrolladores
+* [[Documento de Arquitectura del desarrollo]]
 * [[Listado y descripción webservices expuestos por el Back-end|Listado-de-webservices-expuestos-por-la-plataforma-del-backend]]
 * [[Modelo de datos plataforma back-end]]
 * [[Modelo de clases OAI Data Provider]]
