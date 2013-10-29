@@ -1,7 +1,7 @@
 ![](https://raw.github.com/lareferencia/main/master/backend/diagramas/arquitectura/vista logica.png)
 
 
-Descripción de los módulos
+### Descripción de los módulos
 
 **Harvesting Manager Scheduler**
 Componente que controla y administra el lanzamiento progranado de los procesos de cosecha, transformación y validación sobre las redes nacionales. También sobre esta componente opera un pedido manual de cosecha libre, realizado a través de la componente del backend y las solicitudes de validación (sin considerar por ello cosecha indexada en el portal web público).
