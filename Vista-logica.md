@@ -1,0 +1,1 @@
+![](https://raw.github.com/lareferencia/main/master/backend/diagramas/arquitectura/vista logica.png)
