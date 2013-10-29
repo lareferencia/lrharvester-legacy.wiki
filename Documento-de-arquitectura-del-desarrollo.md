@@ -2,3 +2,4 @@
 * [[Vista Logica]]
 * [[Vista de procesos]]
 * [[Vista de desarrollo]]
+* [[Diagrama de clases - Módulo backend]]
