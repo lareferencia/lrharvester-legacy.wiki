@@ -3,7 +3,8 @@
 En esta vista, se presentarán 4 (cuatro) esquemas para facilitar la comprensión e incorporación a las tareas de desarrollo para la solución agregador de LA Referencia.
 
 * Diagrama de módulos del software detallados
-* Diagrama de clases preliminar para el módulo de back-end.
+* [Diagrama de clases para el módulo de back-end.|Diagrama-de-clases---módulo-backend]
+* [Diagrama de clases para el módulo de OAI Data Provider.|Diagrama-de-clases---módulo-backend]
 * Diagrama de módulos pre-existente en la herramienta de portal de acceso público (vuFind)
 * Diagrama entidad-relación preliminar para la solución agregador completa.
 
