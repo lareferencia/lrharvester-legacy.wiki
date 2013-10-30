@@ -13,4 +13,3 @@ En relación al módulo web público, se incluye en esta vista, parte de la docu
 
 Cabe destacar que la versión estable y recomendada por el consultor / desarrollador del portal web público del producto VuFind, es la 1.4 (Agosto 2012). 
 
-![](https://raw.github.com/lareferencia/main/master/backend/diagramas/arquitectura/desarrollo.png)
