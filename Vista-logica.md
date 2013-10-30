@@ -28,4 +28,4 @@ Componente encargado de los servicios de almacenamiento de los registros cosecha
 Componente encargada de implementar los verbos OAI-PMH bajo el rol de DataProvider. Provisión de los sets, Identifier, etc. Provisión del set DRIVER
 
 **Webservices interface**
-Interface de comunicación entre las plataformas de backend y front-end. Detalle de los servicios implementados [[Aqui]]
+Interface de comunicación entre las plataformas de backend y front-end. Detalle de los servicios implementados [[Aqui|Listado-de-webservices-expuestos-por-la-plataforma-del-backend]]
