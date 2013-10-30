@@ -1,8 +1,8 @@
 ### Descripción y desarrollo de la vista
 
-En esta vista, se presentarán 4 (cuatro) esquemas para facilitar la comprensión e incorporación a las tareas de desarrollo para la solución agregador de LA Referencia.
+En esta vista, se presentarán los siguientes diagramas para facilitar la comprensión e incorporación a las tareas de desarrollo para la solución agregador de LA Referencia.
 
-* Diagrama de módulos del software detallados
+* [[Diagrama de módulos del software detallados|Diagrama-modulos-principales]]
 * [[Diagrama de clases para el módulo de back-end.|Diagrama-de-clases---módulo-backend]]
 * [[Diagrama de clases para el módulo de OAI Data Provider.|Diagrama-de-clases-oai-data-provider]]
 * [[Diagrama de clases y modificaciones módulo front-end|Modelo-de-clases-del-front-end]]
