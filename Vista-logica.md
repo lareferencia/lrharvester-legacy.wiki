@@ -2,6 +2,11 @@
 
 En esta vista se refleja el  modelo conceptual de la solución agregador para LA Referencia.
 
+Como se puede apreciar en la vista lógica, se implementará y adaptarán aplicaciones y componentes pre-existentes. Esta nueva aplicación expondrá una interfaz de acceso público, la cual permitirá realizar las consultas sobre los metadatos cosechados de las redes nacionales de repositorios. Dicha interfaz web pública brindará el conjunto de servicios (básicos y de valor agregado) que son detallados en el informe de requerimientos. 
+
+La aplicación a desarrollar implementará los casos de uso del usuario web público, identificado o sin identificar (el diagrama completo se halla en el Informe de Requerimientos).
+
+
 ![](https://raw.github.com/lareferencia/main/master/backend/diagramas/arquitectura/vista logica.png)
 
 
