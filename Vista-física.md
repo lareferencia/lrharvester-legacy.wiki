@@ -12,7 +12,7 @@ En el diagrama anterior, se presenta una vista de los paquetes principales de la
 
 ### Diagrama de despliegue
 
-![](https://raw.github.com/lareferencia/main/master/backend/diagramas/arquitectura/despliegue.png)
+![](https://raw.github.com/lareferencia/main/master/backend/diagramas/arquitectura/despliegue_2.png)
 
 Resulta frecuente en las áreas de IT, que existan servidores especializados: Un servidor de aplicaciones, un servidor de bases de datos y otros servidores para funciones generales. 
 
