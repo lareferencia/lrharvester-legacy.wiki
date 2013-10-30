@@ -2,6 +2,5 @@
 * [[Vista Logica]]
 * [[Vista de procesos]]
 * [[Vista de desarrollo]]
-* [[Diagrama de clases - Módulo backend]]
 * [[Diagrama de despliegue]]
 * [[Diagrama de actividades proceso de cosecha]]
