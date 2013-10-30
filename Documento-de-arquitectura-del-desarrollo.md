@@ -1,4 +1,4 @@
-* [[Descripción general de la solución propuesta]]
+* [[Introducción a la solución desarrollada]]
 * [[Vista Logica]]
 * [[Vista de procesos]]
 * [[Vista de desarrollo]]
