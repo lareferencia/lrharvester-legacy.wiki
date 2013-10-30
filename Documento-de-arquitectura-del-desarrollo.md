@@ -1,4 +1,4 @@
-* [[Introducción a la solución desarrollada|Introduccion a la solucion desarrollada]]
+* [[Introducción a la solución desarrollada]]
 * [[Vista Logica]]
 * [[Vista de procesos]]
 * [[Vista de desarrollo]]
