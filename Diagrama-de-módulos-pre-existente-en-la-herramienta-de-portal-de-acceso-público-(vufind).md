@@ -1,0 +1,1 @@
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_diagrama.png)
