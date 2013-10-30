@@ -16,7 +16,3 @@
 ### Documentación para desarrolladores
 * [[Documento de Arquitectura del desarrollo]]
 * [[Listado y descripción webservices expuestos por el Back-end|Listado-de-webservices-expuestos-por-la-plataforma-del-backend]]
-* [[Modelo de datos plataforma back-end]]
-* [[Diagrama de clases OAI Data Provider]]
-* [[Modelo de datos plataforma front-end|Modelo-de-datos-Front-end]]
-* 
