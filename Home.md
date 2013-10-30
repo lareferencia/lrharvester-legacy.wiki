@@ -2,7 +2,7 @@
 
 ### Manuales
 * [[Manual de usuario de la interfaz web pública|Manual-de-usuario-de-la-interfaz-web-pública]]
-* [[Manual del usuario administrador de redes nacionales|Guía-para-el-administrador-de-la-red-nacional.]]
+* [[Manual del usuario administrador de redes nacionales|Manual-del-usuario-administrador-de-la-red-nacional.]]
 * [[Manual de administración de la plataforma del back-end|Manual-de-administración-de-la-plataforma-backend]]
 
 ### Documentación de instalación y administración de las soluciones
