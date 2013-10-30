@@ -3,5 +3,4 @@
 * [[Vista de procesos]]
 * [[Vista de desarrollo]]
 * [[Vista física]]
-* [[Diagrama de despliegue]]
 * [[Diagrama de actividades proceso de cosecha]]
