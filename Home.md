@@ -19,4 +19,4 @@
 * [[Modelo de datos plataforma back-end]]
 * [[Diagrama de clases OAI Data Provider]]
 * [[Modelo de datos plataforma front-end|Modelo-de-datos-Front-end]]
-* [[Modelo de clases del front-end|Modelo-de-clases-del-front-end]]
+* 
