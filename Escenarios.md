@@ -6,4 +6,4 @@ En primer lugar, se ha representado el escenario de la búsqueda desde el portal
 
 En segundo lugar, se usará un diagrama de actividades, el cual se ha considerado como mas apropiado para dejar reflejado como es que los procesos de cosecha, validación y transformación van a funcionar, y como conectan los componentes entre sí para obtener el resultado deseado.
 
-![](https://github.com/lareferencia/main/blob/master/backend/diagramas/arquitectura/escenario_1.png)
+![](https://raw.github.com/lareferencia/main/master/backend/diagramas/arquitectura/escenario_1.png)
