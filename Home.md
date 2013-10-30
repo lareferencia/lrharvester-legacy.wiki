@@ -7,7 +7,6 @@
 * [[Instalación del front-end (vuFind modificado)|Instrucciones-para-la-instalación-y-puesta-en-funcionamiento-de-la-plataforma-del-front-end]] 
 * [[Optimización de la configuración de mysql para modelo de datos back-end]]
 * [[Archivos de configuración del front-end|Archivos-de-configuración-Front-end]]
-* [[Parametrización de los valores de transformación de metadatos|Mapeos]]
 
 
 ### Manuales
@@ -19,3 +18,4 @@
 ### Documentación para desarrolladores
 * [[Documento de Arquitectura del desarrollo]]
 * [[Listado y descripción webservices expuestos por el Back-end|Listado-de-webservices-expuestos-por-la-plataforma-del-backend]]
+* [[Parametrización de los valores de transformación de metadatos|Mapeos]]
