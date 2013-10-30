@@ -16,4 +16,4 @@ En la figura anterior puede apreciarse el proceso de cosecha a través de un esq
 
 ![](https://raw.github.com/lareferencia/main/master/backend/diagramas/arquitectura/secuencia_2.png)
 
-Como puede observarse, de cada uno de estos eventos se almacena la información de bitácora, la cual permitirá luego informar a las redes nacionales, tanto la distribución de los metadatos pre-transformación, como los validados post-transformación, como es presentado en el Manual de Administración de las redes nacionales que puede consultarse [[aquí|Guía-para-el-administrador-de-la-red-nacional]].
+Como puede observarse, de cada uno de estos eventos se almacena la información de bitácora, la cual permitirá luego informar a las redes nacionales, tanto la distribución de los metadatos pre-transformación, como los validados post-transformación, como es presentado en el Manual de Administración de las redes nacionales que puede consultarse [[aquí|Manual-del-usuario-administrador-de-la-red-nacional.]].
