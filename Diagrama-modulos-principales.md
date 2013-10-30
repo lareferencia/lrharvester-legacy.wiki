@@ -1,6 +1,6 @@
 ### En la presente vista se presentará el detalle de los módulos de los que consta la solución
 
-![](https://raw.github.com/lareferencia/main/master/backend/diagramas/arquitectura/despliegue.png)
+![](https://raw.github.com/lareferencia/main/master/backend/diagramas/arquitectura/modulos.png)
 
 
 **Harvesting Manager Scheduler**
