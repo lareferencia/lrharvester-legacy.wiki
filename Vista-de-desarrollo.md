@@ -6,7 +6,7 @@ En esta vista, se presentarán los siguientes diagramas para facilitar la compre
 * [[Diagrama de clases para el módulo de back-end.|Diagrama-de-clases---módulo-backend]]
 * [[Diagrama de clases para el módulo de OAI Data Provider.|Diagrama-de-clases-oai-data-provider]]
 * [[Diagrama de clases y modificaciones módulo front-end|Modelo-de-clases-del-front-end]]
-* Diagrama de módulos pre-existente en la herramienta de portal de acceso público (vuFind)
+* [[Diagrama de módulos pre-existente en la herramienta de portal de acceso público (vuFind)]]
 * [[Diagrama entidad-relación módulo back-end.|Modelo-de-datos-plataforma-back-end]]
 * [[Diagrama entidad-relación módulo front-end|Modelo-de-datos-front-end]]
 
