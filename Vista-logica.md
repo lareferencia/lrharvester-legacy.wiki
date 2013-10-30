@@ -1,3 +1,7 @@
+### Descripción de la vista
+
+En esta vista se refleja el  modelo conceptual de la solución agregador para LA Referencia.
+
 ![](https://raw.github.com/lareferencia/main/master/backend/diagramas/arquitectura/vista logica.png)
 
 
