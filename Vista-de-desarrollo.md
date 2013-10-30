@@ -4,7 +4,7 @@ En esta vista, se presentarán 4 (cuatro) esquemas para facilitar la comprensió
 
 * Diagrama de módulos del software detallados
 * [[Diagrama de clases para el módulo de back-end.|Diagrama-de-clases---módulo-backend]]
-* [[Diagrama de clases para el módulo de OAI Data Provider.|Diagrama-de-clases---módulo-backend]]
+* [[Diagrama de clases para el módulo de OAI Data Provider.|Diagrama-de-clases-oai-data-provider]]
 * Diagrama de módulos pre-existente en la herramienta de portal de acceso público (vuFind)
 * Diagrama entidad-relación preliminar para la solución agregador completa.
 
