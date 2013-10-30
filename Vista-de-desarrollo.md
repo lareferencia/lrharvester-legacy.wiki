@@ -6,7 +6,8 @@ En esta vista, se presentarán 4 (cuatro) esquemas para facilitar la comprensió
 * [[Diagrama de clases para el módulo de back-end.|Diagrama-de-clases---módulo-backend]]
 * [[Diagrama de clases para el módulo de OAI Data Provider.|Diagrama-de-clases-oai-data-provider]]
 * Diagrama de módulos pre-existente en la herramienta de portal de acceso público (vuFind)
-* Diagrama entidad-relación preliminar para la solución agregador completa.
+* Diagrama entidad-relación módulo back-end.
+* Diagrama entidad-relación módulo front-end
 
 En relación al módulo web público, se incluye en esta vista, parte de la documentación pre-existente de la herramienta [vuFind](http://vufind.org), la cual, de acuerdo al documento de evaluación de plataformas, será la componente a resultar usada y customizada para cubrir las funcionalidades de dicho módulo.
 
