@@ -1,4 +1,10 @@
- <table border=1 cellspacing=0 cellpadding=0 width="90%">
+Para modelar la arquitectura de información  considerada en el proyecto se implementó el módulo de Laref (vufind/services/Laref)  y se generó una en la plantilla principal (vufind/web/interface/themes/lareferencia/Laref) se incorporó en la plantilla principal  el menú de todos los servicios implementados.
+
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_diagrama1.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_diagrama2.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_diagrama3.png)
+ 
+<table border=1 cellspacing=0 cellpadding=0 width="90%">
     <tr>
       <td width="40%"><p align=center style='text-align:center'><b><span
   lang=EN-US style='font-size:10.0pt;font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;
