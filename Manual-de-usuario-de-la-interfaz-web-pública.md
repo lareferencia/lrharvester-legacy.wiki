@@ -10,6 +10,9 @@ Como se puede apreciar en la figura anterior, se presenta igualmente la distribu
 Haciendo uso de la opción Mapa de la red, se podrá ver un mapa de relieve, el cual presentará en un color verde (variando en nivel de intensidad) los aportes en número de registros de cada una de las redes nacionales, tanto como al hacer scroll en la misma pantalla, la última fecha de actualización de cada red nacional y el número específico de registros aportados a la red.
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_02.png)
+
+La opción de listado de Instituciones cosechadas muestra aquellas instituciones señaladas con "instname" en el dc:source por país.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_03.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_04.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_05.png)
