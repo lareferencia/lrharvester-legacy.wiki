@@ -14,9 +14,21 @@ Haciendo uso de la opción Mapa de la red, se podrá ver un mapa de relieve, el 
 La opción de listado de Instituciones cosechadas muestra aquellas instituciones señaladas con "instname" en el dc:source por país.
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_03.png)
+
+Las estadísticas de cosechas muestran la recolección por repositorio nacional por fecha y registros incorporados. La gráfica muestra la evolución por tiempo y por país. 
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_04.png)
+
+Es posible consultar el detalle por pais de las estadísticas.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_05.png)
+
+El caso de seleccionar Distribución de Material como en la portada se puede ver la composición de los documentos para todas las redes y para cada red nacional.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_06.png)
+
+La distribución de material por fecha muestra la frecuencia por año del material recolectado.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_07.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_08.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_09.png)
