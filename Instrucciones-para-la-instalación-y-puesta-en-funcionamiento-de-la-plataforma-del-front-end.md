@@ -104,7 +104,7 @@ terminos_detalle= 1
 ; LA-Referencia código de autorización para el registro de administrador
 [Admin]
 enabled         = true
-code 		= adminl4r3f
+code 		= XXXXXXXX
 
 ; LA-Referencia localhost lareferencia
 [LocalHost]
