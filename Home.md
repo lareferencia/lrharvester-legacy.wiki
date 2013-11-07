@@ -17,5 +17,6 @@
 
 ### Documentación para desarrolladores
 * [[Documento de Arquitectura del desarrollo]]
+* [[Listado de archivos modificados del front-end|Listado-de archivos-modificados-del-front-end]]
 * [[Listado y descripción webservices expuestos por el Back-end|Listado-de-webservices-expuestos-por-la-plataforma-del-backend]]
 * [[Parametrización de los valores de transformación de metadatos|Mapeos]]
