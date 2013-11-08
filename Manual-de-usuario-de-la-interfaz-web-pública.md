@@ -44,7 +44,25 @@ A continuación una relación de todos los servicios disponibles en el sitio de 
      * Perú
      * Venezuela
  * Ranking de búsquedas
-
+* Explorar
+ * Explorar el Catálogo
+* Búsqueda
+  * Búsqueda Avanzada
+  * Historia de Búsquedda
+  * Consejos de Búsqueda
+* Usuario
+  * Identificarse
+  * Registro como Usuario
+  * Registro como Administrador
+* Usuario (registrado)
+  * Su Cuenta
+      * Sus Favoritos
+      * Sus Búsquedas
+      * Sus Comentarios
+  * Salir
+* Administrador (registrado)
+  * Registro Avanzado de Cosechas
+  * Impacto por País del recolector
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_menu_01.PNG)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_menu02.PNG)
