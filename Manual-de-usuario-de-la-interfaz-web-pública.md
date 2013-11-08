@@ -111,16 +111,47 @@ En el listado de Impacto por país visitante, se podrán visualizar los consumos
 
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_09.png)
+
+En el listado de Impacto por país recolector, se pueden ver las consultas por pais del servidor de metadatos del proyecto.
+
  
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_10.png)
+
+En el listado de Impacto por país por tipo de Material se puede ver los materiales consumidos por país.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_11.png)
+
+En el listado de Impacto de Artículos por país se puede ver los artículos consumidos por país.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_12.png)
+
+En el listado de Impacto de Reportes por país se puede ver los reportes consumidos por país.
+
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_13.png)
+
+En el listado de Impacto de Tesis de Doctorado por país se puede ver las tesis consumidas por país.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_14.png)
+
+En el listado de Impacto de por tipo de material por País.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_15.png)
+
+Este es el gráfico y el listado de los tipos de materiales consultados para el pais.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_16.png)
+
+Estadísticas de consultas y búsquedas frecuentes del sitio de LA Referencia.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_17.png)
+
+La consulta del catálogo permite consultar los autores, materia y tipo de licencia por pais o de forma alfabética.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_18.png)
+
+La búsqueda avanzada permite realizar múltiples consultas y limitar la búsqueda por país, idioma y tipo de documento además del filtro por año de publicación.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_19.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_20.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_21.png)
