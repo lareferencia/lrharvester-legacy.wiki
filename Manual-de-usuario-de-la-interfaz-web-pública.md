@@ -4,42 +4,35 @@
 Al ingresar al portal se presentará una pantalla la cual permite la formulación de la búsqueda en forma inmediata o a través de las opciones, se puede acceder a las funcionalidades de exploración del material. Haciendo click en la imágen de la región y el botón de acceso al sitio se podrá acceder al sitio institucional de LA Referencia, donde se presenta mas información acerca del proyecto.
 
 Como se puede apreciar en la figura anterior, se presenta igualmente la distribución de los diferentes tipos de materiales que LA Referencia administra, colectados de cada una de las redes nacionales.
-
-![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_01.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_menu_01.PNG)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_menu_02.PNG)
 
 Haciendo uso de la opción Mapa de la red, se podrá ver un mapa de relieve, el cual presentará en un color verde (variando en nivel de intensidad) los aportes en número de registros de cada una de las redes nacionales, tanto como al hacer scroll en la misma pantalla, la última fecha de actualización de cada red nacional y el número específico de registros aportados a la red.
-
-![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_02.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_01.png)
 
 La opción de listado de Instituciones cosechadas muestra aquellas instituciones señaladas con "instname" en el dc:source por país.
-
-![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_03.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_02.png)
 
 Las estadísticas de cosechas muestran la recolección para cada red nacional por fecha y el número de registros incorporados. La gráfica muestra la evolución por tiempo y por país. 
-
-![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_04.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_03.png)
 
 Es posible también consultar el detalle por pais de las estadísticas.
-
-![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_05.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_04.png)
 
 El caso de seleccionar Distribución de Material como en la imágen, se puede ver la distibución de los tipos de documentos para cada una de las redes colectadas.
-
-![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_06.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_05.png)
 
 La distribución de material por fecha muestra la frecuencia por año del material recolectado.
-
-![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_07.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_06.png)
 
 En la opción Distribución de Licencias por país, se presentará la distribución de uso del metadato dc:rights, se diferenciará en cada barra los 5 valores de metadatos mas usados en las cosechas para cada red y descendiendo en la pantalla, se presentará el listado completo de cada red nacional.
-
-![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_08.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_07.png)
 
 En la opción Nube de Términos puede encontrarse una distribución gráfica del metadato dc:subject, los términos mas frecuentes apareceran con un tamaño mayor, acompañando la cifra con su frecuencia entre paréntesis.
-
-![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_09.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_08.png)
 
 En el listado de Impacto por país visitante, se podrán visualizar los consumos de los objetos digitales (no visitas, sino accesos específicos a los links) que los usuarios finales del portal web público realizan.
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_09.png)
  
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_10.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_11.png)
