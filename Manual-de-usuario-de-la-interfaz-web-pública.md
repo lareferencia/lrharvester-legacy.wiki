@@ -4,6 +4,48 @@
 Al ingresar al portal se presentará una pantalla la cual permite la formulación de la búsqueda en forma inmediata o a través de las opciones, se puede acceder a las funcionalidades de exploración del material. Haciendo click en la imágen de la región y el botón de acceso al sitio se podrá acceder al sitio institucional de LA Referencia, donde se presenta mas información acerca del proyecto.
 
 Como se puede apreciar en la figura anterior, se presenta igualmente la distribución de los diferentes tipos de materiales que LA Referencia administra, colectados de cada una de las redes nacionales.
+
+A continuación una relación de todos los servicios disponibles en el sitio de LA Referencia:
+* Paises
+ * Mapa de la Red
+ * Listado de instituciones Cosechadas
+ * Estadística de Cosechas
+  * Argentina
+  * Brasil
+  * Chile
+  * Colombia
+  * Ecuador
+  * El Salvador
+  * México
+  * Perú
+  * Venezuela
+* Material
+ * Distribución del material
+ * Distribución del material cosechado por década
+ * Distribución de licencias por País
+ * Nube de Términos
+* Impacto
+ * Mapa de accesos 
+  * País del visitante
+  * País del recolector
+ * Por País Visitante
+  * Mapa por Artículo
+  * Mapa por Reporte
+  * Mapa por Tesis de Doctorado
+  * Mapa por Tesis de Maestría
+ * Por Tipo de Material
+  * Argentina
+  * Brasil
+  * Chile
+  * Colombia
+  * Ecuador
+  * El Salvador
+  * México
+  * Perú
+  * Venezuela
+ * Ranking de búsquedas
+
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_menu_01.PNG)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_menu02.PNG)
 
