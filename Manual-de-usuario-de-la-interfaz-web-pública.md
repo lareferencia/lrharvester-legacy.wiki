@@ -57,4 +57,8 @@ En el listado de Impacto por país visitante, se podrán visualizar los consumos
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_23.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_24.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_25.png)
-
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_26.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_27.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_28.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_29.png)
+![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_30.png)
