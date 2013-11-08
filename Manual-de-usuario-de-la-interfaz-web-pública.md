@@ -134,30 +134,48 @@ En el listado de Impacto de Tesis de Doctorado por país se puede ver las tesis 
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_14.png)
 
-En el listado de Impacto de por tipo de material por País.
+En el listado de Impacto de Tesis de Maestría por país se puede ver las tesis consumidas por país.
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_15.png)
 
-Este es el gráfico y el listado de los tipos de materiales consultados para el pais.
+En el listado de Impacto de por tipo de material por País.
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_16.png)
 
-Estadísticas de consultas y búsquedas frecuentes del sitio de LA Referencia.
+Este es el gráfico y el listado de los tipos de materiales consultados para el pais.
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_17.png)
 
-La consulta del catálogo permite consultar los autores, materia y tipo de licencia por pais o de forma alfabética.
+Estadísticas de consultas y búsquedas frecuentes del sitio de LA Referencia.
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_18.png)
 
-La búsqueda avanzada permite realizar múltiples consultas y limitar la búsqueda por país, idioma y tipo de documento además del filtro por año de publicación.
+La consulta del catálogo permite consultar los autores, materia y tipo de licencia por pais o de forma alfabética.
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_19.png)
+
+La búsqueda avanzada permite realizar múltiples consultas y limitar la búsqueda por país, idioma y tipo de documento además del filtro por año de publicación.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_20.png)
+
+El usuario una vez registrado puede identificarse con el nombre de usuario y contraseña registrada para poder hacer uso de los diferentes servicios.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_21.png)
+
+El registro de usuario requiere el ingreso del nombre, apellido, la cuenta de correo, nombre de usuario, la institución a la que pertenece, el pais y la contraseña además de proporcionar el código CAPTCHA. Al registrarse se recibirá un correo electrónico con la información proporcionada.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_22.png)
+
+El registro como administrador de red nacional requiere además el código de autorización proporcionado por el coordinador del sitio de LA Referencia. Una vez registrado como administrador tendrá acceso a las consultas por pais.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_23.png)
+
+En caso de olvidar la contraseña se puede solicitar el envío de esta contraseña al correo registrado.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_24.png)
+
+La opción de Acerca de muestra la información del proyecto realizado.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_25.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_26.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_27.png)
