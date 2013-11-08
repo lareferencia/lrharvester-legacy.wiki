@@ -26,23 +26,23 @@ A continuación una relación de todos los servicios disponibles en el sitio de 
  * Nube de Términos
 * Impacto
  * Mapa de accesos 
-  * País del visitante
-  * País del recolector
+    * País del visitante
+    * País del recolector
  * Por País Visitante
-  * Mapa por Artículo
-  * Mapa por Reporte
-  * Mapa por Tesis de Doctorado
-  * Mapa por Tesis de Maestría
+    * Mapa por Artículo
+    * Mapa por Reporte
+    * Mapa por Tesis de Doctorado
+    * Mapa por Tesis de Maestría
  * Por Tipo de Material
-   * Argentina
-   * Brasil
-   * Chile
-   * Colombia
-   * Ecuador
-   * El Salvador
-   * México
-   * Perú
-   * Venezuela
+     * Argentina
+     * Brasil
+     * Chile
+     * Colombia
+     * Ecuador
+     * El Salvador
+     * México
+     * Perú
+     * Venezuela
  * Ranking de búsquedas
 
 
