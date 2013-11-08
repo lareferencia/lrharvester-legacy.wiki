@@ -11,14 +11,14 @@ A continuación una relación de todos los servicios disponibles en el sitio de 
  * Listado de instituciones Cosechadas
  * Estadística de Cosechas
    * Argentina
-   *  Brasil
-   *  Chile
-   *  Colombia
-   *  Ecuador
-   *  El Salvador
-   *  México
-   *  Perú
-   *  Venezuela
+   * Brasil
+   * Chile
+   * Colombia
+   * Ecuador
+   * El Salvador
+   * México
+   * Perú
+   * Venezuela
 * Material
  * Distribución del material
  * Distribución del material cosechado por década
@@ -34,15 +34,15 @@ A continuación una relación de todos los servicios disponibles en el sitio de 
   * Mapa por Tesis de Doctorado
   * Mapa por Tesis de Maestría
  * Por Tipo de Material
-  * Argentina
-  * Brasil
-  * Chile
-  * Colombia
-  * Ecuador
-  * El Salvador
-  * México
-  * Perú
-  * Venezuela
+   * Argentina
+   * Brasil
+   * Chile
+   * Colombia
+   * Ecuador
+   * El Salvador
+   * México
+   * Perú
+   * Venezuela
  * Ranking de búsquedas
 
 
