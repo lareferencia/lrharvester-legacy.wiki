@@ -174,9 +174,12 @@ En caso de olvidar la contraseña se puede solicitar el envío de esta contrase�
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_24.png)
 
-La opción de Acerca de muestra la información del proyecto realizado.
+La opción de "Acerca de" muestra la información del proyecto realizado.
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_25.png)
+
+La consulta al sito muestra un listado con los registros resultado de la búsqueda, estos se muestran por relevancia y pueden ser ordenados por fecha ascendente y descendente y por orden alfabético de autor o título.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_26.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_27.png)
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_28.png)
