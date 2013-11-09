@@ -181,7 +181,18 @@ La opción de "Acerca de" muestra la información del proyecto realizado.
 La consulta al sito muestra un listado con los registros resultado de la búsqueda, estos se muestran por relevancia y pueden ser ordenados por fecha ascendente y descendente y por orden alfabético de autor o título.
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_26.png)
+
+La información por registro permite consultar el detalle de su información, así como elementos similares al consultado.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_27.png)
+
+Para los usuarios registrados es posible crear colecciones, registrar favoritos, búsquedas y comentarios sobre los registros. En las colecciones se pueden exportar las citas a los elementos seleccionados.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_28.png)
+
+Registro de búsquedas realizadas e indicadores de nuevas actualizaciones a las búsquedas.
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_29.png)
+
+Comentarios realizados a los registros en LA Referencia.
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_usuario_30.png)
