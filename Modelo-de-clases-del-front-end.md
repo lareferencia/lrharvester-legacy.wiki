@@ -1,5 +1,146 @@
-Para modelar la arquitectura de información considerada en el proyecto se implementó un módulo de VuFind denominado Laref (en la ruta vufind/services/Laref) y se generó su correspondiente tema "Laref" derivada de la plantilla "blueprint" default de VuFind (en la ruta vufind/web/interface/themes/lareferencia/Laref). A cada clase generada se requiere implementar su propia interfaz. El diagrama se clases es el siguiente:
+Para modelar la arquitectura de información considerada en el proyecto se implementó un módulo de VuFind denominado Laref (en la ruta vufind/services/Laref). Este módulo de servicios, será en el que cada clase hereda de la clase Action e implementa la el comportamiento (controller) del proceso. A cada clase generada se requiere implementar su propia interfaz. El diagrama se clases es el siguiente: 
+
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_clases.png)
+
+Cada clase desarrollada interactúa con las fuentes de almacenamiento, como es el caso de MySQL o Apache SolR para la generación de los datos que luego son enviados a las vistas. 
+
+Como ejemplo, dado este código
+
+```
+
+class ImpactoRec extends Action
+{
+    /**
+     * Process parameters and display the page.
+     *
+     * @return void
+     * @access public
+     */
+    public function launch()
+    {
+        global $configArray;
+        global $interface;
+		global $output; 
+		 $vurl=$configArray['Site']['url'];
+		 $vbiblio=$configArray['Index']['url'];
+		 $vstats=$configArray['Statistics']['solr'];
+	
+		$output10="";
+		$output11="";
+		$banks = array();
+
+	global $ccode;$ccode="";
+	
+			$url=$configArray['WebServices']['ws']."/public/listProviderStats";
+		$json = file_get_contents($url);
+		$data = json_decode($json, TRUE);
+		
+	$output8="";
+		// Make a MySQL Connection
+		$ConnectionString=$configArray['Database']['database'];	
+		$connection=array();
+		$connection=parse_url($ConnectionString);
+		
+		mysql_connect($connection['host'], $connection['user'], $connection['pass']) or die(mysql_error());
+		mysql_select_db(str_replace("/","",$connection['path'])) or die(mysql_error());
+		
+		$output10.= "<table border='1'>";
+		$output10.=  "<tr> <th>Pais</th> <th>Cuenta</th></tr>";
+//		foreach($data as $red){
+			foreach($data as $key => $value){
+			//  echo print_r($value)."-";
+			  if ($key==="content")
+			  {
+
+			  	   foreach($value as $snap){
+				   foreach($snap as $key2 => $value2){
+					 { 
+					
+					 // echo print_r($value2)."******";
+					  if ($key2==="ipAddress")
+					{	
+
+						
+						
+							// Get all the data from the "example" table
+							$result = mysql_query("SELECT ccode FROM geoip WHERE INET_ATON('".$value2."') BETWEEN startipi AND endipi LIMIT 1") 
+							or die(mysql_error()); 
+							while($row = mysql_fetch_array( $result )) {
+							$ccode= $row['ccode'];
+							}
+						
+					  	$output10.=  "<tr><td>$ccode</td>";
+						//$output10.= "<td>".$value2."</td>";
+						$valtem=$value2;
+					 }
+					  else if ($key2==="requestCount")
+					  {
+					  $banks[] = array('name'=>$ccode,'amount'=>$value2);
+					  //echo $ccode."-".$value2;
+					   $output10.= "<td>".number_format((int)$value2)."</td></tr>";
+					 }
+
+					  }
+
+				    }
+			        }
+			  
+			  
+			  
+				}
+			}
+//		}
+		 $output10 .= '</table>';
+
+		 // for search if a bank has been added into $amount, returns the key (index)
+function bank_exists($bankname, $array) {
+    $result = -1;
+    for($i=0; $i<sizeof($array); $i++) {
+        if ($array[$i]['name'] == $bankname) {
+            $result = $i;
+            break;
+        }
+    }
+    return $result;
+}	
+		 
+	// begin the iteration for grouping bank name and calculate the amount
+$amount = array();
+foreach($banks as $bank) {
+    $index = bank_exists($bank['name'], $amount);
+    if ($index < 0) {
+        $amount[] = $bank;
+    }
+    else {
+        $amount[$index]['amount'] +=  (int)$bank['amount'];
+    }
+}
+//print_r($amount); //display 	 
+//['Country', 'Consultas'],['AR',2],['AR',2]
+$output11.="['Country', 'Consultas']";
+foreach($amount as $a) {
+$output11.=",['".$a['name']."',".$a['amount']."]";
+}
+//echo $output11;		  
+
+		$interface->assign('output10',$output10);
+		$interface->assign('output11',$output11);
+        $interface->setTemplate('impactorec.tpl');
+        $interface->setPageTitle('Impacto Por Pais Recolector');
+        $interface->display('layout.tpl');
+    }
+}
+
+?>
+
+```
+Se puede observar que la clase desarrollada extiende la clase Action, implementa el método launch, obtiene del archivo de configuración la URL específica en la que atiende el webservice de consulta de los servicios de estadísticas del cosechador, luego accede a la base de datos mySQL en donde se almacena la tabla xxxx, que contiene los códigos ISO de los países, para poder identificar y graficar de que país se realizó cosecha...
+
+Finalmente se indica que se usará la plantilla impactorec.tpl y se presentará en la disposición indicada por el template layout.tpl
+
+
+Cada  vista fué generada a partir del tema "Laref" derivada de la plantilla "blueprint" default de VuFind (en la ruta vufind/web/interface/themes/lareferencia/Laref). 
+
 
 Las clases generadas e incorporadas al código de VuFind son las siguientes:
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_diagrama1.png)
@@ -293,5 +434,4 @@ Esta es la relación detallada de los archivos del módulo desarrollado y del te
   color:black'>Nube de términos</span></p></td>
     </tr>
   </table>
-
 
