@@ -2,11 +2,11 @@ Para modelar la arquitectura de información considerada en el proyecto se imple
 
 ![](https://raw.github.com/lareferencia/main/master/imgwiki/manual_frontend/lareferencia_clases.png)
 
-Cada clase desarrollada interactúa con las fuentes de almacenamiento, como es el caso de MySQL o Apache SolR para la generación de los datos que luego son enviados a las vistas. 
+Cada clase desarrollada interactúa con las fuentes de almacenamiento, como es el caso de los WebServices, MySQL o Apache SolR para la generación de los datos que luego son enviados a las vistas. 
 
 Como ejemplo, dado este código
 
-Conexión con JSON
+Conexión a WebServices con JSON
 ```
 $url="http://lareferencia.shell.la:8090/public/lastGoodKnowSnapshotByCountryISO/CO";
 $json = file_get_contents($url);
@@ -17,7 +17,7 @@ foreach($data as $key => $value)
 $ni=$value;
 }
 ```
-Conexión con Solr usando simpleXML
+Conexión a Solr usando simpleXML
 ```
 $url= $vbiblio.'/biblio/select?facet=true&facet.field=countryfl=country&q=type'.urlencode(':[*TO*]').'&facet.limit=100&rows=0&facet.sort=index;
 	
