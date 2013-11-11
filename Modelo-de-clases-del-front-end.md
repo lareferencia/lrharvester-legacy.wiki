@@ -19,29 +19,26 @@ $ni=$value;
 ```
 Conexión con Solr usando simpleXML
 ```
-	$url= $vbiblio.'/biblio/select?facet=true
-&facet.field=countryfl=country&q=type'.urlencode(':[*TO*]').
-'&facet.limit=100&rows=0&facet.sort=index;
+$url= $vbiblio.'/biblio/select?facet=true&facet.field=countryfl=country&q=type'.urlencode(':[*TO*]').'&facet.limit=100&rows=0&facet.sort=index;
 	
-$xml = simpleXML_load_file($url,"SimpleXMLElement"
-,LIBXML_NOCDATA);
-	if($xml ===  FALSE)
+$xml = simpleXML_load_file($url,"SimpleXMLElement",LIBXML_NOCDATA);
+if($xml ===  FALSE)
 {
 	   // error
 }
 	else 
 { 
-	foreach ($xml->xpath("//lst[@name='country']/int") 
-as $country) 
+	foreach ($xml->xpath("//lst[@name='country']/int") as $country) 
 	{
-// proceso
-$pais=$country['name'];
-}
+           // proceso
+          $pais=$country['name'];
+         }
 }
 ```
 Conexión con MySQL
 ```
-	// Conexión a base de datos
+
+// Conexión a base de datos
 mysql_connect("localhost", "usuario", "contraseña") or die(mysql_error());
 mysql_select_db("vufind") or die(mysql_error());
 
@@ -53,6 +50,8 @@ $ccode= $row['ccode'];
 }
 
 ```
+
+Un ejemplo con todas estas conexiones es el requerido para generar el mapa de paises dónde se realizó una conexión al servicio de metadatos.
 
 ```
 
