@@ -6,6 +6,54 @@ Cada clase desarrollada interactúa con las fuentes de almacenamiento, como es e
 
 Como ejemplo, dado este código
 
+Conexión con JSON
+```
+$url="http://lareferencia.shell.la:8090/public/lastGoodKnowSnapshotByCountryISO/CO";
+$json = file_get_contents($url);
+$data = json_decode($json, TRUE);
+foreach($data as $key => $value)
+{
+// proceso
+$ni=$value;
+}
+```
+Conexión con Solr usando simpleXML
+```
+	$url= $vbiblio.'/biblio/select?facet=true
+&facet.field=countryfl=country&q=type'.urlencode(':[*TO*]').
+'&facet.limit=100&rows=0&facet.sort=index;
+	
+$xml = simpleXML_load_file($url,"SimpleXMLElement"
+,LIBXML_NOCDATA);
+	if($xml ===  FALSE)
+{
+	   // error
+}
+	else 
+{ 
+	foreach ($xml->xpath("//lst[@name='country']/int") 
+as $country) 
+	{
+// proceso
+$pais=$country['name'];
+}
+}
+```
+Conexión con MySQL
+```
+	// Conexión a base de datos
+mysql_connect("localhost", "usuario", "contraseña") or die(mysql_error());
+mysql_select_db("vufind") or die(mysql_error());
+
+// Ejecución de consulta y resultado
+$result = mysql_query("SELECT ccode FROM geoip WHERE INET_ATON('".$getip."') BETWEEN startipi AND endipi LIMIT 1") 
+or die(mysql_error()); 
+while($row = mysql_fetch_array( $result )) {
+$ccode= $row['ccode'];
+}
+
+```
+
 ```
 
 class ImpactoRec extends Action
