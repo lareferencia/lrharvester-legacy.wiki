@@ -19,14 +19,14 @@ Instrucciones de instalación en [http://storm.malditainternet.com/wp/2013/04/in
 * Componente Jolokia 1.1.3. Esta componente habilita el monitoreo de JMX usado por el back-end. Descargar el WAR Agent. [http://www.jolokia.org/download.html](http://www.jolokia.org/download.html)
 
 
-### Proceso de Instalación
+### Descarga y configuración ###
 
 
-1. Descarga del paquete de Github (git-clone del repositorio)
+#### 1- Descarga del paquete de Github (git-clone del repositorio)
 
 `git clone https://github.com/lareferencia/main.git lareferencia`
 
-2. Estructura de la carpeta de código
+#### 2- Estructura de la carpeta de código
 
 ```
 raíz +
@@ -39,7 +39,7 @@ raíz +
 ```
 
 
-3. Crear base de datos SQL (PGSQL/MYSQL). 
+#### 3- Crear base de datos SQL (PGSQL/MYSQL). 
 
 Ejemplo: 
 
@@ -50,13 +50,13 @@ user: backend
 passwd: 12345
 ```
 
-4. Vincular (symlink) de carpeta de configuración _etc.lareferencia_  a _/etc/lrharvester_
+#### 4- Vincular (symlink) de carpeta de configuración _etc.lareferencia_  a _/etc/lrharvester_
 
 ```
 sudo ln -s [RUTA_ABSOLUTA]/etc.lrharvester /etc/lrharvester
 ```
 
-5. Copiar el modelo de configuración backend.properties.model para instanciarlo
+#### 5- Copiar el modelo de configuración backend.properties.model para instanciarlo
 
 ```
 cd   /etc/lrharvester
@@ -110,9 +110,8 @@ instname.prefix=instname:
 ```
 
 
-7. deploy de las aplicaciones web. 
 
-###  Deploy de test (rápido) Jetty ###
+#### 6-  Deploy de test (rápido) Jetty 
 
 Invocando maven desde la carpeta /backend se compila la aplicación indicando que se instancie en un servlet container jetty, el cual por default atenderá en el puerto 8090.
 
@@ -129,7 +128,7 @@ Invocando maven desde la carpeta /backend se compila la aplicación indicando qu
 Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty está activo y escuchando.
 
 
-### Deploy de producción - WAR - Tomcat7 ###
+### 7- Deploy de producción - WAR - Tomcat7 
 
 
 Invocando maven desde la carpeta /backend se compila la aplicación indicando que se cree un paquete war para ser deplegado en un servidor de aplicaciones compatible.
@@ -148,7 +147,6 @@ Invocando maven desde la carpeta /backend se compila la aplicación indicando qu
 - war:war: crea un archivo WAR en backend/target
 
 Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, en backend/target estará dispobible el archivo WAR para su despliegue en el servidor
-
 
 
 
