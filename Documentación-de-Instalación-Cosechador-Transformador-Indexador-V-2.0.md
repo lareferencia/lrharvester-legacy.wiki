@@ -1,6 +1,6 @@
-## Instalación Cosechador / Validador / Transformador
+### Instalación Cosechador / Validador / Transformador
 
-### Pre-requisitos - Testing sobre Ubuntu Server LTS (12/14)
+#### Pre-requisitos - Testing sobre Ubuntu Server LTS (12/14)
 
 * Sun JDK 1.70 (versiones superiores no testeadas). 
 Instrucciones de instalación en [http://storm.malditainternet.com/wp/2013/04/instalar-oracle-java-jdk-7-en-ubuntu-12-04-mint-14/](http://storm.malditainternet.com/wp/2013/04/instalar-oracle-java-jdk-7-en-ubuntu-12-04-mint-14/)
@@ -128,7 +128,7 @@ Invocando maven desde la carpeta /backend se compila la aplicación indicando qu
 Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty está activo y escuchando.
 
 
-### 7- Deploy de producción - WAR - Tomcat7 
+#### 7- Deploy de producción - WAR - Tomcat7 
 
 
 Invocando maven desde la carpeta /backend se compila la aplicación indicando que se cree un paquete war para ser deplegado en un servidor de aplicaciones compatible.
