@@ -40,6 +40,7 @@ raíz +
 
 
 3. Crear base de datos SQL (PGSQL/MYSQL). 
+
 Ejemplo: 
 
 ```
@@ -52,10 +53,18 @@ passwd: 12345
 4. Vincular (symlink) de carpeta de configuración _etc.lareferencia_  a _/etc/lrharvester_
 
 ```
-cd main/backend
-mv etc.lareferencia/ /etc/lareferencia
+sudo ln -s [RUTA_ABSOLUTA]/etc.lrharvester /etc/lrharvester
+```
+
+5. Copiar el modelo de configuración backend.properties.model para instanciarlo
 
 ```
+cd   /etc/lrharvester
+cp backend.properties.model backend.properties
+vi backend.properties
+``` 
+
+
 
 * En /etc/lareferencia/backend.properties deben configurarse las siguientes variables de acuerdo a la configuración del servidor:
 
