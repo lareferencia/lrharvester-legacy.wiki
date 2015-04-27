@@ -1,6 +1,6 @@
-### Back-end
+## Instalación Cosechador / Validador / Transformador
 
-Pre-requisitos - Testing sobre Ubuntu Server LTS (12/14)
+### Pre-requisitos - Testing sobre Ubuntu Server LTS (12/14)
 
 * Sun JDK 1.70 (versiones superiores no testeadas). 
 Instrucciones de instalación en [http://storm.malditainternet.com/wp/2013/04/instalar-oracle-java-jdk-7-en-ubuntu-12-04-mint-14/](http://storm.malditainternet.com/wp/2013/04/instalar-oracle-java-jdk-7-en-ubuntu-12-04-mint-14/)
@@ -19,21 +19,14 @@ Instrucciones de instalación en [http://storm.malditainternet.com/wp/2013/04/in
 * Componente Jolokia 1.1.3. Esta componente habilita el monitoreo de JMX usado por el back-end. Descargar el WAR Agent. [http://www.jolokia.org/download.html](http://www.jolokia.org/download.html)
 
 
-** Monitor de la JVM para ser incluído en la pieza de administración del backend. Componente Jolokia **
+### Proceso de Instalación
 
-Resulta deseable realizar tempranamente la configuración de memoria y del protocolo JMX, el cual permitirá informar y seguir desde el backend la evolución de variables tales como espacio de heap y número de cosechas simultáneas que se están realizando. Esto se realizará con la componente Jolokia, la cual antes de iniciar ya podemos realizar el deploy a la carpeta /var/lib/tomcat7/webapps. Por ejemplo, luego de su descarga
 
-` cp jolokia-war-1.1.3.war /var/lib/tomcat7/webapps/jolokia.war`
-
-***
-
-**Instalación del backend y descarga del paquete de Github**
-
-* git-clone del repositorio.
+1. Descarga del paquete de Github (git-clone del repositorio)
 
 `git clone https://github.com/lareferencia/main.git lareferencia`
 
-* Estructura de la carpeta de código
+2. Estructura de la carpeta de código
 
 ```
 raíz +
@@ -46,7 +39,7 @@ raíz +
 ```
 
 
-* Crear base de datos SQL (PGSQL/MYSQL). 
+3. Crear base de datos SQL (PGSQL/MYSQL). 
 Ejemplo: 
 
 ```
@@ -56,7 +49,7 @@ user: backend
 passwd: 12345
 ```
 
-* Mover los contenidos de la carpeta etc.lareferencia desde le raíz del directorio a: /etc/lareferencia/
+4. Vincular (symlink) de carpeta de configuración _etc.lareferencia_  a _/etc/lrharvester_
 
 ```
 cd main/backend
