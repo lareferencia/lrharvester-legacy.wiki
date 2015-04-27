@@ -1,4 +1,4 @@
-# Esta es la página índice de la documentación de instalación
+### Esta es la página índice de la documentación de instalación
 
 [[Documentación de Instalación Cosechador/Transformador/Indexador V-2.0]]
 
