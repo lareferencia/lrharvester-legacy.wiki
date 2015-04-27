@@ -64,9 +64,52 @@ cp backend.properties.model backend.properties
 vi backend.properties
 ``` 
 
+Ejemplo:
 
+```
+# db config
+db.engine = postgres
+db.host=localhost
+db.name=backend
+db.user=backend
+db.passwd=12345
 
-* En /etc/lareferencia/backend.properties deben configurarse las siguientes variables de acuerdo a la configuración del servidor:
+# indexer config
+#indexer.path=/etc/lrharvester/lr.indexer.xsl
+indexer.path=/etc/lrharvester/nn.indexer.xsl
+solr.url=http://localhost:8080/solr/biblio
+
+# validator config
+validator.path=/etc/lrharvester/nn.validator/
+
+# admin config
+admin.user=admin
+admin.pass=admin
+admin.email=dummy@gmail.com
+
+#harvester config
+harvester.max.retries = 10
+harvester.retry.seconds = 3
+harvester.retry.factor = 2
+
+#repository name append config (Experimental)
+#si el nombre del repositorio no se encuentra en la metadata intenta detectarlo usando una expresi�n regular
+#se recomienda en false para redes nacionales
+reponame.detection=false
+reponame.pattern=[A-Za-z0-9-]+(\\.[A-Za-z0-9-]+)*(\\.[A-Za-z-]{2,})
+
+#parámetros agregar reponame e instname a la metadata desde la definición de cada repositorio (solo para redes nacionales en true)
+reponame.append=true
+reponame.field=dc:source
+reponame.prefix=reponame:
+
+instname.append=true
+instname.field=dc:source
+instname.prefix=instname:
+
+```
+
+6. En /etc/lareferencia/backend.properties deben configurarse las siguientes variables de acuerdo a la configuración del servidor:
 
 ```
     
@@ -82,49 +125,40 @@ vi backend.properties
 
 
 ```
-Resulta importante también alterar la clave del back-end dado que la misma será la que solicite la instalación una vez instalada y en funcionamiento para la generación de las operaciones.
-
-* Con la conexión configurada y la base de datos creada puede procederse con el deploy de las aplicaciones web. 
 
 
-***
+7. deploy de las aplicaciones web. 
 
-***Opción I - Deploy de test (rápido) Jetty***
+
+***  Deploy de test (rápido) Jetty ***
 
 **WebApp Servicios Backend**
 
 Invocando maven desde la carpeta /backend se compila la aplicación indicando que se instancie en un servlet container jetty, el cual por default atenderá en el puerto 8090.
 
-* `cd backend`
-* `mvn clean package install jetty:run`
 
-clean: limpia compilaciones anteriores
+```
+  # dentro del directorio backend ejecutar
+  mvn clean jetty:run
+```
 
-package: crea jars de la aplicación 
+- clean: limpia compilaciones anteriores
 
-install: instala los jars en el repositorio maven local para uso posterior en la compilación del oai provider.
-
-jetty:run: inicia la instancia jetty en el puerto 8090 (puede cambiarse configurando el pom.xml)
+- jetty:run: inicia la instancia jetty en el puerto 8090 (puede cambiarse configurando el pom.xml)
 
 * Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty está activo y escuchando.
 
-**Web App OAI Provider**
-Invocando maven desde la carpeta /provider se compila la aplicación indicando que se instancie en un servlet container jetty, el cual por default atenderá en el puerto 8091 (se puede modificar en provider/pom.xml).
 
-* `cd provider`
-* `mvn clean jetty:run`
-
-* Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty está activo y escuchando por pedidos OAI-PMH.
-
-
-***Opción II - Deploy de producción - WAR - Tomcat, JBOSS, otros***
+*** Deploy de producción - WAR - Tomcat7***
 
 **WebApp Servicios Backend**
 
 Invocando maven desde la carpeta /backend se compila la aplicación indicando que se cree un paquete war para ser deplegado en un servidor de aplicaciones compatible.
 
-* `cd backend`
-* `mvn clean package install war:war`
+```
+   cd backend
+   mvn clean package install war:war
+```
 
 clean: limpia compilaciones anteriores
 
@@ -134,17 +168,5 @@ install: instala los jars en el repositorio maven local para uso posterior en la
 
 war:war: crea un archivo WAR en backend/target
 
-
 * Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, en backend/target estará dispobible el archivo WAR para su despliegue en el servidor. 
 
-**Web App OAI Provider**
-Invocando maven desde la carpeta /provider se compila la aplicación indicando que se cree un paquete war para ser deplegado en un servidor de aplicaciones compatible.
-
-* `cd provider`
-* `mvn clean package war:war`
-
-* Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, en provider/target estará dispobible el archivo WAR para su despliegue en el servidor. 
-
-* Importante: Al desplegar los dos paquetes WAR tener la precaución de cambiarles del nombre para que las urls generadas una vez desplegados sean fáciles de referir, se sugiere backend.war y oai.war para los servicios de backend y el oai provider respectivamente. 
-
-**Una vez desplegado el provider, el servicio estará disponible bajo la webapp en la ruta /[nombre_webapp]>/provider, en el caso de utilizar el nombre recomendado "oai" la ruta será: http://[HOST_TOMCAT]/oai/provider**
