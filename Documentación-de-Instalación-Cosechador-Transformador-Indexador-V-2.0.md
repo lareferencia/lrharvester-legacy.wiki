@@ -109,33 +109,12 @@ instname.prefix=instname:
 
 ```
 
-6. En /etc/lareferencia/backend.properties deben configurarse las siguientes variables de acuerdo a la configuración del servidor:
-
-```
-    
-    dbhost=localhost
-    dbname=backend
-    dbuser=backend
-    dbpasswd=l84884383210279
-    solrxslpath=/etc/lareferencia/indexer.xsl
-    solrurl=http://localhost:8080/solr/biblio
-    validator.datadir=/etc/lareferencia/validator.datadir/
-    backend_admin_user=admin
-    backend_admin_pass=<clave>
-
-
-```
-
 
 7. deploy de las aplicaciones web. 
 
-
-***  Deploy de test (rápido) Jetty ***
-
-**WebApp Servicios Backend**
+###  Deploy de test (rápido) Jetty ###
 
 Invocando maven desde la carpeta /backend se compila la aplicación indicando que se instancie en un servlet container jetty, el cual por default atenderá en el puerto 8090.
-
 
 ```
   # dentro del directorio backend ejecutar
@@ -146,12 +125,12 @@ Invocando maven desde la carpeta /backend se compila la aplicación indicando qu
 
 - jetty:run: inicia la instancia jetty en el puerto 8090 (puede cambiarse configurando el pom.xml)
 
-* Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty está activo y escuchando.
+
+Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, aparecerá en la consola, la indicación que jetty está activo y escuchando.
 
 
-*** Deploy de producción - WAR - Tomcat7***
+### Deploy de producción - WAR - Tomcat7 ###
 
-**WebApp Servicios Backend**
 
 Invocando maven desde la carpeta /backend se compila la aplicación indicando que se cree un paquete war para ser deplegado en un servidor de aplicaciones compatible.
 
@@ -160,13 +139,17 @@ Invocando maven desde la carpeta /backend se compila la aplicación indicando qu
    mvn clean package install war:war
 ```
 
-clean: limpia compilaciones anteriores
+- clean: limpia compilaciones anteriores
 
-package: crea jars de la aplicación 
+- package: crea jars de la aplicación 
 
-install: instala los jars en el repositorio maven local para uso posterior en la compilación del oai provider.
+- install: instala los jars en el repositorio maven local para uso posterior en la compilación del oai provider.
 
-war:war: crea un archivo WAR en backend/target
+- war:war: crea un archivo WAR en backend/target
 
-* Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, en backend/target estará dispobible el archivo WAR para su despliegue en el servidor. 
+Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, en backend/target estará dispobible el archivo WAR para su despliegue en el servidor
+
+
+
+
 
