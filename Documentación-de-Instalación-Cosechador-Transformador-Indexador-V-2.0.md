@@ -18,9 +18,7 @@ Instrucciones de instalación en [http://storm.malditainternet.com/wp/2013/04/in
 
 * Componente Jolokia 1.1.3. Esta componente habilita el monitoreo de JMX usado por el back-end. Descargar el WAR Agent. [http://www.jolokia.org/download.html](http://www.jolokia.org/download.html)
 
-
-### Descarga y configuración ###
-
+### Proceso de instalación
 
 #### 1- Descarga del paquete de Github (git-clone del repositorio)
 
