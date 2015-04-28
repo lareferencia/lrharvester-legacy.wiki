@@ -3,9 +3,6 @@
 #### Pre-requisitos - Testing sobre Ubuntu Server LTS (12/14)
 
 * Sun JDK 1.70 (versiones superiores no testeadas). 
-Instrucciones de instalación en [http://storm.malditainternet.com/wp/2013/04/instalar-oracle-java-jdk-7-en-ubuntu-12-04-mint-14/](http://storm.malditainternet.com/wp/2013/04/instalar-oracle-java-jdk-7-en-ubuntu-12-04-mint-14/)
-
-* Opcionalmente Apache 2.2 web server (Para preparar la instalación del front-end y opcionalmente para el uso de phpMyAdmin). Paquetes descargables simplemente con apt-get. 
 
 * Apache Tomcat 7 instalado. [[Ajustes de memoria y garbage collector]] 
  
@@ -14,7 +11,7 @@ Instrucciones de instalación en [http://storm.malditainternet.com/wp/2013/04/in
 * Apache Maven 3.X o superior (Importante!! No usar maven de apt - instalar manualmente)
   Instrucciones en http://shameerarathnayaka.blogspot.com.ar/2012/01/how-to-install-maven2maven3-in-ubuntu.html. 
 
-* git 1.7.9.5 o superior (testeado versión 1.7.9.5). Instrucciones de instalación en: [http://docs.oseems.com/general/operatingsystem/ubuntu/install-git-client](http://docs.oseems.com/general/operatingsystem/ubuntu/install-git-client)
+* git 1.7.9.5 o superior (testeado versión 1.7.9.5). Instrucciones de instalación en: 
 
 * Componente Jolokia 1.1.3. Esta componente habilita el monitoreo de JMX usado por el back-end. Descargar el WAR Agent. [http://www.jolokia.org/download.html](http://www.jolokia.org/download.html)
 
