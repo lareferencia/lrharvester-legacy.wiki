@@ -144,5 +144,7 @@ Invocando maven desde la carpeta /backend se compila la aplicación indicando qu
 Una vez terminado el proceso de descarga de los paquetes de maven requeridos por el proyecto y sus plug-ins, en backend/target estará dispobible el archivo WAR para su despliegue en el servidor
 
 
+#### 8- Agregado de índices Postgres 
 
+[[Optimización-de-índices-POSTGRESQL]]
 
