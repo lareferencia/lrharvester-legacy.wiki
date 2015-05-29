@@ -4,6 +4,10 @@
 
 [[Optimización de índices POSTGRESQL]]
 
+[[Optimización de robots.txt]]
+
+
+
 
 ------------------------------------------------------
 [[Documentación original - Componente III Proy. BID]]
