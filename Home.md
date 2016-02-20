@@ -12,5 +12,6 @@
 
 
 ------------------------------------------------------
+Esta documentación es antigua y no corresponde a la versión actual de la plataforma
 [[Documentación original - Componente III Proy. BID]]
 
